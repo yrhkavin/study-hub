@@ -450,6 +450,16 @@
   function render() {
     var list = filtered();
     el.grid.innerHTML = '';
+    if (currentType === 'practice' && currentCat === '生物') {
+      var qc = document.createElement('a');
+      qc.href = 'quiz.html';
+      qc.className = 'item';
+      qc.style.textDecoration = 'none';
+      qc.innerHTML = '<div class="item-head"><span class="type practice">在线做题</span><span class="name">生物 Unit 12 练习</span></div>' +
+        '<p class="note">选择题型（MC / 判断题 / 填空 / 问答），随机抽题、即时批改</p>' +
+        '<span class="link">开始做题 ↗</span>';
+      el.grid.appendChild(qc);
+    }
     if (!list.length) {
       var e = document.createElement('div');
       e.className = 'empty';
