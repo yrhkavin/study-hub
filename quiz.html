@@ -179,6 +179,7 @@
     $('qActions').innerHTML = '';
 
     if (q.kind === 'tf' || q.kind === 'mc') renderChoice(q);
+    else if (q.kind === 'multi') renderMulti(q);
     else renderOpen(q);
   }
 
@@ -214,6 +215,71 @@
     fb.className = 'fb ' + (ok ? 'ok' : 'no');
     fb.innerHTML = '<b>' + (ok ? '✅ 答对了' : '❌ 答错了') + '</b>' + esc(q.explain || '');
     $('answerArea').appendChild(fb);
+    $('qScore').textContent = '正确 ' + right;
+    nextBtn();
+  }
+
+
+  function renderMulti(q) {
+    var html = '';
+    if (q.stem) html += '<div class="muted" style="margin-bottom:10px;white-space:pre-wrap">' + esc(q.stem) + '</div>';
+    if (q.images && q.images.length) html += '<div class="imgs">' + q.images.map(function (u) { return '<img src="' + esc(u) + '" alt="">'; }).join('') + '</div>';
+    q.parts.forEach(function (p, i) {
+      html += '<div style="margin-top:16px"><p class="stem"><b>(' + p.label + ')</b> ' + esc(p.stem) + '</p><div class="opts" id="mopts' + i + '"></div></div>';
+    });
+    html += '<div id="multiFb"></div>';
+    $('qBody').innerHTML = html;
+    q.__sel = {};
+    q.__done = false;
+    var keys = ['A', 'B', 'C', 'D'];
+    q.parts.forEach(function (p, i) {
+      var area = document.getElementById('mopts' + i);
+      p.options.forEach(function (o, j) {
+        var b = document.createElement('button');
+        b.className = 'opt';
+        b.innerHTML = '<span class="k">' + keys[j] + '</span><span>' + esc(o) + '</span>';
+        b.onclick = function () {
+          if (q.__done) return;
+          Array.prototype.forEach.call(area.children, function (c) { c.style.borderColor = ''; });
+          q.__sel[i] = j;
+          b.style.borderColor = '#93c5fd';
+        };
+        area.appendChild(b);
+      });
+    });
+    $('qActions').innerHTML = '';
+    var btn = document.createElement('button');
+    btn.className = 'btn primary';
+    btn.textContent = '提交批改';
+    btn.onclick = function () { submitMulti(q); };
+    $('qActions').appendChild(btn);
+  }
+
+  function submitMulti(q) {
+    if (q.__done) return;
+    for (var i = 0; i < q.parts.length; i++) {
+      if (q.__sel[i] == null) { alert('还有小问未选择：(' + q.parts[i].label + ')'); return; }
+    }
+    q.__done = true;
+    var allRight = true;
+    var fb = '<div class="fb ' + '' + '" id="mfb"></div>';
+    q.parts.forEach(function (p, i) {
+      var area = document.getElementById('mopts' + i);
+      var chosen = q.__sel[i];
+      var ok = chosen === p.answer;
+      if (!ok) allRight = false;
+      Array.prototype.forEach.call(area.children, function (c, j) {
+        c.classList.add('disabled');
+        if (j === p.answer) c.classList.add('correct');
+        if (j === chosen && !ok) c.classList.add('wrong');
+      });
+    });
+    if (allRight) right++;
+    var box = document.getElementById('multiFb');
+    box.innerHTML = '<div class="fb ' + (allRight ? 'ok' : 'no') + '"><b>' + (allRight ? '✅ 全对' : '❌ 有错') + '</b>' +
+      q.parts.map(function (p, i) {
+        return '(' + p.label + ') 正确答案：' + ['A', 'B', 'C', 'D'][p.answer] + (p.explain ? '　' + esc(p.explain) : '');
+      }).join('<br>') + '</div>';
     $('qScore').textContent = '正确 ' + right;
     nextBtn();
   }
