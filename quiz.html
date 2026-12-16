@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>在线练习 · 复习中心</title>
+<style>
+  :root { --ink:#1f2a3d; --sub:#6b7a90; --line:#e6ecf4; --brand:#3b82f6; --brand2:#22c55e; --ok:#16a34a; --danger:#e11d48; --bg:#f6f8fc; --shadow:0 10px 26px rgba(31,42,61,.06); }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 18px 16px 60px; }
+  .head { display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+  .back { border:1px solid var(--line); background:#fff; border-radius:12px; padding:8px 12px; font-size:13px; color:var(--sub); cursor:pointer; text-decoration:none; }
+  .head h1 { font-size:19px; margin:0; }
+  .head .sub { font-size:12.5px; color:var(--sub); }
+  .card { background:#fff; border-radius:18px; box-shadow:var(--shadow); padding:18px; margin-bottom:14px; }
+  .sec-title { font-size:14px; color:var(--sub); margin:0 0 12px; font-weight:600; }
+  .list { display:flex; flex-direction:column; gap:10px; }
+  .row-btn { display:flex; align-items:center; justify-content:space-between; gap:10px; width:100%; text-align:left; border:1px solid var(--line); background:#fff; border-radius:14px; padding:14px 16px; font-size:15px; color:var(--ink); cursor:pointer; transition: all .16s; }
+  .row-btn:hover { border-color:#bfdbfe; background:#f8fbff; }
+  .row-btn .tag { font-size:12px; color:var(--sub); }
+  .chips { display:flex; flex-wrap:wrap; gap:9px; }
+  .chip { border:1px solid var(--line); background:#fff; color:var(--sub); padding:9px 16px; border-radius:999px; font-size:13.5px; cursor:pointer; transition: all .16s; }
+  .chip:hover { border-color:#bfdbfe; color:var(--ink); }
+  .chip.active { background:linear-gradient(135deg,var(--brand),var(--brand2)); color:#fff; border-color:transparent; }
+  .progress { font-size:12.5px; color:var(--sub); margin-bottom:10px; display:flex; justify-content:space-between; }
+  .bar { height:6px; background:#eef2f7; border-radius:99px; overflow:hidden; margin-bottom:16px; }
+  .bar > i { display:block; height:100%; background:linear-gradient(90deg,var(--brand),var(--brand2)); width:0; transition: width .25s; }
+  .stem { font-size:16px; line-height:1.65; margin:0 0 6px; }
+  .marks { font-size:12.5px; color:var(--sub); margin-bottom:10px; }
+  .imgs { display:grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin:12px 0; }
+  .imgs img { width:100%; border-radius:12px; border:1px solid var(--line); background:#fff; }
+  .opts { display:flex; flex-direction:column; gap:10px; margin-top:14px; }
+  .opt { display:flex; gap:10px; align-items:flex-start; border:1px solid var(--line); background:#fff; border-radius:14px; padding:12px 14px; font-size:15px; line-height:1.5; cursor:pointer; text-align:left; transition: all .16s; }
+  .opt:hover { border-color:#bfdbfe; background:#f8fbff; }
+  .opt .k { flex:0 0 auto; width:24px; height:24px; border-radius:8px; background:#eef2f7; color:var(--sub); display:grid; place-items:center; font-size:12.5px; font-weight:700; }
+  .opt.correct { border-color:#86efac; background:#f0fdf4; }
+  .opt.correct .k { background:#16a34a; color:#fff; }
+  .opt.wrong { border-color:#fda4af; background:#fff1f2; }
+  .opt.wrong .k { background:#e11d48; color:#fff; }
+  .opt img { max-width:110px; border-radius:8px; }
+  .opt.disabled { cursor:default; }
+  .fb { margin-top:14px; border-radius:14px; padding:14px; font-size:14.5px; line-height:1.65; }
+  .fb.ok { background:#f0fdf4; border:1px solid #bbf7d0; }
+  .fb.no { background:#fff1f2; border:1px solid #fecdd3; }
+  .fb b { display:block; margin-bottom:4px; }
+  .actions { display:flex; gap:10px; margin-top:16px; flex-wrap:wrap; }
+  .btn { border:none; border-radius:14px; padding:12px 20px; font-size:14.5px; font-weight:700; cursor:pointer; }
+  .btn.primary { background:linear-gradient(135deg,var(--brand),var(--brand2)); color:#fff; box-shadow:0 8px 20px rgba(59,130,246,.25); }
+  .btn.ghost { background:#fff; border:1px solid var(--line); color:var(--sub); }
+  .btn:disabled { opacity:.55; cursor:default; }
+  textarea { width:100%; min-height:140px; border:1px solid var(--line); border-radius:14px; padding:12px; font-size:15px; font-family:inherit; line-height:1.6; resize:vertical; outline:none; }
+  textarea:focus { border-color:#93c5fd; box-shadow:0 0 0 3px rgba(59,130,246,.12); }
+  .grade { margin-top:14px; border-radius:14px; padding:14px; font-size:14.5px; line-height:1.7; background:#f8fbff; border:1px solid #dbeafe; white-space:pre-wrap; }
+  .score-big { font-size:34px; font-weight:800; text-align:center; margin:6px 0; }
+  .muted { color:var(--sub); font-size:13px; }
+  .hidden { display:none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <a class="back" href="index.html">← 返回</a>
+    <div>
+      <h1 id="pageTitle">在线练习</h1>
+      <div class="sub" id="pageSub">选择章节与题型，开始做题</div>
+    </div>
+  </div>
+
+  <div id="viewChapters" class="card">
+    <p class="sec-title">选择章节</p>
+    <div class="list" id="chapterList"></div>
+  </div>
+
+  <div id="viewTypes" class="card hidden">
+    <p class="sec-title" id="typeTitle">选择题型</p>
+    <div class="chips" id="typeChips"></div>
+  </div>
+
+  <div id="viewQuiz" class="hidden">
+    <div class="card">
+      <div class="progress"><span id="qProgress">1 / 10</span><span id="qScore">正确 0</span></div>
+      <div class="bar"><i id="qBar"></i></div>
+      <div id="qBody"></div>
+      <div class="actions" id="qActions"></div>
+    </div>
+  </div>
+
+  <div id="viewResult" class="hidden">
+    <div class="card">
+      <div class="sec-title" id="resultTitle">本轮完成</div>
+      <div class="score-big" id="resultScore">0 / 0</div>
+      <p class="muted" id="resultNote"></p>
+      <div class="actions">
+        <button class="btn primary" id="againBtn">再练一次（重新抽题）</button>
+        <button class="btn ghost" id="backTypesBtn">换题型</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var DATA_ROOT = 'data/bio12/';
+  var AI_ENDPOINT = 'https://study-hub-proxy.yrhkavin.workers.dev/ai/grade';
+  var index = null, section = null, typeKey = null, items = [], idx = 0, right = 0, answered = false;
+
+  function shuffle(a) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
+  function show(v) {
+    ['viewChapters', 'viewTypes', 'viewQuiz', 'viewResult'].forEach(function (x) { $(x).classList.toggle('hidden', x !== v); });
+  }
+
+  async function loadIndex() {
+    var r = await fetch(DATA_ROOT + 'index.json', { cache: 'no-store' });
+    index = await r.json();
+    $('pageTitle').textContent = index.subject + ' · ' + index.unit + ' 在线练习';
+    var box = $('chapterList');
+    box.innerHTML = '';
+    (index.sections || []).forEach(function (s) {
+      var b = document.createElement('button');
+      b.className = 'row-btn';
+      b.innerHTML = '<span>' + esc(s.title) + '</span><span class="tag">' + esc(s.desc || '') + '</span>';
+      b.onclick = function () { openSection(s); };
+      box.appendChild(b);
+    });
+  }
+
+  async function openSection(s) {
+    var r = await fetch(DATA_ROOT + s.file, { cache: 'no-store' });
+    section = await r.json();
+    $('typeTitle').textContent = index.subject + ' · ' + s.title + ' — 选择题型';
+    $('pageSub').textContent = s.title + ' · 选择要练习的题型';
+    var box = $('typeChips');
+    box.innerHTML = '';
+    (section.types || []).forEach(function (t) {
+      var b = document.createElement('button');
+      b.className = 'chip';
+      b.textContent = t.label + ' (' + (t.items || []).length + '题)';
+      b.onclick = function () { startQuiz(t); };
+      box.appendChild(b);
+    });
+    show('viewTypes');
+  }
+
+  function startQuiz(t) {
+    typeKey = t.key;
+    items = shuffle(t.items || []);
+    idx = 0; right = 0;
+    $('pageSub').textContent = (section.title || '') + ' · ' + t.label;
+    show('viewQuiz');
+    renderQ();
+  }
+
+  function renderQ() {
+    answered = false;
+    var q = items[idx];
+    $('qProgress').textContent = (idx + 1) + ' / ' + items.length;
+    $('qScore').textContent = '正确 ' + right;
+    $('qBar').style.width = (idx / items.length * 100) + '%';
+
+    var html = '';
+    if (q.passage) html += '<div class="muted" style="margin-bottom:10px;white-space:pre-wrap">' + esc(q.passage) + '</div>';
+    html += '<p class="stem">' + esc(q.stem) + '</p>';
+    if (q.marks) html += '<div class="marks">' + q.marks + ' 分</div>';
+    if (q.images && q.images.length) {
+      html += '<div class="imgs">' + q.images.map(function (u) { return '<img src="' + esc(u) + '" alt="">'; }).join('') + '</div>';
+    }
+    html += '<div id="answerArea"></div>';
+    $('qBody').innerHTML = html;
+    $('qActions').innerHTML = '';
+
+    if (q.kind === 'tf' || q.kind === 'mc') renderChoice(q);
+    else renderOpen(q);
+  }
+
+  function renderChoice(q) {
+    var order = shuffle((q.options || []).map(function (o, i) { return { o: o, i: i }; }));
+    var area = document.createElement('div');
+    area.className = 'opts';
+    var keys = ['A', 'B', 'C', 'D', 'E', 'F'];
+    order.forEach(function (pair, n) {
+      var b = document.createElement('button');
+      b.className = 'opt';
+      b.innerHTML = '<span class="k">' + keys[n] + '</span><span>' + (pair.o.indexOf('<img') === 0 ? pair.o : esc(pair.o)) + '</span>';
+      b.__orig = pair.i;
+      b.onclick = function () { pick(b, pair.i, q, area); };
+      area.appendChild(b);
+    });
+    $('answerArea').appendChild(area);
+  }
+
+  function pick(btn, originalIndex, q, area) {
+    if (answered) return;
+    answered = true;
+    var ok = originalIndex === q.answer;
+    if (ok) right++;
+    Array.prototype.forEach.call(area.children, function (c, n) { c.classList.add('disabled'); });
+    btn.classList.add(ok ? 'correct' : 'wrong');
+    if (!ok) {
+      Array.prototype.forEach.call(area.children, function (c) {
+        if (c.__orig === q.answer) c.classList.add('correct');
+      });
+    }
+    var fb = document.createElement('div');
+    fb.className = 'fb ' + (ok ? 'ok' : 'no');
+    fb.innerHTML = '<b>' + (ok ? '✅ 答对了' : '❌ 答错了') + '</b>' + esc(q.explain || '');
+    $('answerArea').appendChild(fb);
+    $('qScore').textContent = '正确 ' + right;
+    nextBtn();
+  }
+
+  function nextBtn() {
+    $('qActions').innerHTML = '';
+    var b = document.createElement('button');
+    b.className = 'btn primary';
+    b.textContent = (idx === items.length - 1) ? '查看成绩' : '下一题';
+    b.onclick = function () {
+      if (idx === items.length - 1) { finish(); }
+      else { idx++; renderQ(); }
+    };
+    $('qActions').appendChild(b);
+  }
+
+  function renderOpen(q) {
+    var area = $('answerArea');
+    area.innerHTML = '<textarea id="ansBox" placeholder="在这里写下你的答案…"></textarea>' +
+      '<div class="actions"><button class="btn primary" id="submitAns">提交批改</button></div>' +
+      '<div id="gradeBox"></div>';
+    $('submitAns').onclick = function () { gradeOpen(q); };
+  }
+
+  async function gradeOpen(q) {
+    var ans = ($('ansBox').value || '').trim();
+    if (!ans) { $('gradeBox').innerHTML = '<div class="grade">请先写下你的答案。</div>'; return; }
+    $('gradeBox').innerHTML = '<div class="grade">AI 正在批改…</div>';
+    var out = null;
+    try {
+      var r = await fetch(AI_ENDPOINT, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ question: q.stem, marks: q.marks || 1, reference: q.reference || q.explain || '', answer: ans })
+      });
+      if (r.ok) out = await r.json();
+    } catch (e) {}
+    var box = $('gradeBox');
+    if (out && out.score != null) {
+      box.innerHTML = '<div class="grade"><b>得分：' + out.score + ' / ' + (q.marks || 1) + '</b>\n' + esc(out.feedback || '') + '\n\n参考要点：' + esc(q.reference || '') + '</div>';
+    } else {
+      box.innerHTML = '<div class="grade"><b>AI 批改暂未接入</b>\n先对照参考要点自查：\n' + esc(q.reference || q.explain || '') + '</div>';
+    }
+    nextBtn();
+  }
+
+  function finish() {
+    show('viewResult');
+    $('resultScore').textContent = right + ' / ' + items.length;
+    $('resultTitle').textContent = (section.title || '') + ' · ' + (typeKey === 'mc' ? '选择题' : typeKey === 'tf' ? '判断题' : '练习') + ' 完成';
+    $('resultNote').textContent = '答对 ' + right + ' 题，答错 ' + (items.length - right) + ' 题。';
+  }
+
+  $('againBtn').onclick = function () {
+    var t = (section.types || []).filter(function (x) { return x.key === typeKey; })[0];
+    if (t) startQuiz(t);
+  };
+  $('backTypesBtn').onclick = function () { show('viewTypes'); };
+
+  loadIndex().catch(function () {
+    $('chapterList').innerHTML = '<div class="muted">题目数据加载失败，请刷新重试。</div>';
+  });
+})();
+</script>
+</body>
+</html>
