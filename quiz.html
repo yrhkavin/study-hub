@@ -195,7 +195,7 @@
     order.forEach(function (pair, n) {
       var b = document.createElement('button');
       b.className = 'opt';
-      b.innerHTML = '<span class="k">' + keys[n] + '</span><span>' + (pair.o.indexOf('<img') === 0 ? pair.o : esc(pair.o)) + '</span>';
+      b.innerHTML = '<span class="k">' + keys[n] + '</span><span>' + (/^\s*</.test(pair.o) ? pair.o : esc(pair.o)) + '</span>';
       b.__orig = pair.i;
       b.onclick = function () { pick(b, pair.i, q, area); };
       area.appendChild(b);
