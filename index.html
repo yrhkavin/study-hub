@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>我的复习中心</title>
+<script src="https://cdn.jsdelivr.net/npm/aipexbase-js/dist/aipexbase.umd.min.js"></script>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  :root {
+    --bg: #f4f7fb; --card: #fff; --ink: #1f2a3d; --sub: #6b7a90; --line: #e6ecf4;
+    --brand: #3b82f6; --brand2: #06b6d4; --ok: #10b981; --warn: #f59e0b; --danger: #ef4444;
+    --shadow: 0 8px 24px rgba(31, 42, 61, .08);
+  }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "HarmonyOS Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: radial-gradient(1200px 600px at 10% -10%, #e0f2fe 0%, transparent 60%),
+                radial-gradient(900px 500px at 110% 0%, #ede9fe 0%, transparent 55%), var(--bg);
+    color: var(--ink); padding: 18px 14px 40px; display: flex; justify-content: center;
+  }
+  .app { width: 100%; max-width: 980px; }
+  .hidden { display: none !important; }
+
+  .top { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+  .logo { width: 46px; height: 46px; border-radius: 14px; flex: 0 0 auto; background: linear-gradient(135deg, var(--brand), var(--brand2)); display: grid; place-items: center; font-size: 22px; box-shadow: 0 8px 18px rgba(59,130,246,.3); }
+  .titles h1 { margin: 0; font-size: 21px; letter-spacing: .3px; }
+  .titles p { margin: 3px 0 0; font-size: 12.5px; color: var(--sub); display: flex; align-items: center; gap: 6px; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--warn); display: inline-block; }
+  .dot.on { background: var(--ok); box-shadow: 0 0 0 3px rgba(16,185,129,.15); }
+  .top .spacer { flex: 1; }
+
+  .icon-btn { border: 1px solid var(--line); background: #fff; color: var(--sub); width: 40px; height: 40px; border-radius: 12px; cursor: pointer; font-size: 16px; display: grid; place-items: center; transition: all .18s; }
+  .icon-btn:hover { color: var(--brand); border-color: #bfdbfe; }
+
+  .panel { background: var(--card); border-radius: 20px; padding: 18px; box-shadow: var(--shadow); margin-bottom: 16px; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .ring { width: 84px; height: 84px; border-radius: 50%; flex: 0 0 auto; background: conic-gradient(var(--ok) calc(var(--p) * 1%), #eef2f7 0); display: grid; place-items: center; position: relative; }
+  .ring::before { content: ""; position: absolute; inset: 8px; border-radius: 50%; background: #fff; }
+  .ring span { position: relative; font-size: 18px; font-weight: 800; }
+  .stats { display: flex; gap: 22px; flex-wrap: wrap; flex: 1; }
+  .stat b { display: block; font-size: 22px; line-height: 1.1; }
+  .stat small { color: var(--sub); font-size: 12px; }
+  .stat.ok b { color: var(--ok); }
+  .stat.todo b { color: var(--warn); }
+
+  .toolbar { display: flex; gap: 10px; margin-bottom: 12px; }
+  .search { flex: 1; position: relative; }
+  .search input { width: 100%; border: 1px solid var(--line); background: #fff; border-radius: 14px; padding: 12px 14px 12px 40px; font-size: 14.5px; outline: none; color: var(--ink); transition: border .18s, box-shadow .18s; }
+  .search input:focus { border-color: #93c5fd; box-shadow: 0 0 0 4px rgba(59,130,246,.12); }
+  .search::before { content: "🔍"; position: absolute; left: 14px; top: 50%; transform: translateY(-50%); font-size: 14px; opacity: .7; }
+  .add-btn { border: none; padding: 0 18px; border-radius: 14px; color: #fff; font-weight: 700; font-size: 14.5px; background: linear-gradient(135deg, var(--brand), var(--brand2)); cursor: pointer; box-shadow: 0 8px 18px rgba(59,130,246,.28); white-space: nowrap; transition: transform .15s; }
+  .add-btn:active { transform: scale(.96); }
+
+  .cats { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 12px; scrollbar-width: none; }
+  .cats::-webkit-scrollbar { display: none; }
+  .cat { flex: 0 0 auto; border: 1px solid var(--line); background: #fff; color: var(--sub); padding: 8px 15px; border-radius: 999px; font-size: 13.5px; cursor: pointer; transition: all .18s; }
+  .cat.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .item { background: var(--card); border-radius: 18px; padding: 16px; box-shadow: var(--shadow); border: 1px solid transparent; display: flex; flex-direction: column; gap: 10px; transition: transform .18s, box-shadow .18s; }
+  .item:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(31,42,61,.12); }
+  .item.done { opacity: .62; }
+  .item.done .name { text-decoration: line-through; text-decoration-color: #9aa7b8; }
+  .item-head { display: flex; align-items: flex-start; gap: 8px; }
+  .type { font-size: 11.5px; padding: 4px 9px; border-radius: 8px; font-weight: 700; flex: 0 0 auto; }
+  .t-practice { background: #fff7ed; color: #c2410c; }
+  .t-book { background: #eff6ff; color: #1d4ed8; }
+  .t-note { background: #ecfdf5; color: #047857; }
+  .t-video { background: #fdf2f8; color: #be185d; }
+  .t-other { background: #f3f4f6; color: #4b5563; }
+  .name { font-size: 15.5px; font-weight: 700; line-height: 1.4; flex: 1; word-break: break-word; }
+  .meta { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--sub); flex-wrap: wrap; }
+  .subject { background: #f1f5f9; padding: 3px 9px; border-radius: 7px; }
+  .note { font-size: 12.5px; color: var(--sub); line-height: 1.55; margin: 0; }
+  .link { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 600; color: var(--brand); text-decoration: none; word-break: break-all; }
+  .link:hover { text-decoration: underline; }
+  .item-foot { display: flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 6px; border-top: 1px dashed var(--line); }
+  .check { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--sub); cursor: pointer; user-select: none; }
+  .check input { accent-color: var(--ok); width: 16px; height: 16px; }
+  .foot-spacer { flex: 1; }
+  .mini { border: none; background: transparent; color: var(--sub); cursor: pointer; font-size: 14px; padding: 4px 6px; border-radius: 8px; transition: all .15s; }
+  .mini:hover { background: #f1f5f9; color: var(--ink); }
+  .mini.del:hover { background: #fef2f2; color: var(--danger); }
+
+  .empty { grid-column: 1 / -1; text-align: center; padding: 54px 20px; color: var(--sub); background: #fff; border-radius: 18px; box-shadow: var(--shadow); }
+  .empty .big { font-size: 42px; margin-bottom: 10px; }
+  .empty p { margin: 6px 0; font-size: 14px; }
+
+  .mask { position: fixed; inset: 0; background: rgba(15,23,42,.45); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; padding: 18px; z-index: 90; }
+  .mask.show { display: flex; }
+  .modal { width: 100%; max-width: 460px; background: #fff; border-radius: 22px; padding: 22px; box-shadow: 0 24px 60px rgba(15,23,42,.25); animation: rise .28s cubic-bezier(.2,.9,.3,1.2); }
+  @keyframes rise { from { transform: translateY(18px) scale(.97); opacity: 0 } to { transform: none; opacity: 1 } }
+  .modal h2 { margin: 0 0 16px; font-size: 18px; }
+  .field { margin-bottom: 13px; }
+  .field label { display: block; font-size: 12.5px; color: var(--sub); margin-bottom: 6px; font-weight: 600; }
+  .field input, .field select, .field textarea { width: 100%; border: 1px solid var(--line); border-radius: 12px; padding: 11px 13px; font-size: 14px; font-family: inherit; outline: none; background: #fbfdff; color: var(--ink); transition: border .18s, box-shadow .18s; }
+  .field input:focus, .field select:focus, .field textarea:focus { border-color: #93c5fd; box-shadow: 0 0 0 4px rgba(59,130,246,.1); background: #fff; }
+  .field textarea { resize: vertical; min-height: 62px; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .modal-actions { display: flex; gap: 10px; margin-top: 18px; }
+  .btn { flex: 1; border: none; padding: 13px; border-radius: 13px; font-size: 14.5px; font-weight: 700; cursor: pointer; }
+  .btn.ghost { background: #f1f5f9; color: var(--sub); }
+  .btn.primary { background: linear-gradient(135deg, var(--brand), var(--brand2)); color: #fff; box-shadow: 0 8px 18px rgba(59,130,246,.25); }
+  .btn:disabled { opacity: .6; cursor: default; }
+
+  .toast { position: fixed; left: 50%; bottom: 34px; transform: translateX(-50%) translateY(16px); background: rgba(31,42,61,.92); color: #fff; padding: 10px 18px; border-radius: 999px; font-size: 13px; opacity: 0; transition: all .28s; z-index: 120; pointer-events: none; max-width: 86vw; text-align: center; }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  .loading { grid-column: 1/-1; text-align: center; padding: 50px; color: var(--sub); font-size: 14px; }
+  .spinner { width: 26px; height: 26px; border: 3px solid #dbeafe; border-top-color: var(--brand); border-radius: 50%; margin: 0 auto 12px; animation: spin .8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg) } }
+
+  /* 登录页 */
+  .login-wrap { position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center; padding: 22px;
+    background: radial-gradient(900px 500px at 20% 0%, #dbeafe 0%, transparent 55%), radial-gradient(800px 500px at 100% 100%, #ede9fe 0%, transparent 55%), #f4f7fb; }
+  .login-card { width: 100%; max-width: 380px; background: #fff; border-radius: 26px; padding: 30px 26px 26px; box-shadow: 0 24px 60px rgba(31,42,61,.14); animation: rise .4s cubic-bezier(.2,.9,.3,1.1); }
+  .login-logo { width: 64px; height: 64px; border-radius: 20px; margin: 0 auto 16px; background: linear-gradient(135deg, var(--brand), var(--brand2)); display: grid; place-items: center; font-size: 30px; box-shadow: 0 12px 26px rgba(59,130,246,.32); }
+  .login-card h2 { margin: 0; text-align: center; font-size: 22px; }
+  .login-card .sub2 { text-align: center; font-size: 13px; color: var(--sub); margin: 7px 0 22px; }
+  .login-card .field input { padding: 13px 14px; font-size: 15px; }
+  .login-btn { width: 100%; border: none; padding: 14px; border-radius: 14px; font-size: 15.5px; font-weight: 800; color: #fff; cursor: pointer; background: linear-gradient(135deg, var(--brand), var(--brand2)); box-shadow: 0 10px 22px rgba(59,130,246,.28); margin-top: 6px; }
+  .login-btn:active { transform: scale(.98); }
+  .login-err { color: var(--danger); font-size: 12.5px; text-align: center; margin-top: 12px; min-height: 18px; }
+  .login-foot { text-align: center; font-size: 11.5px; color: #9aa7b8; margin-top: 18px; }
+
+  @media (max-width: 520px) {
+    .panel { gap: 14px; padding: 15px; }
+    .stats { gap: 16px; }
+    .stat b { font-size: 19px; }
+    .grid { grid-template-columns: 1fr; }
+    .top .titles h1 { font-size: 18px; }
+    .icon-btn { width: 36px; height: 36px; font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- 登录页 -->
+<div class="login-wrap" id="loginWrap">
+  <div class="login-card">
+    <div class="login-logo">📚</div>
+    <h2>我的复习中心</h2>
+    <p class="sub2">请登录后使用</p>
+    <div class="field">
+      <label>账号</label>
+      <input id="loginUser" placeholder="输入账号" autocomplete="username">
+    </div>
+    <div class="field">
+      <label>密码</label>
+      <input id="loginPwd" type="password" placeholder="输入密码" autocomplete="current-password">
+    </div>
+    <button class="login-btn" id="loginBtn">登 录</button>
+    <div class="login-err" id="loginErr"></div>
+    <p class="login-foot">仅限本人使用 · 账号由管理员分配</p>
+  </div>
+</div>
+
+<div class="app hidden" id="appWrap">
+  <div class="top">
+    <div class="logo">📚</div>
+    <div class="titles">
+      <h1>我的复习中心</h1>
+      <p><span class="dot" id="syncDot"></span><span id="syncText">正在加载…</span></p>
+    </div>
+    <div class="spacer"></div>
+    <button class="icon-btn" id="exportBtn" title="导出备份">⬇️</button>
+    <button class="icon-btn" id="logoutBtn" title="退出登录">🚪</button>
+  </div>
+
+  <div class="panel">
+    <div class="ring" id="ring" style="--p:0"><span id="ringText">0%</span></div>
+    <div class="stats">
+      <div class="stat"><b id="statTotal">0</b><small>资料总数</small></div>
+      <div class="stat ok"><b id="statDone">0</b><small>已复习</small></div>
+      <div class="stat todo"><b id="statLeft">0</b><small>待复习</small></div>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <div class="search"><input id="searchInput" placeholder="搜索资料名称、科目或备注…"></div>
+    <button class="add-btn" id="addBtn">＋ 添加资料</button>
+  </div>
+
+  <div class="cats" id="cats"></div>
+  <div class="grid" id="grid"><div class="loading"><div class="spinner"></div>正在加载资料…</div></div>
+</div>
+
+<div class="mask" id="mask">
+  <div class="modal">
+    <h2 id="modalTitle">添加资料</h2>
+    <input type="hidden" id="editId">
+    <div class="field">
+      <label>资料名称 <span style="color:#ef4444">*</span></label>
+      <input id="fTitle" placeholder="例如：中三数学 二次方程 练习题" required>
+    </div>
+    <div class="row2">
+      <div class="field">
+        <label>科目</label>
+        <input id="fSubject" list="subjectList" placeholder="数学">
+        <datalist id="subjectList"></datalist>
+      </div>
+      <div class="field">
+        <label>类型</label>
+        <select id="fType">
+          <option value="practice">📝 练习题</option>
+          <option value="book">📖 电子课本</option>
+          <option value="note">📄 笔记</option>
+          <option value="video">🎬 视频</option>
+          <option value="other">📌 其他</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label>链接 / 文件路径</label>
+      <input id="fLink" placeholder="https://… 或 资料/数学练习.pdf">
+    </div>
+    <div class="field">
+      <label>备注</label>
+      <textarea id="fNote" placeholder="例如：第 3 章，重点做第 5-12 题"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn ghost" id="cancelBtn">取消</button>
+      <button class="btn primary" id="saveBtn">保存</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var BASE_URL = 'https://baas.kuafuai.net/baas-api';
+  var API_KEY = 'baas_O3oFXlfu';
+  var TABLE = 'study_items';
+
+  var TYPES = {
+    practice: { label: '📝 练习题', cls: 't-practice' },
+    book: { label: '📖 电子课本', cls: 't-book' },
+    note: { label: '📄 笔记', cls: 't-note' },
+    video: { label: '🎬 视频', cls: 't-video' },
+    other: { label: '📌 其他', cls: 't-other' }
+  };
+  var DEFAULT_SUBJECTS = ['中文', '英文', '数学', '科学', '人文', '其他'];
+
+  var client = null;
+  var user = null;
+  var data = [];
+  var currentCat = '全部';
+  var keyword = '';
+
+  var el = {};
+  ['grid','cats','ring','ringText','statTotal','statDone','statLeft','searchInput','mask','modalTitle','editId',
+   'fTitle','fSubject','fType','fLink','fNote','subjectList','toast','syncDot','syncText','loginWrap','appWrap',
+   'loginUser','loginPwd','loginBtn','loginErr'].forEach(function (id) { el[id] = document.getElementById(id); });
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (m) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m];
+    });
+  }
+  function nowStr() {
+    var d = new Date();
+    function p(n) { return n < 10 ? '0' + n : '' + n; }
+    return d.getFullYear() + '-' + p(d.getMonth()+1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes()) + ':' + p(d.getSeconds());
+  }
+  function setSync(on, text) {
+    el.syncDot.className = 'dot' + (on ? ' on' : '');
+    el.syncText.textContent = text;
+  }
+  var toastTimer = null;
+  function toast(msg) {
+    el.toast.textContent = msg;
+    el.toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.toast.classList.remove('show'); }, 2200);
+  }
+
+  function extractList(res) {
+    if (!res) return [];
+    var d = res.data;
+    if (Array.isArray(d)) return d;
+    if (d && Array.isArray(d.list)) return d.list;
+    if (d && Array.isArray(d.records)) return d.records;
+    if (d && Array.isArray(d.rows)) return d.rows;
+    return [];
+  }
+
+  /* ---------- 登录 ---------- */
+  function showLogin() {
+    el.loginWrap.classList.remove('hidden');
+    el.appWrap.classList.add('hidden');
+  }
+  function showApp() {
+    el.loginWrap.classList.add('hidden');
+    el.appWrap.classList.remove('hidden');
+  }
+
+  async function doLogin() {
+    var name = el.loginUser.value.trim();
+    var pwd = el.loginPwd.value;
+    el.loginErr.textContent = '';
+    if (!name || !pwd) { el.loginErr.textContent = '请输入账号和密码'; return; }
+    el.loginBtn.disabled = true;
+    el.loginBtn.textContent = '登录中…';
+    try {
+      var res = await client.auth.login({ user_name: name, password: pwd });
+      if (res && res.success) {
+        var info = await client.auth.getUser();
+        if (info && info.success && info.data) {
+          user = info.data;
+          el.loginPwd.value = '';
+          showApp();
+          await startApp();
+          return;
+        }
+      }
+      el.loginErr.textContent = (res && res.message) ? res.message : '账号或密码不正确';
+    } catch (e) {
+      el.loginErr.textContent = '登录失败，请检查网络后重试';
+    } finally {
+      el.loginBtn.disabled = false;
+      el.loginBtn.textContent = '登 录';
+    }
+  }
+
+  /* ---------- 数据 ---------- */
+  function ownerName() {
+    if (!user) return '';
+    return user.user_name || user.phone || user.email || '';
+  }
+
+  async function loadData() {
+    if (!client || !user) return false;
+    setSync(false, '正在同步…');
+    try {
+      var res = await client.db.from(TABLE).list().eq('owner', ownerName()).order('id', 'desc');
+      if (res && res.success) {
+        data = extractList(res).map(function (r) {
+          return {
+            id: r.id, title: r.title || '', subject: r.subject || '其他',
+            type: TYPES[r.type] ? r.type : 'other', link: r.link || '', note: r.note || '', done: !!r.done
+          };
+        });
+        setSync(true, '已连接云端 · ' + ownerName());
+        cache();
+        return true;
+      }
+      throw new Error(res && res.message ? res.message : 'load failed');
+    } catch (e) {
+      setSync(false, '同步失败 · 显示本地缓存');
+      restore();
+      return false;
+    }
+  }
+
+  function cacheKey() { return 'study_cache_v2_' + ownerName(); }
+  function cache() { try { localStorage.setItem(cacheKey(), JSON.stringify(data)); } catch (e) {} }
+  function restore() { try { var r = localStorage.getItem(cacheKey()); data = r ? JSON.parse(r) : []; } catch (e) { data = []; } }
+
+  async function insertRow(obj) {
+    try {
+      var res = await client.db.from(TABLE).insert().values({
+        owner: ownerName(), title: obj.title, subject: obj.subject, type: obj.type,
+        link: obj.link, note: obj.note, done: !!obj.done, updated_at: nowStr()
+      });
+      if (res && res.success) return res.data;
+      toast('保存失败：' + (res && res.message ? res.message : '未知错误'));
+    } catch (e) { toast('网络异常，已先保存在本机'); }
+    return null;
+  }
+  async function updateRow(id, patch) {
+    if (id == null) return;
+    patch.updated_at = nowStr();
+    try {
+      var res = await client.db.from(TABLE).update().set(patch).eq('id', id);
+      if (!res || !res.success) toast('同步失败，请稍后刷新');
+    } catch (e) { toast('同步失败，请稍后刷新'); }
+  }
+  async function deleteRow(id) {
+    if (id == null) return;
+    try {
+      var res = await client.db.from(TABLE).delete().eq('id', id);
+      if (!res || !res.success) toast('云端删除失败');
+    } catch (e) { toast('云端删除失败'); }
+  }
+
+  /* ---------- 渲染 ---------- */
+  function subjects() {
+    var set = {};
+    DEFAULT_SUBJECTS.forEach(function (s) { set[s] = 1; });
+    data.forEach(function (d) { if (d.subject) set[d.subject] = 1; });
+    return Object.keys(set);
+  }
+  function renderCats() {
+    var list = ['全部'].concat(subjects());
+    el.cats.innerHTML = '';
+    list.forEach(function (c) {
+      var b = document.createElement('button');
+      b.className = 'cat' + (c === currentCat ? ' active' : '');
+      b.textContent = c;
+      b.onclick = function () { currentCat = c; renderCats(); render(); };
+      el.cats.appendChild(b);
+    });
+    el.subjectList.innerHTML = subjects().map(function (s) { return '<option value="' + esc(s) + '">'; }).join('');
+  }
+  function filtered() {
+    var kw = keyword.trim().toLowerCase();
+    return data.filter(function (d) {
+      if (currentCat !== '全部' && d.subject !== currentCat) return false;
+      if (!kw) return true;
+      return (d.title + ' ' + d.subject + ' ' + (d.note || '')).toLowerCase().indexOf(kw) > -1;
+    }).sort(function (a, b) { return (a.done ? 1 : 0) - (b.done ? 1 : 0); });
+  }
+  function render() {
+    var list = filtered();
+    el.grid.innerHTML = '';
+    if (!list.length) {
+      var e = document.createElement('div');
+      e.className = 'empty';
+      e.innerHTML = '<div class="big">🗂️</div><p><b>这里还是空的</b></p><p>点「＋ 添加资料」，把练习题、电子课本放进来吧</p>';
+      el.grid.appendChild(e);
+    }
+    list.forEach(function (d) {
+      var t = TYPES[d.type] || TYPES.other;
+      var item = document.createElement('div');
+      item.className = 'item' + (d.done ? ' done' : '');
+      item.innerHTML =
+        '<div class="item-head"><span class="type ' + t.cls + '">' + t.label + '</span><span class="name">' + esc(d.title) + '</span></div>' +
+        '<div class="meta"><span class="subject">' + esc(d.subject || '未分类') + '</span></div>' +
+        (d.note ? '<p class="note">' + esc(d.note) + '</p>' : '') +
+        (d.link ? '<a class="link" href="' + esc(d.link) + '" target="_blank" rel="noopener">打开资料 ↗</a>' : '<span class="link" style="color:#9aa7b8;font-weight:500">未添加链接</span>') +
+        '<div class="item-foot"><label class="check"><input type="checkbox" ' + (d.done ? 'checked' : '') + '> 已复习</label><span class="foot-spacer"></span>' +
+        '<button class="mini edit" title="编辑">✏️</button><button class="mini del" title="删除">🗑️</button></div>';
+
+      item.querySelector('.check input').onchange = function (e) {
+        d.done = e.target.checked; cache(); render();
+        updateRow(d.id, { done: d.done });
+        toast(d.done ? '已完成：' + d.title : '已标记未复习');
+      };
+      item.querySelector('.edit').onclick = function () { openModal(d); };
+      item.querySelector('.del').onclick = function () { askDelete(d); };
+      el.grid.appendChild(item);
+    });
+    updateStats();
+  }
+  function updateStats() {
+    var total = data.length;
+    var done = data.filter(function (d) { return d.done; }).length;
+    var p = total ? Math.round(done / total * 100) : 0;
+    el.statTotal.textContent = total;
+    el.statDone.textContent = done;
+    el.statLeft.textContent = total - done;
+    el.ring.style.setProperty('--p', p);
+    el.ringText.textContent = p + '%';
+  }
+
+  /* ---------- 弹窗 ---------- */
+  function openModal(item) {
+    el.editId.value = item ? item.id : '';
+    el.modalTitle.textContent = item ? '编辑资料' : '添加资料';
+    el.fTitle.value = item ? item.title : '';
+    el.fSubject.value = item ? item.subject : (currentCat === '全部' ? '' : currentCat);
+    el.fType.value = item ? item.type : 'practice';
+    el.fLink.value = item ? (item.link || '') : '';
+    el.fNote.value = item ? (item.note || '') : '';
+    el.mask.classList.add('show');
+    setTimeout(function () { el.fTitle.focus(); }, 60);
+  }
+  function closeModal() { el.mask.classList.remove('show'); }
+
+  async function saveItem() {
+    var title = el.fTitle.value.trim();
+    if (!title) { toast('请填写资料名称'); el.fTitle.focus(); return; }
+    var obj = {
+      title: title,
+      subject: el.fSubject.value.trim() || '其他',
+      type: el.fType.value,
+      link: el.fLink.value.trim(),
+      note: el.fNote.value.trim()
+    };
+    var id = el.editId.value;
+    if (id) {
+      var target = data.find(function (d) { return String(d.id) === String(id); });
+      if (target) Object.assign(target, obj);
+      cache(); closeModal(); renderCats(); render();
+      updateRow(id, { title: obj.title, subject: obj.subject, type: obj.type, link: obj.link, note: obj.note });
+      toast('已更新');
+    } else {
+      obj.id = null; obj.done = false;
+      data.unshift(obj);
+      cache(); closeModal(); renderCats(); render();
+      toast('已添加：' + title);
+      var newId = await insertRow(obj);
+      if (newId != null) { obj.id = newId; cache(); render(); }
+    }
+  }
+
+  function askDelete(d) {
+    if (!confirm('确定删除「' + d.title + '」吗？\n删除后无法恢复。')) return;
+    data = data.filter(function (x) { return x !== d; });
+    cache(); renderCats(); render();
+    deleteRow(d.id);
+    toast('已删除');
+  }
+
+  /* ---------- 启动 ---------- */
+  async function startApp() {
+    el.grid.innerHTML = '<div class="loading"><div class="spinner"></div>正在加载资料…</div>';
+    var ok = await loadData();
+    if (!ok) restore();
+    renderCats(); render();
+    if (ok && data.length === 0 && !localStorage.getItem('study_seeded_v2_' + ownerName())) {
+      try { localStorage.setItem('study_seeded_v2_' + ownerName(), '1'); } catch (e) {}
+      var seeds = [
+        { title: '中三数学 · 二次方程练习', subject: '数学', type: 'practice', link: '', note: '课本 P.45 例 3-6 先看再做', done: false },
+        { title: '中三科学 · 电子课本', subject: '科学', type: 'book', link: '', note: '第 4 章 力与运动', done: false },
+        { title: '英文 · 作文好句整理', subject: '英文', type: 'note', link: '', note: '背 20 个连接词和开头句', done: true }
+      ];
+      for (var i = 0; i < seeds.length; i++) {
+        var nid = await insertRow(seeds[i]);
+        if (nid != null) { seeds[i].id = nid; data.push(seeds[i]); }
+      }
+      cache(); renderCats(); render();
+    }
+  }
+
+  async function boot() {
+    try {
+      client = window.aipexbase.createClient({ baseUrl: BASE_URL, apiKey: API_KEY });
+    } catch (e) {
+      el.loginErr.textContent = '云端组件加载失败，请刷新页面重试';
+      showLogin();
+      return;
+    }
+    // 已登录则直接进入
+    try {
+      var info = await client.auth.getUser();
+      if (info && info.success && info.data) {
+        user = info.data;
+        showApp();
+        await startApp();
+        return;
+      }
+    } catch (e) {}
+    showLogin();
+  }
+
+  /* ---------- 事件 ---------- */
+  el.loginBtn.onclick = doLogin;
+  el.loginPwd.addEventListener('keydown', function (e) { if (e.key === 'Enter') doLogin(); });
+  el.loginUser.addEventListener('keydown', function (e) { if (e.key === 'Enter') el.loginPwd.focus(); });
+
+  document.getElementById('addBtn').onclick = function () { openModal(null); };
+  document.getElementById('cancelBtn').onclick = closeModal;
+  document.getElementById('saveBtn').onclick = saveItem;
+  el.mask.onclick = function (e) { if (e.target === el.mask) closeModal(); };
+  el.searchInput.oninput = function (e) { keyword = e.target.value; render(); };
+
+  document.getElementById('exportBtn').onclick = function () {
+    var blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = '复习中心备份_' + new Date().toISOString().slice(0, 10) + '.json';
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+    toast('已导出备份');
+  };
+
+  document.getElementById('logoutBtn').onclick = async function () {
+    if (!confirm('确定退出登录吗？')) return;
+    try { await client.auth.logout(); } catch (e) {}
+    user = null; data = [];
+    showLogin();
+  };
+
+  boot();
+})();
+</script>
+</body>
+</html>
