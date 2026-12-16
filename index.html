@@ -51,10 +51,16 @@
   .add-btn { border: none; padding: 0 18px; border-radius: 14px; color: #fff; font-weight: 700; font-size: 14.5px; background: linear-gradient(135deg, var(--brand), var(--brand2)); cursor: pointer; box-shadow: 0 8px 18px rgba(59,130,246,.28); white-space: nowrap; transition: transform .15s; }
   .add-btn:active { transform: scale(.96); }
 
-  .cats { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 12px; scrollbar-width: none; }
-  .cats::-webkit-scrollbar { display: none; }
-  .cat { flex: 0 0 auto; border: 1px solid var(--line); background: #fff; color: var(--sub); padding: 8px 15px; border-radius: 999px; font-size: 13.5px; cursor: pointer; transition: all .18s; }
+  .layout { display: flex; gap: 14px; align-items: flex-start; }
+  .side { flex: 0 0 172px; position: sticky; top: 12px; }
+  .main { flex: 1; min-width: 0; }
+  .cats { display: flex; flex-direction: column; gap: 6px; }
+  .cat { width: 100%; text-align: left; border: 1px solid var(--line); background: #fff; color: var(--sub); padding: 10px 12px; border-radius: 12px; font-size: 13.5px; cursor: pointer; transition: all .18s; line-height: 1.35; word-break: break-word; }
+  .cat:hover { border-color: #bfdbfe; color: var(--ink); }
   .cat.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .subcats { display: flex; gap: 8px; margin-bottom: 12px; }
+  .subcat { border: 1px solid var(--line); background: #fff; color: var(--sub); padding: 7px 14px; border-radius: 999px; font-size: 13px; cursor: pointer; transition: all .18s; }
+  .subcat.active { background: linear-gradient(135deg, var(--brand), var(--brand2)); color: #fff; border-color: transparent; }
 
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
   .item { background: var(--card); border-radius: 18px; padding: 16px; box-shadow: var(--shadow); border: 1px solid transparent; display: flex; flex-direction: column; gap: 10px; transition: transform .18s, box-shadow .18s; }
@@ -123,6 +129,13 @@
   .login-err { color: var(--danger); font-size: 12.5px; text-align: center; margin-top: 12px; min-height: 18px; }
   .login-foot { text-align: center; font-size: 11.5px; color: #9aa7b8; margin-top: 18px; }
 
+  @media (max-width: 640px) {
+    .layout { flex-direction: column; }
+    .side { flex: none; width: 100%; position: static; }
+    .cats { flex-direction: row; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+    .cats::-webkit-scrollbar { display: none; }
+    .cat { width: auto; flex: 0 0 auto; white-space: nowrap; text-align: center; border-radius: 999px; padding: 8px 14px; }
+  }
   @media (max-width: 520px) {
     .panel { gap: 14px; padding: 15px; }
     .stats { gap: 16px; }
@@ -182,8 +195,13 @@
     <button class="add-btn" id="addBtn">＋ 添加资料</button>
   </div>
 
-  <div class="cats" id="cats"></div>
-  <div class="grid" id="grid"><div class="loading"><div class="spinner"></div>正在加载资料…</div></div>
+  <div class="layout">
+    <aside class="side"><div class="cats" id="cats"></div></aside>
+    <main class="main">
+      <div class="subcats" id="subcats"></div>
+      <div class="grid" id="grid"><div class="loading"><div class="spinner"></div>正在加载资料…</div></div>
+    </main>
+  </div>
 </div>
 
 <div class="mask" id="mask">
@@ -243,18 +261,19 @@
     video: { label: '🎬 视频', cls: 't-video' },
     other: { label: '📌 其他', cls: 't-other' }
   };
-  var DEFAULT_SUBJECTS = ['地理', '科学 (Oxford)', '科学（雅集）', '世界历史', '数学（牛津）', '英文 (Oxford)', '中国历史', '中文（教图）', '中文（启思）', 'CES（雅集）', 'ICT (UPEP)', 'ICT（教育）'];
-  var LEGACY_SUBJECT_MAP = { '数学': '数学（牛津）', '科学': '科学 (Oxford)', '英文': '英文 (Oxford)' };
+  var DEFAULT_SUBJECTS = ['地理', '化学', '生物', '世界历史', '数学（牛津）', '物理', '英文 (Oxford)', '中国历史', '中文（教图）', '中文（启思）', 'CES（雅集）', 'ICT (UPEP)', 'ICT（教育）'];
+  var LEGACY_SUBJECT_MAP = { '数学': '数学（牛津）', '科学': '生物', '英文': '英文 (Oxford)' };
   function normalizeSubject(s) { s = (s || '').trim() || '其他'; return LEGACY_SUBJECT_MAP[s] || s; }
 
   var client = null;
   var user = null;
   var data = [];
-  var currentCat = '全部';
+  var currentCat = DEFAULT_SUBJECTS[0];
+  var currentType = 'all';
   var keyword = '';
 
   var el = {};
-  ['grid','cats','ring','ringText','statTotal','statDone','statLeft','searchInput','mask','modalTitle','editId',
+  ['grid','cats','subcats','ring','ringText','statTotal','statDone','statLeft','searchInput','mask','modalTitle','editId',
    'fTitle','fSubject','fType','fLink','fNote','subjectList','toast','syncDot','syncText','loginWrap','appWrap',
    'loginUser','loginPwd','loginBtn','loginErr'].forEach(function (id) { el[id] = document.getElementById(id); });
 
@@ -397,21 +416,33 @@
     return Object.keys(set);
   }
   function renderCats() {
-    var list = ['全部'].concat(subjects());
+    var list = subjects();
     el.cats.innerHTML = '';
     list.forEach(function (c) {
       var b = document.createElement('button');
       b.className = 'cat' + (c === currentCat ? ' active' : '');
       b.textContent = c;
-      b.onclick = function () { currentCat = c; renderCats(); render(); };
+      b.onclick = function () { currentCat = c; currentType = 'all'; renderCats(); renderSubcats(); render(); };
       el.cats.appendChild(b);
     });
     el.subjectList.innerHTML = subjects().map(function (s) { return '<option value="' + esc(s) + '">'; }).join('');
   }
+  function renderSubcats() {
+    var subs = [ { key: 'all', label: '全部' }, { key: 'practice', label: '练习题' } ];
+    el.subcats.innerHTML = '';
+    subs.forEach(function (x) {
+      var b = document.createElement('button');
+      b.className = 'subcat' + (x.key === currentType ? ' active' : '');
+      b.textContent = x.label;
+      b.onclick = function () { currentType = x.key; renderSubcats(); render(); };
+      el.subcats.appendChild(b);
+    });
+  }
   function filtered() {
     var kw = keyword.trim().toLowerCase();
     return data.filter(function (d) {
-      if (currentCat !== '全部' && d.subject !== currentCat) return false;
+      if (currentCat && d.subject !== currentCat) return false;
+      if (currentType === 'practice' && d.type !== 'practice') return false;
       if (!kw) return true;
       return (d.title + ' ' + d.subject + ' ' + (d.note || '')).toLowerCase().indexOf(kw) > -1;
     }).sort(function (a, b) { return (a.done ? 1 : 0) - (b.done ? 1 : 0); });
@@ -464,7 +495,7 @@
     el.editId.value = item ? item.id : '';
     el.modalTitle.textContent = item ? '编辑资料' : '添加资料';
     el.fTitle.value = item ? item.title : '';
-    el.fSubject.value = item ? item.subject : (currentCat === '全部' ? '' : currentCat);
+    el.fSubject.value = item ? item.subject : currentCat;
     el.fType.value = item ? item.type : 'practice';
     el.fLink.value = item ? (item.link || '') : '';
     el.fNote.value = item ? (item.note || '') : '';
@@ -513,20 +544,7 @@
     el.grid.innerHTML = '<div class="loading"><div class="spinner"></div>正在加载资料…</div>';
     var ok = await loadData();
     if (!ok) restore();
-    renderCats(); render();
-    if (ok && data.length === 0 && !localStorage.getItem('study_seeded_v2_' + ownerName())) {
-      try { localStorage.setItem('study_seeded_v2_' + ownerName(), '1'); } catch (e) {}
-      var seeds = [
-        { title: '中三数学 · 二次方程练习', subject: '数学（牛津）', type: 'practice', link: '', note: '课本 P.45 例 3-6 先看再做', done: false },
-        { title: '中三科学 · 电子课本', subject: '科学 (Oxford)', type: 'book', link: '', note: '第 4 章 力与运动', done: false },
-        { title: '英文 · 作文好句整理', subject: '英文 (Oxford)', type: 'note', link: '', note: '背 20 个连接词和开头句', done: true }
-      ];
-      for (var i = 0; i < seeds.length; i++) {
-        var nid = await insertRow(seeds[i]);
-        if (nid != null) { seeds[i].id = nid; data.push(seeds[i]); }
-      }
-      cache(); renderCats(); render();
-    }
+    renderCats(); renderSubcats(); render();
   }
 
   async function boot() {
