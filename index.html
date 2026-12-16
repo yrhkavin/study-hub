@@ -450,7 +450,7 @@
   function render() {
     var list = filtered();
     el.grid.innerHTML = '';
-    if (currentType === 'practice' && currentCat === '生物') {
+    if (currentCat === '生物' && (currentType === 'practice' || currentType === 'all')) {
       var qc = document.createElement('a');
       qc.href = 'quiz.html';
       qc.className = 'item';
