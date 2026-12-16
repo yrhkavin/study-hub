@@ -163,6 +163,7 @@
       <p><span class="dot" id="syncDot"></span><span id="syncText">正在加载…</span></p>
     </div>
     <div class="spacer"></div>
+    <button class="icon-btn" id="pwdBtn" title="修改密码">🔑</button>
     <button class="icon-btn" id="exportBtn" title="导出备份">⬇️</button>
     <button class="icon-btn" id="logoutBtn" title="退出登录">🚪</button>
   </div>
@@ -557,6 +558,8 @@
   document.getElementById('saveBtn').onclick = saveItem;
   el.mask.onclick = function (e) { if (e.target === el.mask) closeModal(); };
   el.searchInput.oninput = function (e) { keyword = e.target.value; render(); };
+
+  document.getElementById('pwdBtn').onclick = function () { window.location.href = 'change-password.html'; };
 
   document.getElementById('exportBtn').onclick = function () {
     var blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
