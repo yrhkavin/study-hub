@@ -243,7 +243,9 @@
     video: { label: '🎬 视频', cls: 't-video' },
     other: { label: '📌 其他', cls: 't-other' }
   };
-  var DEFAULT_SUBJECTS = ['中文', '英文', '数学', '科学', '人文', '其他'];
+  var DEFAULT_SUBJECTS = ['地理', '科学 (Oxford)', '科学（雅集）', '世界历史', '数学（牛津）', '英文 (Oxford)', '中国历史', '中文（教图）', '中文（启思）', 'CES（雅集）', 'ICT (UPEP)', 'ICT（教育）'];
+  var LEGACY_SUBJECT_MAP = { '数学': '数学（牛津）', '科学': '科学 (Oxford)', '英文': '英文 (Oxford)' };
+  function normalizeSubject(s) { s = (s || '').trim() || '其他'; return LEGACY_SUBJECT_MAP[s] || s; }
 
   var client = null;
   var user = null;
@@ -340,7 +342,7 @@
       if (res && res.success) {
         data = extractList(res).map(function (r) {
           return {
-            id: r.id, title: r.title || '', subject: r.subject || '其他',
+            id: r.id, title: r.title || '', subject: normalizeSubject(r.subject),
             type: TYPES[r.type] ? r.type : 'other', link: r.link || '', note: r.note || '', done: !!r.done
           };
         });
@@ -515,9 +517,9 @@
     if (ok && data.length === 0 && !localStorage.getItem('study_seeded_v2_' + ownerName())) {
       try { localStorage.setItem('study_seeded_v2_' + ownerName(), '1'); } catch (e) {}
       var seeds = [
-        { title: '中三数学 · 二次方程练习', subject: '数学', type: 'practice', link: '', note: '课本 P.45 例 3-6 先看再做', done: false },
-        { title: '中三科学 · 电子课本', subject: '科学', type: 'book', link: '', note: '第 4 章 力与运动', done: false },
-        { title: '英文 · 作文好句整理', subject: '英文', type: 'note', link: '', note: '背 20 个连接词和开头句', done: true }
+        { title: '中三数学 · 二次方程练习', subject: '数学（牛津）', type: 'practice', link: '', note: '课本 P.45 例 3-6 先看再做', done: false },
+        { title: '中三科学 · 电子课本', subject: '科学 (Oxford)', type: 'book', link: '', note: '第 4 章 力与运动', done: false },
+        { title: '英文 · 作文好句整理', subject: '英文 (Oxford)', type: 'note', link: '', note: '背 20 个连接词和开头句', done: true }
       ];
       for (var i = 0; i < seeds.length; i++) {
         var nid = await insertRow(seeds[i]);
