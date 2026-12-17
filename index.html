@@ -146,7 +146,7 @@
     $('unitTitle').textContent = sub.name + ' · ' + (units[0].unit || '章节');
     $('chapterList').innerHTML = '<div class="loading">正在加载章节…</div>';
     try {
-      var r = await fetch(units[0].root + 'index.json', { cache: 'no-store' });
+      var r = await fetch(units[0].root + 'index.json?v=' + Date.now(), { cache: 'no-store' });
       var idx = await r.json();
       $('unitTitle').textContent = sub.name + ' · ' + (idx.unit || units[0].unit || '');
       var box = $('chapterList');
@@ -165,7 +165,7 @@
 
   async function loadSubjects() {
     try {
-      var r = await fetch(SUBJECTS, { cache: 'no-store' });
+      var r = await fetch(SUBJECTS + '?v=' + Date.now(), { cache: 'no-store' });
       var j = await r.json();
       subjects = j.subjects || [];
     } catch (e) { subjects = []; }
