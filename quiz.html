@@ -369,12 +369,20 @@
 
   (async function guard() {
     var ok = false;
-    try {
-      var c = window.aipexbase.createClient({ baseUrl: 'https://study-hub-proxy.yrhkavin.workers.dev', apiKey: 'worker-proxy' });
-      var info = await c.auth.getUser();
-      ok = !!(info && info.success && info.data);
-    } catch (e) {}
-    if (!ok) { location.replace('index.html?next=quiz.html'); return; }
+    // 像 Teams 一样：本地有登录令牌就直接视为已登录，不再请求网络验证
+    try { ok = !!localStorage.getItem('baas_token'); } catch (e) {}
+    if (!ok) {
+      try {
+        var c = window.aipexbase.createClient({ baseUrl: 'https://study-hub-proxy.yrhkavin.workers.dev', apiKey: 'worker-proxy' });
+        var info = await c.auth.getUser();
+        ok = !!(info && info.success && info.data);
+      } catch (e) {}
+    }
+    if (!ok) {
+      var back = location.pathname.split('/').pop() + location.search;
+      location.replace('index.html?next=' + encodeURIComponent(back));
+      return;
+    }
     document.body.classList.add('authed');
     var g = $('authGate'); if (g) g.parentNode.removeChild(g);
     loadIndex().then(function () {
