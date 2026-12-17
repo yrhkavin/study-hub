@@ -140,7 +140,7 @@
   }
 
   async function loadIndex() {
-    var r = await fetch(DATA_ROOT + 'index.json', { cache: 'no-store' });
+    var r = await fetch(DATA_ROOT + 'index.json?v=' + Date.now(), { cache: 'no-store' });
     index = await r.json();
     $('pageTitle').textContent = index.subject + ' · ' + index.unit + ' 在线练习';
     var box = $('chapterList');
@@ -155,7 +155,7 @@
   }
 
   async function openSection(s) {
-    var r = await fetch(DATA_ROOT + s.file, { cache: 'no-store' });
+    var r = await fetch(DATA_ROOT + s.file + '?v=' + Date.now(), { cache: 'no-store' });
     section = await r.json();
     $('typeTitle').textContent = index.subject + ' · ' + s.title + ' — 选择题型';
     $('pageSub').textContent = s.title + ' · 选择要练习的题型';
