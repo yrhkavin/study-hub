@@ -319,6 +319,11 @@
     el.appWrap.classList.remove('hidden');
   }
 
+  function nextTarget() {
+    var m = /[?&]next=([^&]+)/.exec(location.search);
+    return m ? decodeURIComponent(m[1]) : '';
+  }
+
   async function doLogin() {
     var name = el.loginUser.value.trim();
     var pwd = el.loginPwd.value;
@@ -333,6 +338,8 @@
         if (info && info.success && info.data) {
           user = info.data;
           el.loginPwd.value = '';
+          var nt = nextTarget();
+          if (nt) { location.replace(nt); return; }
           showApp();
           await startApp();
           return;
@@ -570,6 +577,8 @@
       var info = await client.auth.getUser();
       if (info && info.success && info.data) {
         user = info.data;
+        var nt0 = nextTarget();
+        if (nt0) { location.replace(nt0); return; }
         showApp();
         await startApp();
         return;
