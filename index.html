@@ -112,6 +112,25 @@
     $('loginWrap').classList.remove('hidden');
     $('appWrap').classList.add('hidden');
   }
+  function cachedUser() {
+    try { var raw = localStorage.getItem('sh_user'); return raw ? JSON.parse(raw) : null; } catch (e) { return null; }
+  }
+  function saveUser(u) {
+    try { if (u) localStorage.setItem('sh_user', JSON.stringify(u)); } catch (e) {}
+  }
+  function clearUser() {
+    try { localStorage.removeItem('sh_user'); } catch (e) {}
+  }
+  function hasToken() {
+    try { return !!localStorage.getItem('baas_token'); } catch (e) { return false; }
+  }
+  async function enterApp(u) {
+    user = u;
+    var nt = nextTarget();
+    if (nt) { location.replace(nt); return; }
+    showApp();
+    await loadSubjects();
+  }
   function showApp() {
     $('loginWrap').classList.add('hidden');
     $('appWrap').classList.remove('hidden');
@@ -188,6 +207,7 @@
         var info = await client.auth.getUser();
         if (info && info.success && info.data) {
           user = info.data;
+          saveUser(user);
           $('loginPwd').value = '';
           var nt = nextTarget();
           if (nt) { location.replace(nt); return; }
@@ -213,17 +233,15 @@
       showLogin();
       return;
     }
-    try {
-      var info = await client.auth.getUser();
-      if (info && info.success && info.data) {
-        user = info.data;
-        var nt = nextTarget();
-        if (nt) { location.replace(nt); return; }
-        showApp();
-        await loadSubjects();
-        return;
-      }
-    } catch (e) {}
+    // 像 Teams 一样自动检测登录状态：本地有登录令牌就直接进入，不闪登录页
+    if (hasToken()) {
+      enterApp(cachedUser() || {});
+      // 后台静默校验，成功则刷新缓存；网络失败或过期不影响本地使用
+      client.auth.getUser().then(function (info) {
+        if (info && info.success && info.data) saveUser(info.data);
+      }).catch(function () {});
+      return;
+    }
     showLogin();
   }
 
@@ -234,6 +252,7 @@
   $('logoutBtn').onclick = async function () {
     if (!confirm('确定退出登录吗？')) return;
     try { await client.auth.logout(); } catch (e) {}
+    clearUser();
     user = null;
     showLogin();
   };
