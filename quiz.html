@@ -27,7 +27,7 @@
   .progress { font-size:12.5px; color:var(--sub); margin-bottom:10px; display:flex; justify-content:space-between; }
   .bar { height:6px; background:#eef2f7; border-radius:99px; overflow:hidden; margin-bottom:16px; }
   .bar > i { display:block; height:100%; background:linear-gradient(90deg,var(--brand),var(--brand2)); width:0; transition: width .25s; }
-  .stem { font-size:16px; line-height:1.65; margin:0 0 6px; }
+  .stem { font-size:16px; line-height:1.65; margin:0 0 6px; white-space:pre-wrap; }
   .marks { font-size:12.5px; color:var(--sub); margin-bottom:10px; }
   .imgs { display:grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin:12px 0; }
   .imgs img { max-width:100%; max-height:190px; width:auto; border-radius:12px; border:1px solid var(--line); background:#fff; object-fit:contain; }
@@ -42,6 +42,9 @@
   .opt.correct .k { background:#16a34a; color:#fff; }
   .opt.wrong { border-color:#fda4af; background:#fff1f2; }
   .opt.wrong .k { background:#e11d48; color:#fff; }
+  .opt.sel { border-color:#3b82f6; background:#eff6ff; box-shadow:0 0 0 2px rgba(59,130,246,.18); }
+  .opt.sel .k { background:#3b82f6; color:#fff; }
+  .opt.sel::after { content:"✓ 已选"; margin-left:auto; font-size:12px; color:#2563eb; font-weight:700; white-space:nowrap; }
   .opt img { max-width:110px; border-radius:8px; }
   .opt.disabled { cursor:default; }
   .fb { margin-top:14px; border-radius:14px; padding:14px; font-size:14.5px; line-height:1.65; }
@@ -122,6 +125,13 @@
     }
     return a;
   }
+  function fmtStem(t) {
+    return String(t == null ? '' : t)
+      .replace(/\t/g, ' ')
+      .replace(/[ \u3000]*\((a|b|c|d|e|f|g|h)\)[ \t]*/g, '\n\n($1) ')
+      .replace(/\n{3,}/g, '\n\n')
+      .replace(/^\s+/, '');
+  }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   var current = 'viewChapters';
   function show(v) {
@@ -179,7 +189,7 @@
 
     var html = '';
     if (q.passage) html += '<div class="muted" style="margin-bottom:10px;white-space:pre-wrap">' + esc(q.passage) + '</div>';
-    html += '<p class="stem">' + esc(q.stem) + '</p>';
+    html += '<p class="stem">' + esc(fmtStem(q.stem)) + '</p>';
     if (q.marks) html += '<div class="marks">' + q.marks + ' 分</div>';
     if (q.images && q.images.length) {
       html += '<div class="imgs">' + q.images.map(function (u) { return '<img src="' + esc(u) + '" alt="">'; }).join('') + '</div>';
@@ -252,9 +262,9 @@
         b.innerHTML = '<span class="k">' + keys[j] + '</span><span>' + esc(o) + '</span>';
         b.onclick = function () {
           if (q.__done) return;
-          Array.prototype.forEach.call(area.children, function (c) { c.style.borderColor = ''; });
+          Array.prototype.forEach.call(area.children, function (c) { c.classList.remove('sel'); });
           q.__sel[i] = j;
-          b.style.borderColor = '#93c5fd';
+          b.classList.add('sel');
         };
         area.appendChild(b);
       });
@@ -367,7 +377,14 @@
     if (!ok) { location.replace('index.html?next=quiz.html'); return; }
     document.body.classList.add('authed');
     var g = $('authGate'); if (g) g.parentNode.removeChild(g);
-    loadIndex().catch(function () {
+    loadIndex().then(function () {
+      var m = /[?&]s=([^&]+)/.exec(location.search);
+      if (m) {
+        var sid = decodeURIComponent(m[1]);
+        var sec = (index.sections || []).filter(function (x) { return x.id === sid; })[0];
+        if (sec) openSection(sec);
+      }
+    }).catch(function () {
       $('chapterList').innerHTML = '<div class="muted">题目数据加载失败，请刷新重试。</div>';
     });
   })();
