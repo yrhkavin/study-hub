@@ -63,7 +63,7 @@
 <body>
 <div class="wrap">
   <div class="head">
-    <a class="back" href="index.html">← 返回</a>
+    <a class="back" id="backBtn" href="index.html">← 返回</a>
     <div>
       <h1 id="pageTitle">在线练习</h1>
       <div class="sub" id="pageSub">选择章节与题型，开始做题</div>
@@ -95,7 +95,7 @@
       <div class="score-big" id="resultScore">0 / 0</div>
       <p class="muted" id="resultNote"></p>
       <div class="actions">
-        <button class="btn primary" id="againBtn">再练一次（重新抽题）</button>
+        <button class="btn primary" id="againBtn">再练一次</button>
         <button class="btn ghost" id="backTypesBtn">换题型</button>
       </div>
     </div>
@@ -118,7 +118,9 @@
     return a;
   }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
+  var current = 'viewChapters';
   function show(v) {
+    current = v;
     ['viewChapters', 'viewTypes', 'viewQuiz', 'viewResult'].forEach(function (x) { $(x).classList.toggle('hidden', x !== v); });
   }
 
@@ -156,7 +158,7 @@
 
   function startQuiz(t) {
     typeKey = t.key;
-    items = shuffle(t.items || []);
+    items = (t.items || []).slice();
     idx = 0; right = 0;
     $('pageSub').textContent = (section.title || '') + ' · ' + t.label;
     show('viewQuiz');
@@ -188,7 +190,7 @@
   }
 
   function renderChoice(q) {
-    var order = shuffle((q.options || []).map(function (o, i) { return { o: o, i: i }; }));
+    var order = (q.options || []).map(function (o, i) { return { o: o, i: i }; });
     var area = document.createElement('div');
     area.className = 'opts';
     var keys = ['A', 'B', 'C', 'D', 'E', 'F'];
@@ -342,6 +344,13 @@
     if (t) startQuiz(t);
   };
   $('backTypesBtn').onclick = function () { show('viewTypes'); };
+
+  $('backBtn').onclick = function (e) {
+    e.preventDefault();
+    if (current === 'viewQuiz' || current === 'viewResult') { show('viewTypes'); }
+    else if (current === 'viewTypes') { show('viewChapters'); }
+    else { location.href = 'index.html'; }
+  };
 
   loadIndex().catch(function () {
     $('chapterList').innerHTML = '<div class="muted">题目数据加载失败，请刷新重试。</div>';
