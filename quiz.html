@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>在线练习 · 复习中心</title>
+<script src="https://cdn.jsdelivr.net/npm/aipexbase-js/dist/aipexbase.umd.min.js"></script>
 <style>
   :root { --ink:#1f2a3d; --sub:#6b7a90; --line:#e6ecf4; --brand:#3b82f6; --brand2:#22c55e; --ok:#16a34a; --danger:#e11d48; --bg:#f6f8fc; --shadow:0 10px 26px rgba(31,42,61,.06); }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -58,9 +59,13 @@
   .score-big { font-size:34px; font-weight:800; text-align:center; margin:6px 0; }
   .muted { color:var(--sub); font-size:13px; }
   .hidden { display:none !important; }
+  .wrap { display:none; }
+  body.authed .wrap { display:block; }
+  #authGate { position:fixed; inset:0; display:grid; place-items:center; font-size:14px; color:#6b7a90; background:#f6f8fc; }
 </style>
 </head>
 <body>
+<div id="authGate">正在验证身份…</div>
 <div class="wrap">
   <div class="head">
     <a class="back" id="backBtn" href="index.html">← 返回</a>
@@ -352,9 +357,20 @@
     else { location.href = 'index.html'; }
   };
 
-  loadIndex().catch(function () {
-    $('chapterList').innerHTML = '<div class="muted">题目数据加载失败，请刷新重试。</div>';
-  });
+  (async function guard() {
+    var ok = false;
+    try {
+      var c = window.aipexbase.createClient({ baseUrl: 'https://study-hub-proxy.yrhkavin.workers.dev', apiKey: 'worker-proxy' });
+      var info = await c.auth.getUser();
+      ok = !!(info && info.success && info.data);
+    } catch (e) {}
+    if (!ok) { location.replace('index.html?next=quiz.html'); return; }
+    document.body.classList.add('authed');
+    var g = $('authGate'); if (g) g.parentNode.removeChild(g);
+    loadIndex().catch(function () {
+      $('chapterList').innerHTML = '<div class="muted">题目数据加载失败，请刷新重试。</div>';
+    });
+  })();
 })();
 </script>
 </body>
