@@ -124,7 +124,7 @@
     <div class="card">
       <div class="progress">
         <span id="qProgress">1 / 10</span>
-        <span><span id="qScore">已答 0 · 正确 0</span> <button class="linkbtn" id="finishBtn">结束本轮</button> <button class="linkbtn" id="resetBtn">重置本轮</button></span>
+        <span><span id="qScore">已答 0 · 正确 0</span> <button class="linkbtn" id="finishBtn">结束本轮</button></span>
       </div>
       <div class="slider-wrap">
         <input type="range" id="qSlider" min="1" max="1" value="1" step="1">
@@ -645,13 +645,6 @@
         renderQ();
       });
     }
-    $('resetBtn').onclick = function () {
-      if (doneCount() && !confirm('确定要重置本轮吗？已作答的记录会清空。')) return;
-      results = {};
-      idx = 0;
-      clearState();
-      renderQ();
-    };
     $('finishBtn').onclick = function () { finish(); };
   })();
 
