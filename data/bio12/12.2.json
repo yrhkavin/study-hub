@@ -1480,7 +1480,7 @@
           "kind": "short",
           "num": 90,
           "stem": "The following patients suffer from deficiency diseases due to lack of certain nutrients in their diets. Based on their symptoms, determine what diseases they are suffering from and recommend ways of improving their diet. \t(6 marks)",
-          "marks": 1,
+          "marks": 6,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Patient’s symptoms</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Easy bleeding in gum and difficult recovery of wounds</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Swelling of the neck</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Pale face, dizziness and poor night vision</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Deficiency disease</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Recommended diet</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Liver</span></td></tr></table></div>",
           "reference": "(6m)\nPatient’s symptoms\nEasy bleeding in gum and difficult recovery of wounds\nSwelling of the neck\nPale face, dizziness and poor night vision\nDeficiency disease\nScurvy\nGoitre\nAnaemia, night blindness\nRecommended diet\nAny kinds of vegetables\nSeafood\nLiver"
@@ -1490,7 +1490,7 @@
           "kind": "short",
           "num": 91,
           "stem": "State THREE kinds of food which contain vitamin A. \t (3 marks)",
-          "marks": 1,
+          "marks": 3,
           "images": [],
           "table": "",
           "reference": "Fish liver oil/egg yolk/green vegetables/carrot/papaya. (1m3)"
@@ -1500,7 +1500,7 @@
           "kind": "short",
           "num": 92,
           "stem": "(a)\tName SIX types of food substances. \t(6 marks)\n(b)\tWhich food substance contains the highest energy value? \t(1 mark)\n(c)\tWhich food substance serves as energy storage? \t(1 mark)",
-          "marks": 1,
+          "marks": 8,
           "images": [],
           "table": "",
           "reference": "(a)Carbohydrates, lipids, proteins, vitamins, minerals, dietary fibre(6m)\n(b)Lipids(1m)\n(c)Lipids(1m)"
@@ -1510,7 +1510,7 @@
           "kind": "short",
           "num": 93,
           "stem": "State TWO differences between plant oils and animal fats and give ONE example of each. \t(6 marks)\n(1)\t_________________________________________________________________\n_________________________________________________________________\n(2)\t_________________________________________________________________\n_________________________________________________________________",
-          "marks": 1,
+          "marks": 6,
           "images": [],
           "table": "",
           "reference": "(1)Plant oils are usually liquid at room temperature. Animal fats are usually solid at room temperature. (2m)\n(2)Plant oils have lower melting points. Animal fats have higher melting points. (2m)\nExample: Plant oil – peanut oil, Animal oil – butter. (2m)"
@@ -1520,7 +1520,7 @@
           "kind": "short",
           "num": 94,
           "stem": "A study conducted by the University of Cambridge reveals that the life expectancy of a child depends closely on the diet of his/her mother during pregnancy. If the mother does not take in sufficient nutrients during pregnancy, the life expectancy of the baby tends to be shorter.\nThe researchers feed two groups of pregnant rats with different diet, one group with high protein food and the other with low protein food. It is found that the latter group gives births to rat babies with shorter lives.\nResearchers believe that the nutrient deficiency during embryonic stage limits the growth of the foetus.\n(a)\tAccording to the study done by the University of Cambridge, how will the nutrient deficiency of the mother during pregnancy affect the baby?\t(1 mark)\n(b)\t(i)\tWhich nutrient deficiency does the passage refer to? \t(1 mark)\n(ii)\tIn what ways is the nutrient in b(i) important to babies? \t(1 mark)\n(iii)\tApart from the nutrient in b(i), what other minerals does a baby need for healthy growth? Why?\t(1 mark)",
-          "marks": 1,
+          "marks": 4,
           "images": [],
           "table": "",
           "reference": "(a)The baby lives a shorter life. (1m)\n(b)(i)The deficiency of proteins. (1m)\n(ii)It is vital for the formation of new cells and for growth. (1m)\n(iii)A baby needs calcium for the growth of bones. (1m)"
@@ -1530,7 +1530,7 @@
           "kind": "short",
           "num": 95,
           "stem": "Do you think boiled vegetables contain a lot of vitamin C? Explain your answers.\t\n\t(3 marks)",
-          "marks": 1,
+          "marks": 3,
           "images": [
             "data/bio12/img/12.2-q95-1.jpeg"
           ],
@@ -1542,7 +1542,7 @@
           "kind": "short",
           "num": 96,
           "stem": "List THREE ways of water loss from our body \t (3 marks)",
-          "marks": 1,
+          "marks": 3,
           "images": [],
           "table": "",
           "reference": "Sweating, urination and breathing."
@@ -1552,7 +1552,7 @@
           "kind": "short",
           "num": 97,
           "stem": "Kwashiorkor disease is common among the children in developing countries. This disease is caused by a lack of proteins in the diet. The photo below shows a child suffering from this disease.\n(a)\tWith reference to the photo, state a characteristic of Kwashiorkor patients.\n(1 mark)\n(b)\tState TWO functions of proteins in the human body.\t(2 marks)\n(c)\tState TWO groups of food rich in proteins that Kwashiorkor patients can add to their diets.\t(2 marks)",
-          "marks": 1,
+          "marks": 5,
           "images": [
             "data/bio12/img/12.2-q97-1.png"
           ],
@@ -1564,7 +1564,7 @@
           "kind": "short",
           "num": 98,
           "stem": "Write the building blocks of carbohydrate (starch), lipid (triglyceride) and protein respectively. \t(4 marks)\nCarbohydrate (starch): __________________________________________________\nLipid (triglyceride): ____________________________________________________\nProtein: ______________________________________________________________",
-          "marks": 1,
+          "marks": 4,
           "images": [],
           "table": "",
           "reference": "Carbohydrate (starch): glucose (1m)\nLipid (triglyceride): one glycerol and three fatty acids(2m)\nProtein: amino acids(1m)"
@@ -1574,7 +1574,7 @@
           "kind": "short",
           "num": 99,
           "stem": "The diagram below shows the building blocks of proteins.\n(a)\tName the building blocks of proteins.\t(1 mark)\n(b)\tThere is a large number of different proteins in our bodies. According to the diagram, briefly describe how such a large number of proteins are formed.\n(2 marks)",
-          "marks": 1,
+          "marks": 3,
           "images": [
             "data/bio12/img/12.2-short-99-fig.png"
           ],
@@ -1586,7 +1586,7 @@
           "kind": "short",
           "num": 100,
           "stem": "The diagram below shows a triglyceride molecule.\n(a)\tComplete the table below to name the building blocks of a triglyceride molecule.\n(2 marks)\n(b)\tThe building block  has two main types. Name the two types.\n(2 marks)",
-          "marks": 1,
+          "marks": 4,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Name of building blocks</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr></table></div>",
           "reference": "(a)(1m2)\nName of building blocks\nglycerol\nfatty acid\n(b)Saturated fatty acids and unsaturated fatty acids(2m)"
@@ -1596,7 +1596,7 @@
           "kind": "short",
           "num": 101,
           "stem": "Anna and Connie have different activities on a hot sunny afternoon.\n(a)\tState and explain the difference in the amount of water loss between Anna and Connie.\t(2 marks)\n(b)\tIf Connie runs on a cold sunny afternoon, will her water loss increase or decrease?\n(1 mark)\n(c)\tState TWO functions of water in the body.\t(2 marks)",
-          "marks": 1,
+          "marks": 5,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.2-q101-t1-c0-0.jpeg\" style=\"max-width:100%;height:auto\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.2-q101-t1-c1-0.jpeg\" style=\"max-width:100%;height:auto\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Anna</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Connie</span></td></tr></table></div>",
           "reference": "(a)Connie has a greater amount of water loss than Anna (1m)\nbecause she sweats more. (1m)\n(b)Decrease(1m)\n(c)Water provides a medium for chemical reactions to take place in body cells. /\nWater is the main component of blood. /\nWater is a solvent for wastes which leave the body in solution form, such as urine and sweat. /\nWater makes up body secretions. /\nWater helps regulate our body temperature.\n(Or any other reasonable answers)(1m2)"
@@ -1606,7 +1606,7 @@
           "kind": "short",
           "num": 102,
           "stem": "The diagram below shows the amount of water in persons P, Q, R and S.\n(a)\tIdentify the person who has a normal proportion of water in the body. Give a reason for your answer.\t(2 marks)\n(b)\tState TWO functions of water in the body.\t(2 marks)",
-          "marks": 1,
+          "marks": 4,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.2-q102-t1-c0-0.jpeg\" style=\"max-width:100%;height:auto\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>P</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Q</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>R</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>S</span></td></tr></table></div>",
           "reference": "(a)Person Q (1m)\nThis is because water makes up about 70% of our body mass.(1m)\n(b)Water provides a medium for chemical reactions to take place in body cells. /\nWater is the main component of blood. /\nWater is a solvent for wastes which leave the body in solution form, such as urine and sweat. /\nWater makes up body secretions. /\nWater helps regulate our body temperature.\n(Or any other reasonable answers)(1m2)"
@@ -1616,7 +1616,7 @@
           "kind": "short",
           "num": 103,
           "stem": "The diagram below shows a urine colour chart.\nUrine Colour Chart\n(a)\tHow can the urine colour chart be used to show the deficiency of water in the body?\t(1 mark)\n(b)\tWhich number in the urine colour chart represents there is a most amount of water in the body?\t(1 mark)\n(c)\tState ONE function of water in the body.\t(1 mark)",
-          "marks": 1,
+          "marks": 3,
           "images": [
             "data/bio12/img/12.2-short-103-fig.png"
           ],
@@ -1628,7 +1628,7 @@
           "kind": "short",
           "num": 104,
           "stem": "John wants to test if grapes contain glucose.\n(a)\tName a food test to test for the presence of glucose.\t(1 mark)\n(b)\tDescribe how he can obtain the grape extract. \t(2 marks)",
-          "marks": 1,
+          "marks": 3,
           "images": [
             "data/bio12/img/12.2-short-104-fig.png"
           ],
@@ -1640,7 +1640,7 @@
           "kind": "short",
           "num": 105,
           "stem": "The following table shows the mass of vitamin C in 1 cm3 of different fruit juices.\n(a)\tCalculate the amount of vitamin C in 250 cm3 of fruit juice X.\t(2 marks)\n(b)\t(i)\tName a food test for vitamin C.\t(1 mark)\n(ii)\tState the observation if vitamin C is present.\t(1 mark)",
-          "marks": 1,
+          "marks": 4,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Fruit juice</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>mass of vitamin C in 1 cm3 (mg)</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>X</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.5</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Y</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.3</span></td></tr></table></div>",
           "reference": "(a)0.5  250 = 125 mg(2m)\n(b)(i)DCPIP solution test(1m)\n(ii)DCPIP solution changes from blue to colourless.(1m)"
@@ -1650,7 +1650,7 @@
           "kind": "short",
           "num": 106,
           "stem": "The following table shows the results of different food tests on two food samples.\n(a)\tState the food substances found in\n(i)\tfood sample X.\t(2 marks)\n(ii)\tfood sample Y.\t(2 marks)\n(b)\tAmong the food tests shown in the above table, which can be a qualitative test?\t\n\t(1 mark)",
-          "marks": 1,
+          "marks": 5,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Food sample X</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Food sample Y</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Using protein test paper</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>+</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Using glucose test paper</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>+</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>+</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Using DCPIP solution</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>+</span></td></tr></table></div>",
           "reference": "(a)(i)Protein, glucose(2m)\n(ii)Glucose, vitamin C(2m)\n(b)All of them(1m)"
@@ -1666,7 +1666,7 @@
           "kind": "long",
           "num": 107,
           "stem": "An unlicensed hi-calcium sour milk factory in Hebei (河北) was charged. The products claimed to consist of fresh milk, milk powder and fresh fruit juice. However, after testing, the products were proved to consist of food additives and well water, which did not contain any nutrients and might cause damage to the body of those who drink the milk.\n(a)\tState the main type of food substance calcium belongs to and its functions.\t(3 marks)\n(b)\tWhat disease will long-term deficiency of calcium lead to? \t(1 mark)\n(c)\tWhat other food substance has similar functions to calcium? \t(1 mark)\n(d)\tWhat did the hi-calcium sour milk mentioned in the paragraph consist of?\n\t(2 marks)\n(e)\tSuggest ONE way to prevent similar cases from happening. \t(1 mark)",
-          "marks": 1,
+          "marks": 8,
           "images": [],
           "table": "",
           "reference": "(a)Calcium is a kind of minerals which is the vital raw material for the growth of bones and teeth. (3m)\n(b)Rickets(1m)\n(c)Vitamin D(1m)\n(d)Food additives and well water(2m)\n(e)(Any reasonable answers) e.g. Tighten monitoring and inspection, establish heavy punishments for lawbreakers. (1m)"
@@ -1676,7 +1676,7 @@
           "kind": "long",
           "num": 108,
           "stem": "The pie chart below shows the percentage composition of a type of food.\n(a)\tIs the food a piece of bread or an egg? Give ONE reason to support your answer.\n(2 marks)\n(b)\tName the main type of carbohydrate in this food. How can you test for the presence of this food substance? \t(3 marks)\n(c)\tWhat is the main use of carbohydrates in the body?\t(1 mark)\n(d)\tWhat are the ‘32% other substances’ shown in the chart? Give ONE example. \n\t(1 mark)",
-          "marks": 1,
+          "marks": 7,
           "images": [
             "data/bio12/img/12.2-long-108-fig.png"
           ],
@@ -1688,7 +1688,7 @@
           "kind": "long",
           "num": 109,
           "stem": "The table below shows the food substances present in 100 g of six foods.\n(a)\tWhich food is the best for the prevention of constipation? \t(1 mark)\n(b)\tWhich food is the best for the prevention of anaemia? \t(1 mark)\n(c)\tMary is a 6-year-old girl living in Africa. She lacks meat, eggs or milk in her diet. Which food in the table is the most suitable for her? \t(1 mark)\n(d)\tWhich food can provide an immediate source of energy? Explain your answer.\n(2 marks)\n(e)\tA boy has bleeding gum. Suggest TWO foods in the table that can help him solve the problem.\t(2 marks)",
-          "marks": 1,
+          "marks": 7,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Food</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Carbohydrate (g)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Fat (g)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Protein (g)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Dietary fibre (g)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Calcium (mg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Iron (mg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Vitamin C (mg)</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Soya bean</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>12</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>160</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>25</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Beef</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>28</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>15</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>10</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Jam</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>20</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.2</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>10</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.4</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Milk</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.3</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>34</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.1</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Potato</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>16</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.2</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>15</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>10</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Cauli- flower (椰菜花)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.8</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>54</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>14</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.2</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>20</span></td></tr></table></div>",
           "reference": "(a)Cauliflower(1m)\n(b)Soya bean(1m)\n(c)Soya bean(1m)\n(d)Jam(1m)\nIt contains sugars which can be used by body cells directly.(1m)\n(e)Soya bean and cauliflower(2m)"
@@ -1698,7 +1698,7 @@
           "kind": "long",
           "num": 110,
           "stem": "(a)\tWrite the names of the building blocks of the following food substances.\n(i)\tStarch\t_________________________________\t(1 mark)\n(ii)\tProtein\t_________________________________\t(1 mark)\n(iii)\tTriglyceride\t_________________________________\t(2 marks)\n(b)\tThe diagrams below show the molecules of starch, protein and triglyceride. Draw the building blocks of each substance in the space provided on the right.\t(3 marks)",
-          "marks": 1,
+          "marks": 7,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Complex food substance</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Building blocks</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Starch</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Protein</span> <img src=\"data/bio12/img/12.2-q110-t1-c0-0.png\" style=\"max-width:100%;height:auto\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Triglyceride</span> <img src=\"data/bio12/img/12.2-q110-t1-c0-0.png\" style=\"max-width:100%;height:auto\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr></table></div>",
           "reference": "(a)(i)glucose(1m)\n(ii)amino acid(1m)\n(iii)1 glycerol and 3 fatty acids(2m)\n(b)\nComplex food substance\nBuilding blocks\nStarch\nProtein\nTriglyceride\n(3m)"
@@ -1708,7 +1708,7 @@
           "kind": "long",
           "num": 111,
           "stem": "A student carried out food tests on four unknown food substances A, B, C and D in solution form. The following table shows the results of the experiment.\nKey:\t‘＋’ sign indicates positive result;\n‘－’ sign indicates negative result.\n(a)\tWhat are the observations when\n(i)\tIodine test has a positive result? \t(1 mark)\n(ii)\tProtein test paper has a positive result? \t(1 mark)\n(iii)\tSpot test has a positive result? \t(1 mark)\n(iv)\tGlucose test paper has a positive result? \t(1 mark)\n(b)\t(i)\tWhat is the iodine test used to test for? \t(1 mark)\n(ii)\tWhat is the spot test used to test for? \t(1 mark)\n(c)\tAmong A, B, C and D:\n(i)\tWhich one do you think contains lipids? \t(1 mark)\n(ii)\tWhich one do you think contains starch? \t(1 mark)",
-          "marks": 1,
+          "marks": 8,
           "images": [
             "data/bio12/img/12.2-long-111-fig.png"
           ],
@@ -1720,7 +1720,7 @@
           "kind": "long",
           "num": 112,
           "stem": "The following diagram shows the water balance of a person on a cold day.\nBody water balance\n(a)\tCalculate the total volume of water loss from the body.\t(1 mark)\n(b)\tThe volume of water gained by the body should balance the volume of water loss from the body. How much water should the person drink to keep the balance?\n(1 mark)\n(c)\tName the process by which water is lost from the skin.\t(1 mark)\n(d)\tHow will the total volume of water loss of this person change on a hot day? Briefly explain.\t(3 marks)",
-          "marks": 1,
+          "marks": 6,
           "images": [
             "data/bio12/img/12.2-long-112-fig.png"
           ],
@@ -1732,7 +1732,7 @@
           "kind": "long",
           "num": 113,
           "stem": "Amy wants to test for the presence of starch in sweet potatoes.\n(a)\tName a food test for starch.\t(1 mark)\n(b)\tState the observation if starch is present.\t(1 mark)\n(c)\tShe wants to do further investigation, using the same food test to find the amounts of starch in different kinds of sweet potatoes. Comment if her further investigation could be succeeded.\t(2 marks)",
-          "marks": 1,
+          "marks": 4,
           "images": [
             "data/bio12/img/12.2-long-113-fig.png"
           ],
@@ -1744,7 +1744,7 @@
           "kind": "long",
           "num": 114,
           "stem": "Some people suffer from poor vision in dim light when they have a lack of vitamin A in their diet.\n(a)\tName that deficiency disease.\t(1 mark)\n_________________________________________________________________\n(b)\tVitamin A is needed to form the photopigments (感光色素) in one kind of light-sensitive cell on the retina.\n(i)\tName that kind of light-sensitive cell.\t(1 mark)\n_____________________________________________________________\n(ii)\tExplain why the lack of vitamin A will lead to the deficiency disease in\n(a).\t(3 marks)\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n(c)\tCarrots contain an orange pigment called beta-carotene (β-胡蘿蔔素). It can be converted to vitamin A in our bodies. Eating carrots can prevent the deficiency disease in (a).\nBesides carrots, suggest ONE other vegetable or fruit which is also rich in beta-carotene.\t(1 mark)\n_________________________________________________________________",
-          "marks": 1,
+          "marks": 6,
           "images": [
             "data/bio12/img/12.2-long-114-fig.png"
           ],
@@ -1756,7 +1756,7 @@
           "kind": "long",
           "num": 115,
           "stem": "Read the newspaper clipping below and answer the questions that follow.\n(a)\tEggs are considered a good source of proteins. State the importance of proteins to our bodies.\t(2 marks)\n(b)\tEgg yolk is rich in a certain kind of vitamin which is important for maintaining strong bones and teeth.\n(i)\tName this kind of vitamin.\t(1 mark)\n(ii)\tIf our diet does not include this kind of vitamin, what deficiency disease may we suffer?\t(1 mark)\n(iii)\tSuggest ONE food replacement for the intake of this kind of vitamin.\n(1 mark)\n(c)\tGlobal warming leads to climate change. Global warming is a result of enhanced greenhouse effect, which is caused by the increasing amount of carbon dioxide in the atmosphere.\n(i)\tSuggest ONE example of human activity that causes the increase of the amount of carbon dioxide in the atmosphere.\t(1 mark)\n(ii)\tApart from climate change, state ONE possible harmful effect of global warming on the environment.\t(1 mark)\n(iii)\tHow can we slow down global warming?\t(2 marks)\n(d)\tSuggest ONE method to prevent the transmission of bird flu from wild birds to poultry.\t(1 mark)",
-          "marks": 1,
+          "marks": 10,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>8 March 2023 Global egg shortage caused by bird flu outbreak and more Bird flu, formally known as avian influenza, has widely spread across the world since 2022. Hundreds of millions of poultry (家禽) have died that many of them are egg-laying hens. This leads to a global egg shortage. Climate change also worsens the problem of egg shortage. The egg-laying process is not favoured when the surrounding temperature is too high or too low. In some cases, hens may even stop laying eggs. Besides, due to climate change, migratory birds (候鳥) are forced to change their habitats and migration routes (遷徙路線). If these wild birds carry the bird flu virus, they may infect the local poultry when they migrate and cause many of their deaths.</span> <img src=\"data/bio12/img/12.2-q115-t1-c0-0.jpeg\" style=\"max-width:100%;height:auto\"></td></tr></table></div>",
           "reference": "(a)Proteins are essential for growth (1m)\nand repair of our body tissues. (1m)\n(b)(i)Vitamin D(1m)\n(ii)Rickets(1m)\n(iii)Milk / fish liver oil(1m)\n(c)(i)Burning fossil fuels in power stations, factories and vehicles / cutting down trees(1m)\n(ii)Melting of ice at polar regions(1m)\n(iii)We can promote low-carbon living(1m)\nto reduce the emission of greenhouse gases/carbon dioxide in daily life.(1m)\n(d)Avoid the contact between wild birds and poultry. / Inject poultry with avian influenza vaccines. (Or any other reasonable answers)(1m)"
@@ -1766,7 +1766,7 @@
           "kind": "long",
           "num": 116,
           "stem": "Read the newspaper clipping below and answer the questions that follow.\n(a)\tBlack-faced spoonbills are a kind of endangered species.\n(i)\tWhat is an endangered species?\t(1 mark)\n(ii)\tName ONE other animal that is an endangered species.\t(1 mark)\n(b)\tAlthough birds and mammals share some features, mammals have their unique key features. State TWO examples of these unique key features.\t(2 marks)\n(c)\tWhen AI viruses undergo abnormal genetic changes, they may cause infections between mammals.\n(i)\tWhat is the term given for ‘abnormal genetic changes’?\t(1 mark)\n(ii)\tIs avian influenza an infectious disease or a non-infectious disease? Explain your answer.\t(2 marks)\n(d)\tSome citizens are afraid that wild pigeons (野鴿) in the local community may be infected with avian influenza and spread the disease. For the following parties, what can they do to prevent avian influenza from spreading? State ONE way for each party.\n(i)\tThe government\t(1 mark)\n(ii)\tCitizens\t(1 mark)",
-          "marks": 1,
+          "marks": 9,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>12 December 2022 Two black-faced spoonbills died from catching H5N1 avian flu virus Two bodies of black-faced spoonbills were found in Mai Po Nature Reserve (米埔自然保護區) and Hong Kong Wetland Park (香港濕地公園) within two weeks. The bodies were later tested positive for H5N1 avian influenza (AI) virus. Currently, no abnormal deaths of other birds are reported in these two locations or the two chicken farms nearby. Avian influenza mainly affects birds and poultry (家禽), such as chickens and ducks. However, humans or other mammals could be infected with avian influenza if AI viruses undergo genetic changes. There were reports of avian influenza outbreak among minks (水貂) in Spain and sea lions in Peru (秘魯). Experts are worried that AI viruses will widely spread among mammals and eventually cause another outbreak between humans.</span> <img src=\"data/bio12/img/12.2-q116-t1-c0-0.jpeg\" style=\"max-width:100%;height:auto\"></td></tr></table></div>",
           "reference": "(a)(i)It is the kind of living things that are in danger of becoming extinct.(1m)\n(ii)Orangutan / green turtle / Romer’s tree frog / tiger(1m)\n(Or any other reasonable answers)\n(b)Have hair / mammary glands that produce milk for feeding the young (1m×2)\n(c)(i)Mutation(1m)\n(ii)It is an infectious disease(1m)\nbecause avian influenza can spread from one bird / mammal / person to another.(1m)\n(d)(i)Educate the public about not feeding the wild pigeons. / Set up law to ban the feeding of wild pigeons.(1m)\n(Or any other reasonable answers)\n(ii)Avoid contact with the wild pigeons and their droppings. / Wash hands thoroughly if coming contact with wild pigeons.(1m)\n(Or any other reasonable answers)"
@@ -1776,7 +1776,7 @@
           "kind": "long",
           "num": 117,
           "stem": "The table below compares a certain brand of white rice and a certain brand of brown rice.\n(a)\t(i)\tAccording to the table, compare the calories, amounts of carbohydrates, protein, fat and dietary fibre of white rice and brown rice. \t(5 marks)\n(ii)\tCompare the amounts of minerals of white rice and brown rice.\t(1 mark)\n(b)\tGlycemic Index (GI) is a value used to measure how much specific foods increase the blood glucose levels after intake. Foods that contain carbohydrates generally have their own GI. The lower the GI of a food, the less it may affect the blood glucose levels.\n(i)\tFrom the table, which type of rice will increase the blood glucose levels more after intake?\t(1 mark)\n(ii)\tWhich type of rice would you recommend to a diabetic patient? Explain your answer.\t(3 marks)\n(c)\tThe photo below (on the left hand) shows the Golden Rice. It is genetically modified rice that contains more beta-carotene, an orange-coloured nutrient that is converted into vitamin A in our bodies.\nBriefly describe what genetically modified food is.\t(2 marks)",
-          "marks": 1,
+          "marks": 12,
           "images": [
             "data/bio12/img/12.2-long-117-fig.png"
           ],
