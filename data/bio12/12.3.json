@@ -1274,14 +1274,24 @@
             {
               "label": "a",
               "stem": "Which of the following correctly matches the three food substances?",
-              "options": [],
+              "options": [
+                "X: proteins · Y: lipids · Z: carbohydrates",
+                "X: carbohydrates · Y: proteins · Z: lipids",
+                "X: carbohydrates · Y: lipids · Z: proteins",
+                "X: lipids · Y: carbohydrates · Z: proteins"
+              ],
               "answer": 1,
               "explain": "按曲线起始位置判断：碳水化合物在口腔开始消化、蛋白质在胃开始、脂质在小肠开始，X、Y、Z 分别对应碳水化合物、蛋白质、脂质。"
             },
             {
               "label": "b",
               "stem": "Which of the following correctly matches the parts of the human digestive system?",
-              "options": [],
+              "options": [
+                "(1) oesophagus · (2) stomach · (3) small intestine · (4) large intestine · (5) liver",
+                "(1) oesophagus · (2) stomach · (3) liver · (4) small intestine · (5) large intestine",
+                "(1) mouth cavity · (2) oesophagus · (3) stomach · (4) small intestine · (5) large intestine",
+                "(1) mouth cavity · (2) stomach · (3) liver · (4) large intestine · (5) small intestine"
+              ],
               "answer": 2,
               "explain": "按图中 (1)–(5) 的部位依次为口腔、食道、胃、小肠、大肠，对照即可选出。"
             }
@@ -1905,7 +1915,12 @@
             {
               "label": "a",
               "stem": "Which of the following correctly shows the results of the iodine test?",
-              "options": [],
+              "options": [
+                "Test tube A: brown · Test tube B: brown",
+                "Test tube A: brown · Test tube B: blue-black",
+                "Test tube A: blue-black · Test tube B: brown",
+                "Test tube A: blue-black · Test tube B: blue-black"
+              ],
               "answer": 2,
               "explain": "含淀粉的试管加碘液变蓝黑色；另一支的淀粉已被酶分解，加碘液不变蓝。"
             },
@@ -1993,7 +2008,7 @@
           "kind": "short",
           "num": 106,
           "stem": "Why is food broken into smaller pieces during digestion? \t(2 marks)",
-          "marks": 1,
+          "marks": 2,
           "images": [],
           "table": "",
           "reference": "To increase the surface area to react with enzymes, so the speed of digestion can be increased (2m)"
@@ -2003,7 +2018,7 @@
           "kind": "short",
           "num": 107,
           "stem": "(a)\tWhich organ secretes gastric juice? \t(1 mark)\n(b)\tWhat is peristalsis? \t(2 marks)",
-          "marks": 1,
+          "marks": 3,
           "images": [],
           "table": "",
           "reference": "(a)Stomach(1m)\n(b)The muscles of the alimentary canal contract and push the food downwards. (2m)"
@@ -2013,7 +2028,7 @@
           "kind": "short",
           "num": 108,
           "stem": "Answer the following questions with the following food substances provided below.\nWhich of the food substance is digested in\n(a)\tthe mouth cavity and the small intestine?  \t(1 mark)\n(b)\tthe stomach and the small intestine?  \t(1 mark)\n(c)\tthe small intestine only?   \t(1 mark)",
-          "marks": 1,
+          "marks": 3,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>carbohydrates</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>proteins</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>lipids</span></td></tr></table></div>",
           "reference": "(a)Carbohydrates (1m)\n(b)Proteins (1m)\n(c)Lipids (1m)"
@@ -2023,7 +2038,7 @@
           "kind": "short",
           "num": 109,
           "stem": "In which part of the human digestive system do the following processes take place?\n(a)\tFood is taken in.\t(1 mark)\n(b)\tFood is transported from one part to another part by peristalsis without digestion.\n(1 mark)\n(c)\tDigested food enters the blood.\t(1 mark)\n(d)\tFaeces are formed.\t(1 mark)\n(e)\tDigestion of food is completed.\t(1 mark)\n(f)\tUndigested food leaves the human digestive system.\t(1 mark)",
-          "marks": 1,
+          "marks": 6,
           "images": [],
           "table": "",
           "reference": "(a)Mouth cavity(1m)\n(b)Oesophagus(1m)\n(c)Small Intestine(1m)\n(d)Large Intestine(1m)\n(e)Small Intestine(1m)\n(f)Anus(1m)"
@@ -2033,7 +2048,7 @@
           "kind": "short",
           "num": 110,
           "stem": "Label the diagram below: \t(11 marks)\nA:\t_______________\nB:\t_______________\nC:\t_______________\nD:\t_______________\nE:\t_______________\nF:\t_______________\nG:\t_______________\nH:\t_______________\nI:\t_______________\nJ:\t_______________\nK:\t_______________",
-          "marks": 1,
+          "marks": 11,
           "images": [
             "data/bio12/img/12.3-q110-1.png"
           ],
@@ -2045,7 +2060,7 @@
           "kind": "short",
           "num": 111,
           "stem": "A person is suffering an oral disease as shown below. His gums are red and swollen.\n(a)\tWhat kind of oral disease is he suffering from? \t(1 mark)\n(b)\tSuggest TWO preventive measures to this disease.\t(2 marks)",
-          "marks": 1,
+          "marks": 3,
           "images": [
             "data/bio12/img/12.3-q111-1.png"
           ],
@@ -2057,7 +2072,7 @@
           "kind": "short",
           "num": 112,
           "stem": "The diagram below shows the human digestive system.\n(a)\tName each part labelled in the diagram.\t(5 marks)\nP: __________________________\t\tQ: __________________________\nR: __________________________\t\tS: __________________________\nT: __________________________\n(b)\tWrite the parts which are responsible for producing digestive juices that help in the digestion of proteins. Write the letters representing the parts. \t(2 marks)\n(c)\tWhich of the parts stores a fluid that does not contain enzymes? Write the letter representing the part.\t(1 mark)",
-          "marks": 1,
+          "marks": 8,
           "images": [
             "data/bio12/img/12.3-short-112-fig.png"
           ],
@@ -2069,7 +2084,7 @@
           "kind": "short",
           "num": 113,
           "stem": "Complete the table below. \t(4 marks)",
-          "marks": 1,
+          "marks": 4,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Digestive juice</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Produced by</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Contains enzymes mainly for digesting</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>saliva</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>salivary glands</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a) __________________</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b) __________________</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>walls of stomach</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>proteins</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>pancreatic juice</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>pancreas</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>carbohydrates, (c)_____________, proteins</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d) __________________</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>walls of the small intestine</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>carbohydrates and proteins</span></td></tr></table></div>",
           "reference": "Digestive juice\nProduced by\nContains enzymes mainly for digesting\nsaliva\nsalivary glands\n(a)   starch\n(b)   gastric juice\nwalls of stomach\nproteins\npancreatic juice\npancreas\ncarbohydrates,\n(c)   lipids  ,\nproteins\n(d)   intestinal juice\nwalls of the small intestine\ncarbohydrates and proteins"
@@ -2079,7 +2094,7 @@
           "kind": "short",
           "num": 114,
           "stem": "A student prepares two test tubes of solutions as shown below and puts the two test tubes in warm water for 15 minutes.\n(a)\tThe student then adds two drops of iodine solution to each test tube. Complete the table below to show the experimental results. \t(4 marks)\n(b)\tExplain the difference between the observations in the two tubes. \t(2 marks)",
-          "marks": 1,
+          "marks": 6,
           "images": [
             "data/bio12/img/12.3-short-114-fig.png"
           ],
@@ -2091,7 +2106,7 @@
           "kind": "short",
           "num": 115,
           "stem": "It is suggested that drinking fluoridated water can decrease the chance of having tooth decay. The graph below compares the percentage (by number of people) of tooth decay for people of different ages drinking fluoridated water and unfluoridated water.\n(a)\tWhat is the trend on the percentage of tooth decay from age 8 to 15 for both fluoridated and unfluoridated water? \t(1 mark)\n(b)\tComment on the effectiveness of drinking fluoridated water in the prevention of tooth decay. \t(2 marks)",
-          "marks": 1,
+          "marks": 3,
           "images": [
             "data/bio12/img/12.3-short-115-fig.png"
           ],
@@ -2103,7 +2118,7 @@
           "kind": "short",
           "num": 116,
           "stem": "The diagram below illustrates the process of tooth decay.\n(i) ________________\t\t(ii) ________________\n(a)\tFill in the blanks in the above diagram to show the substances involved in causing tooth decay. \t(2 marks)\n(b)\tName the outer part of a tooth which is corroded by acid. \t(1 mark)\n(c)\tSuggest ONE way to prevent tooth decay. \t(1 mark)",
-          "marks": 1,
+          "marks": 4,
           "images": [
             "data/bio12/img/12.3-q116-1.png"
           ],
@@ -2115,7 +2130,7 @@
           "kind": "short",
           "num": 117,
           "stem": "Saliva and gastric juice are both digestive juices. State TWO similarities and TWO differences between these two types of digestive juices.\t(6 marks)\n_____________________________________________________________________\n_____________________________________________________________________\n_____________________________________________________________________\n_____________________________________________________________________\n_____________________________________________________________________",
-          "marks": 1,
+          "marks": 6,
           "images": [],
           "table": "",
           "reference": "Similarities:\nThey both contain digestive enzymes.(1m)\nThey both help break down complex food substances (starch and proteins) into simple food substances.(1m)\nDifferences:\nSaliva helps break down starch while gastric juice helps break down proteins. / Saliva is secreted by the salivary glands while gastric juice is secreted by the glands in the stomach wall. / Saliva is slightly alkaline while gastric juice is acidic.(2m×2)\n(Any two or any other reasonable answers)"
@@ -2125,7 +2140,7 @@
           "kind": "short",
           "num": 118,
           "stem": "Mechanical digestion and chemical digestion are the two types of digestion taking place in the alimentary canal.\n(a)\tComplete the table below.\t(4 marks)\n(b)\t\tWhich primary food substance is NOT digested in the mouth cavity and stomach?\t(1 mark)\n_________________________________________________________________\n(c)\tApart from the mouth cavity and stomach, mechanical digestion and chemical digestion of foods also take place in the small intestine. Briefly describe the digestion in this part.\t(4 marks)\nMechanical digestion:\n(i) ____________________ of lipids by bile\nChemical digestion:\ncarbohydrates, (ii) _______________ and proteins are broken down by enzymes in (iii) ___________________ juice and (iv) ___________________ juice",
-          "marks": 1,
+          "marks": 9,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Mechanical digestion</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Chemical digestion</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Mouth cavity</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>chewing by ____________</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>____________ broken down by enzymes in saliva</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Stomach</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>____________ by the muscles of the stomach wall</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>____________ broken down by enzymes in gastric juice</span></td></tr></table></div>",
           "reference": "(a)(1m×4)\nMechanical digestion\nChemical digestion\nMouth cavity\nchewing by teeth\nstarch broken down by enzymes in saliva\nStomach\nchurning by the muscles of the stomach wall\nproteins broken down by enzymes in gastric juice\n(b)Lipids(1m)\n(c)(i)emulsification(1m)\n(ii)lipids(1m)\n(iii)pancreatic / intestinal(1m)\n(iv)intestinal / pancreatic(1m)"
@@ -2141,7 +2156,7 @@
           "kind": "long",
           "num": 119,
           "stem": "The diagram below shows a section through the oesophagus and how food is moved along it.\n(a)\tIn which direction does the food bolus move in the diagram? \t(1 mark)\n(b)\tDescribe the process which causes the food to move along the oesophagus.\n(2 marks)\n(c) After passing through the oesophagus, the bolus will reach the stomach. What are the functions of the stomach? \t(2 marks)",
-          "marks": 1,
+          "marks": 5,
           "images": [
             "data/bio12/img/12.3-long-119-fig.png"
           ],
@@ -2153,7 +2168,7 @@
           "kind": "long",
           "num": 120,
           "stem": "The diagrams below show part of the alimentary canal of a human and a rabbit.\n(a)\tIn the alimentary canal of human,\n(i)\tWhich part is responsible for absorbing water and minerals? Name it and write down its letter. \t(2 marks)\n(ii)\tWhich part is responsible for storing faeces? Name it and write down its letter. \t(2 marks)\n(iii)\tWhich part is responsible for producing more enzymes to complete the digestion of food? Name it and write down its letter. \t(2 marks)\n(b)\tIn the alimentary canal of rabbit,\n(i)\tWhat is G? \t(1 mark)\n(ii)\tWhat is H? \t(1 mark)",
-          "marks": 1,
+          "marks": 8,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A part of alimentary canal of human</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A part of alimentary canal of rabbit</span></td></tr></table></div>",
           "reference": "(a)(i)Large intestine, D. (2m)\n(ii)Rectum, F. (2m)\n(iii)Small intestine, A. (2m)\n(b)(i)Large intestine(1m)\n(ii)Appendix(1m)"
@@ -2163,7 +2178,7 @@
           "kind": "long",
           "num": 121,
           "stem": "The following photos show several kinds of food.\n(a)\tTina has a swollen neck as shown in the following photo. The doctor diagnosed that she lacks a kind of mineral in her diet.\n(i)\tWhat disease does Tina suffer from? \t(1 mark)\n(ii)\tWhich of the above food would you recommend her to eat more? Why?\n(2 marks)\n(b)\tTom often has constipation. Which of the above food would you recommend him to eat more? Why?\t(2 marks)\n(c)\tJoseph suffers from diabetes. Which of the above food should he avoid eating too much? Give one example and explain briefly.\t(2 marks)\n(d)\tWendy suffers from a disease and she has just removed her gall bladder. Which of the above food should she avoid eating? Why?\t(3 marks)",
-          "marks": 1,
+          "marks": 10,
           "images": [
             "data/bio12/img/12.3-q121-1.jpeg"
           ],
@@ -2175,7 +2190,7 @@
           "kind": "long",
           "num": 122,
           "stem": "The following diagram shows part of the human digestive system.\n(a)\tName structures P, Q and R. \t(3 marks)\n(b)\tUsing the letters in the diagram, state the structure where\n(i)\tpancreatic juice is produced.\t___________________\t(1 mark)\n(ii)\tbile is stored.\t___________________\t(1 mark)\n(c)\tDescribe how structure P helps the digestion of food. \t(4 marks)\n(d)\tA student obtains some digestive juice from structure P. He then investigates the effect of temperature on the chemical digestion of egg white cubes by the digestive juice. Identify the variables in his experiment.\n(i)\tIndependent variable\t(1 mark)\n_____________________________________________________________\n(ii)\tDependent variable\t(1 mark)\n_____________________________________________________________\n(iii)\tONE control variable\t(1 mark)\n_____________________________________________________________",
-          "marks": 1,
+          "marks": 12,
           "images": [
             "data/bio12/img/12.3-q122-1.jpeg"
           ],
@@ -2187,7 +2202,7 @@
           "kind": "long",
           "num": 123,
           "stem": "Jenny sets up the following apparatus to investigate how the surface area of food affects the rate of digestion. Test tubes A and B contain the same volume and concentration of enzyme solutions, and the same mass of potato. However, potato A is a large piece while potato B is cut into small pieces.\nThe enzyme solution digests the potatoes and forms some gas bubbles. The more gas bubbles formed, the faster the reaction rate.\n(a)\tWhich potato reacts faster with the enzyme solution? \t(1 mark)\n(b)\tWhich potato has a larger total surface area? \t(1 mark)\n(c)\tWhat is the conclusion of this experiment? \t(2 marks)\n(d)\tBased on the above experiment results, explain why we have to chew up the food when we eat. \t(2 marks)",
-          "marks": 1,
+          "marks": 6,
           "images": [
             "data/bio12/img/12.3-long-123-fig.png"
           ],
@@ -2199,7 +2214,7 @@
           "kind": "long",
           "num": 124,
           "stem": "Aiden carried out an experiment to investigate the effect of temperature on the action of amylase, an enzyme involved in the digestion of starch. The following diagram shows his set-up.\n(a)\tSuggest a human organ from where amylase can be obtained. \t(1 mark)\n(b)\tIn this investigation, identify the\n(i)\tindependent variable.\t(1 mark)\n_____________________________________________________________\n(ii)\tTWO control variables.\t(2 marks)\n_____________________________________________________________\n_____________________________________________________________\n(iii)\tdependent variable.\t(1 mark)\n_____________________________________________________________",
-          "marks": 1,
+          "marks": 5,
           "images": [
             "data/bio12/img/12.3-long-124-fig.png"
           ],
@@ -2211,7 +2226,7 @@
           "kind": "long",
           "num": 125,
           "stem": "(a)\tMrs. Lee, Peter’s mother, told him to feed his 2-month-old little brother with milk at appropriate time.\n(i)\tPeter’s little brother cannot have solid food. Why? \t(2 marks)\n(ii)\tWhat food substances in milk can help the growth of a baby?\t(5 marks)\n(b)\tPeter’s sister is suffering from toothache recently. She told him that there were teeth growing out at the back of her jaw.\n(i)\tWhat is the name of those teeth? \t(1 mark)\n(ii)\tWhich type of tooth do they belong to and what is the function of this tooth type? \t(2 marks)\n(c)\tAfter Peter had fed his little brother, he had his own lunch. However, when he finished, he felt sick and soon he started to vomit.\n(i)\tThe substance that he vomited tasted sour but he did not eat anything sour before. Where did the sourness come from? \t(2 marks)\n(ii)\tLater, he found himself hungry again and his stomach and abdomen made a rumbling sound. Why is such sound produced when one is hungry?\n(2 marks)\n(d)\tMrs. Lee visited her mother in hospital and gave her a BBQ goose leg. A nurse s told Mrs. Lee that her mother was not allowed to have the goose leg as she had her gall bladder removed. Can you give an explanation for this? \t(4 marks)",
-          "marks": 1,
+          "marks": 18,
           "images": [],
           "table": "",
           "reference": "(a)(i)The baby is only 2-month-old and has no teeth for chewing. (2m)\n(ii)Carbohydrates, proteins, lipids, vitamin D and calcium.(5m)\n(b)(i)Wisdom teeth. (1m)\n(ii)They belong to the molar type that helps to grind and crush food. (2m)\n(c)(i)The sourness was from the acidic gastric juice produced by the stomach for digestion of proteins and killing of bacteria in food. (2m)\n(ii)Peristalsis always produces some sound but we generally cannot hear it. But when we are hungry, there is little food in the intestine so the sound becomes louder and we can hear it.(2m)\n(d)The gall bladder stores bile produced from the liver. (1m)\nBile helps the digestion of lipids by emulsifying lipids into smaller oil droplets.\n(1m)\nWith the gall bladder removed, the patient will not have enough bile for lipid digestion; (1m)\nhence fatty food like BBQ goose leg should be avoided. (1m)"
@@ -2221,7 +2236,7 @@
           "kind": "long",
           "num": 126,
           "stem": "The figure below shows the structure of a tooth.\n(a)\tName parts A, B and E. \t(3 marks)\n(b)\tWhat is contained in part E? \t(2 marks)\n(c)\tWhich part is non-living? \t(1 mark)\n(d)\tExplain why periodontal disease is caused by plaque. \t(5 marks)\n(e)\tState TWO ways to protect your teeth. \t(2 marks)",
-          "marks": 1,
+          "marks": 13,
           "images": [
             "data/bio12/img/12.3-q126-1.png"
           ],
@@ -2233,7 +2248,7 @@
           "kind": "long",
           "num": 127,
           "stem": "The diagram below shows four types of teeth in the lower jaw of an adult.\n(a)\tName the above four types of teeth respectively. \t(4 marks)\n(b)\tState the functions of tooth type D.\t(2 marks)\n(c)\tExplain why tooth decay is more likely to happen in tooth type D.\t(4 marks)",
-          "marks": 1,
+          "marks": 10,
           "images": [
             "data/bio12/img/12.3-q127-1.jpeg"
           ],
@@ -2245,7 +2260,7 @@
           "kind": "long",
           "num": 128,
           "stem": "The following diagram shows an X-ray photograph of a human tooth.\n(a)\tName structures X, Y and Z. \t(3 marks)\n(b)\tWhat type of tooth is this? Explain your answer. \t(2 marks)\n(c)\tUsing the letters in the photograph, state all the structures that\n(i)\tdo(es) not contain living tissues.\t___________________\t(1 mark)\n(ii)\trequire(s) oxygen.\t___________________\t(1 mark)\n(iii)\tcontain(s) blood vessels.\t___________________\t(1 mark)",
-          "marks": 1,
+          "marks": 8,
           "images": [
             "data/bio12/img/12.3-q128-1.jpeg"
           ],
@@ -2257,7 +2272,7 @@
           "kind": "long",
           "num": 129,
           "stem": "The poster below is found in a dental clinic.\n(a)\tExplain how tooth decay occurs.\t(3 marks)\n(b)\tExplain how tooth brushing can reduce the chance of tooth decay.\t(2 marks)\n(c)\tBesides tooth brushing, suggest ONE way to keep our teeth healthy.\t(1 mark)",
-          "marks": 1,
+          "marks": 6,
           "images": [
             "data/bio12/img/12.3-long-129-fig.png"
           ],
@@ -2269,7 +2284,7 @@
           "kind": "long",
           "num": 130,
           "stem": "Read the article below and answer the questions that follow.\n(a)\tWhat latest technology is applied to the newly invented toothbrush? Give another product that makes use of the technology. \t(2 marks)\n(b)\tHow does the amazing toothbrush clean the teeth? \t(2 marks)\n(c)\tIf you were a researcher, how would you test the effectiveness of the toothbrush?\n(1 mark)",
-          "marks": 1,
+          "marks": 5,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A retired worker in Chengdou (成都) invented a toothbrush with nanometer diluted magnetic chip (納米稀磁芯片). No toothpaste is required to brush and clean the teeth using this toothbrush. That amazing toothbrush contains a small piece of ‘nanometer diluted magnetic chip’ which produces strong magnetic substances that help clean the dirt on the teeth. The toothbrush has been tested by the China Academy of Traditional Chinese Medicine (中國中醫研究院) and it is proved to be very effective. A local company has spent 15 million dollars to purchase the patent of this toothbrush.</span></td></tr></table></div>",
           "reference": "(a)Nano-technology. Non-wrinkle, water-resistant and fire-resistant fabrics make use of this kind of technology. (2m)\n(b)It contains a small piece of ‘nanometer diluted magnetic chip’ which produces strong magnetic substances that help clean the dirt on the teeth. (2m)\n(c)Any reasonable answers(1m)"
@@ -2279,7 +2294,7 @@
           "kind": "long",
           "num": 131,
           "stem": "The World Health Organisation (WHO) points out that 5 billion people in the world suffer from tooth decay, which seriously affects their health and lives.\nTooth problems such as swollen gum and detaching teeth make eating and chewing difficult. WHO advises people around the world to take good care of their teeth.\n(a)\tState the cause of tooth decay.\t(2 marks)\n(b)\tHow will tooth problems affect the body? \t(2 marks)\n(c)\tSuggest THREE ways of protecting teeth. \t(3 marks)",
-          "marks": 1,
+          "marks": 7,
           "images": [],
           "table": "",
           "reference": "(a)The sugar from food sticks to the teeth. The bacteria in the mouth cavity convert the sugar to acid, which then corrodes the enamel of the teeth and causes tooth decay. (2m)\n(b)Tooth problems make eating and chewing, and thus digestion of food difficult. Tooth decay causes great pain. (2m)\n(c)Eat less sweet food.\nDevelop a habit of brushing teeth and use suitable toothpaste.\nHave regular dental check-ups. (3m)"
@@ -2289,7 +2304,7 @@
           "kind": "long",
           "num": 132,
           "stem": "Medical studies have confirmed that not every mouthwash available on the market is effective in removing plaque and preventing periodontal disease. Dentists suggest that apart from using mouthwashes, we should learn the proper way of brushing our teeth and develop a habit of taking good care of our teeth at an early age.\n(a)\tWhat is plaque? How is it formed? \t(2 marks)\n(b)\tIs the use of mouthwash alone an effective way to reduce the formation of plaque? Explain your answers.\t(2 marks)\n(c)\tGive TWO other ways of protecting the teeth. \t(2 marks)",
-          "marks": 1,
+          "marks": 6,
           "images": [],
           "table": "",
           "reference": "(a)Plaque is a sticky and thin transparent layer which attaches to the surface of the teeth. It contains dissolved food and bacteria. (2m)\n(b)No, because we need to brush our teeth properly in order to remove plaque. (2m)\n(c)Eat fewer sweets or sweet food. /(1m2)\nUse dental floss to clear food debris between teeth. /\nHave annual dental check-ups."
@@ -2299,7 +2314,7 @@
           "kind": "long",
           "num": 133,
           "stem": "Read the article below and answer the questions that follow.\n(a)\tExplain why the backflow of gastric juice into the oesophagus can cause damage to it. \t(2 marks)\n(b)\tSuggest why the backflow of gastric juice is more likely to occur if a person has a meal just before going to bed. \t(3 marks)\n(c)\tExplain why a patient suffering from severe gastric reflux will also likely to have tooth decay.\t(2 marks)",
-          "marks": 1,
+          "marks": 7,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Gastric reflux (胃酸倒流) occurs when the acids in the stomach flows upwards into the oesophagus. The most common symptom (病徵) of gastric reflux is heartburn. The patient may also notice a sour taste in the mouth from the stomach acid. The backflow of gastric juice is more likely to occur if we have a meal just before going to bed. After a meal, the stomach increases secretion of gastric juice and the pressure inside the stomach also increases. Besides, when we are sleeping, the stomach and the oesophagus are at the same level. In Hong Kong, the cases of gastric reflux rose from 2.3 per 10 000 in 1996 to 6.2 per 10 000 in 2005. This rise is related to the lifestyles of people in Hong Kong. These include having midnight snack right before going to bed, excessive fatty foods, large meals, and drinking a lot of caffeinated (含咖啡因的) drinks.</span></td></tr></table></div>",
           "reference": "(a)It is because gastric juice contains hydrochloric acid that can damage the wall of the oesophagus. (2m)\n(b)After a meal, the stomach increases secretion of gastric juice and the pressure inside the stomach also increases. (1m)\nBesides, when we are sleeping, the stomach and the oesophagus are at the same level. (1m)\nThus, the gastric juice is more likely to flow towards the oesophagus.(1m)\n(c)It is because gastric juice contains hydrochloric acid that can dissolve the enamel of the teeth. (2m)"
@@ -2309,7 +2324,7 @@
           "kind": "long",
           "num": 134,
           "stem": "Raw fruits can be used to tenderize meat before cooking because they contain enzymes that break down the major type of food substance in meat. The following show the first two steps in preparing a dish containing pineapple and beef.\nStep 1: Cut the beef and pineapple into pieces.\nStep 2: Mix the beef with the pineapple and leave for an hour.\n(a)\t(i)\tWrite the major type of food substance in meat.\t(1 mark)\n(ii)\tState ONE function of this type of food substance to humans. \t(1 mark)\n(b)\tSteps 1 and 2 represent the two types of digestion in humans. State the type of digestion that each step represents. \t(2 marks)\nStep 1 represents __________________________________________________\nStep 2 represents __________________________________________________\n(c)\tState TWO differences between the types of digestion answered in (b). \t(2 marks)",
-          "marks": 1,
+          "marks": 6,
           "images": [],
           "table": "",
           "reference": "(a)(i)Proteins(1m)\n(ii)They are essential for growth and repair. / (1m)\nThey are used to release energy when our bodies are short of both carbohydrates and lipids.\n(b)Step 1 represents mechanical digestion.(1m)\nStep 2 represents chemical digestion.(1m)\n(c)Chemical digestion involves enzymes but physical digestion does not.(1m)\nNew substances are formed in chemical digestion but not in physical digestion.(1m)"
@@ -2319,7 +2334,7 @@
           "kind": "long",
           "num": 135,
           "stem": "Aiden wants to study the role of enzymes in the chemical digestion of boiled egg white. The diagram below shows his experimental set-up which simulates the digestion of boiled egg white in the stomach.\n(a)\tBoth test tubes are put in a water bath at around 37°C. What is the purpose behind?\t(2 marks)\n_________________________________________________________________\n_________________________________________________________________\n(b)\tApart from temperature, suggest TWO more control variables of the experiment.\t(2 marks)\n_________________________________________________________________\n_________________________________________________________________\n(c)\tState the independent variable of the experiment.\t(1 mark)\n_________________________________________________________________\n(d)\tBoiled egg white is rich in a certain kind of food substance.\n(i)\tName this food substance.\t(1 mark)\n_____________________________________________________________\n(ii)\tState the expected observations in test tubes X and Y respectively.\t(2 marks)\n_____________________________________________________________\n_____________________________________________________________\n(e)\tWhat is the purpose of setting up test tube Y?\t(2 marks)\n_________________________________________________________________\n_________________________________________________________________\n(f)\tAiden also wants to study the effect of pH on the enzyme activity in the chemical digestion of egg white in the stomach. He will set up three test tubes (P, Q and R) in the experiment. Suggest the contents in each test tube.\t(3 marks)\nTest tube P: _______________________________________________________\nTest tube Q: _______________________________________________________\nTest tube R: _______________________________________________________",
-          "marks": 1,
+          "marks": 13,
           "images": [
             "data/bio12/img/12.3-long-135-fig.png"
           ],
@@ -2331,7 +2346,7 @@
           "kind": "long",
           "num": 136,
           "stem": "Gastric juice contains hydrochloric acid. When our stomach secretes too much gastric juice, we may suffer from stomach upset.\n(a)\tState the functions of hydrochloric acid in gastric juice. \t(2 marks)\n_________________________________________________________________\n_________________________________________________________________\n(b)\tExplain why stomach upset occurs when excess gastric juice is secreted.\n(3 marks)\n_________________________________________________________________\n_________________________________________________________________\n_________________________________________________________________\n(c)\tAntacids can be used to treat stomach upset.\n(i)\tBriefly explain why antacids can help relieve stomach upset.\t(2 marks)\n_____________________________________________________________\n_____________________________________________________________\n(ii)\tMagnesium hydroxide is a common active ingredient (有效成分) in antacids. Write down the word equation and the chemical equation for the reaction between gastric juice and magnesium hydroxide. \t(4 marks)\n(Hint: The chemical formulae of magnesium hydroxide and magnesium chloride are Mg(OH)2(s) and MgCl2(aq) respectively.)\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n(iii)\t\tSodium hydrogencarbonate is another common active ingredient in antacids. However, it is considered as a less favourable choice as an undesirable by-product is formed in its reaction with gastric juice. With the aid of a word equation, explain your answers.\t(4 marks)\n(Hint: The product formed during the reaction is the same as the reaction between acids and carbonates.)\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________",
-          "marks": 1,
+          "marks": 15,
           "images": [
             "data/bio12/img/12.3-q136-1.jpeg",
             "data/bio12/img/12.3-q136-2.png"
