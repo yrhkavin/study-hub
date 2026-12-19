@@ -527,7 +527,8 @@
     if (r) {
       var keysAns = Object.keys(m.ans).sort(function (x, y) { return x - y; });
       document.getElementById('mFb').innerHTML = '<div class="fb ' + (r.ok ? 'ok' : 'no') + '"><b>' + (r.ok ? '✅ 全对' : '❌ 有错') + '</b>' +
-        '正确答案：' + keysAns.map(function (n) { return n + '(' + m.ans[n] + ')'; }).join(', ') + '</div>';
+        '正确答案：' + keysAns.map(function (n) { return n + '(' + m.ans[n] + ')'; }).join(', ') +
+        (q.explain ? '<br>' + esc(q.explain) : '') + '</div>';
       nextBtn();
     } else {
       var btn = document.createElement('button');
