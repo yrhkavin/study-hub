@@ -58,25 +58,6 @@
 </head>
 <body>
 
-<div class="login-wrap" id="loginWrap">
-  <div class="login-card">
-    <div class="login-logo">📝</div>
-    <h2>在线做题</h2>
-    <p class="sub2">请登录后开始练习</p>
-    <div class="field">
-      <label>账号</label>
-      <input id="loginUser" placeholder="输入账号" autocomplete="username">
-    </div>
-    <div class="field">
-      <label>密码</label>
-      <input id="loginPwd" type="password" placeholder="输入密码" autocomplete="current-password">
-    </div>
-    <button class="login-btn" id="loginBtn">登 录</button>
-    <div class="login-err" id="loginErr"></div>
-    <p class="login-foot">仅限本人使用 · 账号由管理员分配</p>
-  </div>
-</div>
-
 <div class="wrap hidden" id="appWrap">
   <div class="top">
     <div class="logo">📝</div>
@@ -108,9 +89,12 @@
   var subjects = [], currentSubject = null;
   var client = null, user = null;
 
-  function showLogin() {
-    $('loginWrap').classList.remove('hidden');
-    $('appWrap').classList.add('hidden');
+  function showApp() {
+    $('appWrap').classList.remove('hidden');
+  }
+  function redirectLogin() {
+    var back = location.pathname.split('/').pop() + location.search;
+    location.replace('login.html?next=' + encodeURIComponent(back));
   }
   function cachedUser() {
     try { var raw = localStorage.getItem('sh_user'); return raw ? JSON.parse(raw) : null; } catch (e) { return null; }
@@ -130,10 +114,6 @@
     if (nt) { location.replace(nt); return; }
     showApp();
     await loadSubjects();
-  }
-  function showApp() {
-    $('loginWrap').classList.add('hidden');
-    $('appWrap').classList.remove('hidden');
   }
   function nextTarget() {
     var m = /[?&]next=([^&]+)/.exec(location.search);
@@ -194,67 +174,30 @@
     selectSubject(first);
   }
 
-  async function doLogin() {
-    var name = $('loginUser').value.trim();
-    var pwd = $('loginPwd').value;
-    $('loginErr').textContent = '';
-    if (!name || !pwd) { $('loginErr').textContent = '请输入账号和密码'; return; }
-    $('loginBtn').disabled = true;
-    $('loginBtn').textContent = '登录中…';
-    try {
-      var res = await client.auth.login({ user_name: name, password: pwd });
-      if (res && res.success) {
-        var info = await client.auth.getUser();
-        if (info && info.success && info.data) {
-          user = info.data;
-          saveUser(user);
-          $('loginPwd').value = '';
-          var nt = nextTarget();
-          if (nt) { location.replace(nt); return; }
-          showApp();
-          await loadSubjects();
-          return;
-        }
-      }
-      $('loginErr').textContent = (res && res.message) ? res.message : '账号或密码不正确';
-    } catch (e) {
-      $('loginErr').textContent = '登录失败，请检查网络后重试';
-    } finally {
-      $('loginBtn').disabled = false;
-      $('loginBtn').textContent = '登 录';
-    }
-  }
-
   async function boot() {
+    // 像 Teams 一样自动检测登录状态：本地有登录令牌就直接进入，没登录才去登录页
+    if (!hasToken()) { redirectLogin(); return; }
     try {
       client = window.aipexbase.createClient({ baseUrl: BASE_URL, apiKey: API_KEY });
     } catch (e) {
-      $('loginErr').textContent = '云端组件加载失败，请刷新页面重试';
-      showLogin();
-      return;
+      showApp();
     }
-    // 像 Teams 一样自动检测登录状态：本地有登录令牌就直接进入，不闪登录页
-    if (hasToken()) {
-      enterApp(cachedUser() || {});
-      // 后台静默校验，成功则刷新缓存；网络失败或过期不影响本地使用
+    enterApp(cachedUser() || {});
+    // 后台静默校验，成功则刷新缓存；网络失败或过期不影响本地使用
+    if (client) {
       client.auth.getUser().then(function (info) {
         if (info && info.success && info.data) saveUser(info.data);
       }).catch(function () {});
-      return;
     }
-    showLogin();
   }
 
-  $('loginBtn').onclick = doLogin;
-  $('loginPwd').addEventListener('keydown', function (e) { if (e.key === 'Enter') doLogin(); });
-  $('loginUser').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('loginPwd').focus(); });
   $('pwdBtn').onclick = function () { location.href = 'change-password.html'; };
   $('logoutBtn').onclick = async function () {
     if (!confirm('确定退出登录吗？')) return;
-    try { await client.auth.logout(); } catch (e) {}
+    try { if (client) await client.auth.logout(); } catch (e) {}
     clearUser();
     user = null;
-    showLogin();
+    redirectLogin();
   };
 
   boot();
