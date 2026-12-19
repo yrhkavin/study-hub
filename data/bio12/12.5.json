@@ -860,7 +860,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) Infectious diseases, (b) Non-infectious diseases"
+          "reference": "(a) Infectious diseases, (b) Non-infectious diseases",
+          "explain": "(a) 传染病（infectious diseases）可在人与人之间传播；(b) 非传染病（non-infectious diseases）不会。"
         },
         {
           "id": "12.5-fill-58",
@@ -870,7 +871,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "pathogen"
+          "reference": "pathogen",
+          "explain": "病原体（pathogen）是引致传染病的微生物。"
         },
         {
           "id": "12.5-fill-59",
@@ -880,7 +882,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) pathogens, (b) viruses, (c) bacteria, (d) fungi"
+          "reference": "(a) pathogens, (b) viruses, (c) bacteria, (d) fungi",
+          "explain": "传染病由 (a) 病原体引起，病原体包括 (b) 病毒、(c) 细菌、(d) 真菌。"
         },
         {
           "id": "12.5-fill-60",
@@ -890,7 +893,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "bacteria"
+          "reference": "bacteria",
+          "explain": "结核分枝杆菌是细菌，感染肺部引致结核病。"
         },
         {
           "id": "12.5-fill-61",
@@ -900,7 +904,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) fever, (b) coughing, (c) chest"
+          "reference": "(a) fever, (b) coughing, (c) chest",
+          "explain": "结核病症状包括 (a) 发烧、(b) 持续咳嗽、(c) 胸痛。"
         },
         {
           "id": "12.5-fill-62",
@@ -910,7 +915,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "fungi"
+          "reference": "fungi",
+          "explain": "红色毛癣菌是真菌，长在脚部皮肤上引致脚气（athlete’s foot）。"
         },
         {
           "id": "12.5-fill-63",
@@ -920,7 +926,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) itching, (b) cracked"
+          "reference": "(a) itching, (b) cracked",
+          "explain": "脚气症状：(a) 瘙痒（itching）、(b) 皮肤开裂（cracked）。"
         },
         {
           "id": "12.5-fill-64",
@@ -930,7 +937,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) direct contact, (b) body fluids"
+          "reference": "(a) direct contact, (b) body fluids",
+          "explain": "传染病可经空气／飞沫、水／食物、(a) 直接接触、(b) 体液或动物传播。"
         },
         {
           "id": "12.5-fill-65",
@@ -940,7 +948,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) personal, (b) environmental"
+          "reference": "(a) personal, (b) environmental",
+          "explain": "预防传染病：良好的 (a) 个人卫生（personal hygiene）与 (b) 环境卫生（environmental hygiene）。"
         },
         {
           "id": "12.5-fill-66",
@@ -950,7 +959,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "surgical mask"
+          "reference": "surgical mask",
+          "explain": "戴外科口罩（surgical mask）可预防经飞沫传播的呼吸道感染。"
         },
         {
           "id": "12.5-fill-67",
@@ -960,7 +970,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) vaccination, (b) immune response"
+          "reference": "(a) vaccination, (b) immune response",
+          "explain": "(a) 疫苗接种（vaccination）把已死或弱化的病原体注入体内，刺激 (b) 免疫反应（immune response）。"
         },
         {
           "id": "12.5-fill-68",
@@ -970,7 +981,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "unhealthy"
+          "reference": "unhealthy",
+          "explain": "非传染病与不健康（unhealthy）的生活方式有关。"
         },
         {
           "id": "12.5-fill-69",
@@ -980,7 +992,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) Cardiovascular diseases, (b) lipid deposits"
+          "reference": "(a) Cardiovascular diseases, (b) lipid deposits",
+          "explain": "(a) 心血管疾病（cardiovascular diseases）影响心脏和血管，常由血管内 (b) 脂质沉积（lipid deposits）引致。"
         },
         {
           "id": "12.5-fill-70",
@@ -990,7 +1003,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "Cancer"
+          "reference": "Cancer",
+          "explain": "癌症（cancer）由细胞不受控制地分裂引致。"
         },
         {
           "id": "12.5-fill-71",
@@ -1000,7 +1014,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) Benign, (b) Malignant"
+          "reference": "(a) Benign, (b) Malignant",
+          "explain": "(a) 良性（benign）肿瘤生长缓慢、不扩散；(b) 恶性（malignant）肿瘤会侵入邻近组织并扩散。"
         },
         {
           "id": "12.5-fill-72",
@@ -1010,7 +1025,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "risk factors"
+          "reference": "risk factors",
+          "explain": "吸烟和接触石棉都是肺癌的危险因素（risk factors）。"
         },
         {
           "id": "12.5-fill-73",
@@ -1020,7 +1036,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) genetic, (b) viruses, (c) radiation"
+          "reference": "(a) genetic, (b) viruses, (c) radiation",
+          "explain": "癌症的危险因素包括不健康生活方式、(a) 遗传（genetic）因素、(b) 病毒感染及接触化学物质和 (c) 辐射（radiation）。"
         },
         {
           "id": "12.5-fill-74",
@@ -1030,7 +1047,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "ultraviolet/UV"
+          "reference": "ultraviolet/UV",
+          "explain": "长期暴露于紫外线（ultraviolet / UV）辐射会增加患皮肤癌的风险。"
         },
         {
           "id": "12.5-fill-75",
@@ -1040,7 +1058,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "Diabetes"
+          "reference": "Diabetes",
+          "explain": "糖尿病（diabetes）是血糖无法调节、变得过高时发生的疾病。"
         },
         {
           "id": "12.5-fill-76",
@@ -1050,7 +1069,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "insulin"
+          "reference": "insulin",
+          "explain": "胰腺分泌的激素是胰岛素（insulin），可降低血糖水平。"
         },
         {
           "id": "12.5-fill-77",
@@ -1060,7 +1080,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) living organisms, (b) biological processes"
+          "reference": "(a) living organisms, (b) biological processes",
+          "explain": "生物技术是运用 (a) 生物体（living organisms）或 (b) 生物过程（biological processes）来制造有用产品或开发新技术。"
         },
         {
           "id": "12.5-fill-78",
@@ -1070,7 +1091,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "biotechnology"
+          "reference": "biotechnology",
+          "explain": "科学家在健康领域应用生物技术（biotechnology），例如制造医疗产品、检测遗传病。"
         }
       ]
     },
@@ -1086,7 +1108,8 @@
           "marks": 1,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.\tdengue fever</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\ttransmitted by direct contact with the fungus</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.\tcholera</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\tvirus is passed from one person to another via body fluids</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.\tAIDS</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\ttransmitted by mosquitoes that carry the virus</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.\tathelete’s foot</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\tvirus in droplets is passed to another person when the sick person sneezes or coughs</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5.\tinfluenza</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\ttransmitted by food or water contaminated with the bacteria</span></td></tr></table></div>",
-          "reference": "1(c), 2(e), 3(b), 4(a), 5(d)"
+          "reference": "1(c), 2(e), 3(b), 4(a), 5(d)",
+          "explain": "配对结果：1. dengue fever → (c) transmitted by mosquitoes that carry the virus；2. cholera → (e) transmitted by food or water contaminated with the bacteria；3. AIDS → (b) virus is passed from one person to another via body fluids；4. athelete’s foot → (a) transmitted by direct contact with the fungus；5. influenza → (d) virus in droplets is passed to another person when the sick person sneezes or coughs。"
         },
         {
           "id": "12.5-matching-80",
@@ -1096,7 +1119,8 @@
           "marks": 1,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.\tbreast cancer</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\tdevelop in the large intestine, main risk factors are unbalanced diet and lack of physical activities</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.\tcervical cancer</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\tprolonged exposure to UV radiation will increase the risk of developing this cancer</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.\tcolorectal cancer</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\tsmoking and exposure to asbestos are major risk factors</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.\tlung cancer</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\tinfection by the human papillomavirus is a major risk factor</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5.\tskin cancer</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\tlinked to genetic factors, in particular abnormal BRCA genes</span></td></tr></table></div>",
-          "reference": "1(e), 2(d), 3(a), 4(c), 5(b)"
+          "reference": "1(e), 2(d), 3(a), 4(c), 5(b)",
+          "explain": "配对结果：1. breast cancer → (e) linked to genetic factors, in particular abnormal BRCA genes；2. cervical cancer → (d) infection by the human papillomavirus is a major risk factor；3. colorectal cancer → (a) develop in the large intestine, main risk factors are unbalanced diet and lack of physical activities；4. lung cancer → (c) smoking and exposure to asbestos are major risk factors；5. skin cancer → (b) prolonged exposure to UV radiation will increase the risk of developing this cancer。"
         }
       ]
     },
@@ -1578,7 +1602,8 @@
                 "Duration of UV radiation exposure",
                 "Intensity of the UV lamp"
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "研究紫外线的实验中，照射时间是自变量（研究者刻意改变），不是控制变量。"
             },
             {
               "label": "b",
@@ -1589,7 +1614,8 @@
                 "Duration of UV radiation exposure",
                 "Intensity of the UV lamp"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "因变量是酵母菌落生长的数目。"
             }
           ],
           "images": [
@@ -1751,7 +1777,8 @@
                 "Mineral",
                 "Dietary fibre"
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "膳食纤维同样不能被人体消化吸收，与稀有糖相似。"
             },
             {
               "label": "b",
@@ -1762,7 +1789,8 @@
                 "(2) and (3) only",
                 "(1), (2) and (3)"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "稀有糖不被吸收、热量低，适合 (1) 肥胖人士和 (3) 糖尿病人；厌食症患者需要增加热量，不适合。"
             }
           ],
           "images": [
@@ -1803,7 +1831,8 @@
                 "Dengue fever",
                 "Cholera"
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "呕吐、腹泻、恶心是霍乱（cholera）的典型症状。"
             },
             {
               "label": "b",
@@ -1814,7 +1843,8 @@
                 "Virus",
                 "All of the above"
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "霍乱由霍乱弧菌（细菌）引起。"
             }
           ],
           "images": [
@@ -1838,7 +1868,8 @@
                 "Body fluids",
                 "Direct contact"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "日本脑炎经蚊（动物）传播。"
             },
             {
               "label": "b",
@@ -1849,7 +1880,8 @@
                 "Avoid close contact with those who are infected.",
                 "Kill the animals that carry the virus."
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "最有效的预防方法是消灭带病毒的动物（蚊）。"
             }
           ],
           "images": [],
