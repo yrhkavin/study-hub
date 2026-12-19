@@ -118,7 +118,6 @@
   <div id="viewTypes" class="card hidden">
     <p class="sec-title" id="typeTitle">选择题型</p>
     <div class="chips" id="typeChips"></div>
-    <div class="actions" id="wrongEntry"></div>
   </div>
 
   <div id="viewQuiz" class="hidden">
@@ -147,7 +146,6 @@
         <button class="btn primary" id="againBtn">再练一次</button>
         <button class="btn primary hidden" id="retryWrongBtn">重做本轮错题</button>
         <button class="btn ghost" id="backTypesBtn">换题型</button>
-        <button class="btn ghost" id="wrongBookBtn">错题本</button>
       </div>
       <div id="wrongBox"></div>
     </div>
@@ -160,7 +158,7 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var DATA_ROOT = 'data/bio12/';
-  var index = null, section = null, sectionId = '', typeKey = null, items = [], idx = 0, wrongMode = false;
+  var index = null, section = null, sectionId = '', typeKey = null, items = [], idx = 0;
   var results = {};   // idx -> {ok:true|false|null, ...}
   var current = 'viewTypes';
 
@@ -214,45 +212,7 @@
       b.onclick = function () { startQuiz(t); };
       box.appendChild(b);
     });
-    renderWrongEntry();
     show('viewTypes');
-  }
-
-  /* ---------- 错题本（跨轮次） ---------- */
-  function wrongMap() { try { return JSON.parse(localStorage.getItem('sh_wrong') || '{}'); } catch (e) { return {}; } }
-  function saveWrongMap(m) { try { localStorage.setItem('sh_wrong', JSON.stringify(m)); } catch (e) {} }
-  function addWrong(id) { var m = wrongMap(); if (!m[id]) { m[id] = 1; saveWrongMap(m); } }
-  function removeWrong(id) { var m = wrongMap(); if (m[id]) { delete m[id]; saveWrongMap(m); } }
-  function wrongCount() { return Object.keys(wrongMap()).length; }
-
-  function sectionWrong() {
-    var m = wrongMap(), out = [];
-    (section.types || []).forEach(function (t) {
-      (t.items || []).forEach(function (q) { if (m[q.id]) out.push(q); });
-    });
-    return out;
-  }
-
-  function renderWrongEntry() {
-    var box = $('wrongEntry');
-    if (!box) return;
-    var n = sectionWrong().length;
-    if (!n) { box.innerHTML = ''; return; }
-    box.innerHTML = '<button class="btn ghost" id="wrongStartBtn">错题本（' + n + ' 题）</button>';
-    $('wrongStartBtn').onclick = startWrong;
-  }
-
-  function startWrong() {
-    var out = sectionWrong();
-    if (!out.length) { alert('本 section 暂无错题'); return; }
-    items = out;
-    idx = 0;
-    results = {};
-    typeKey = 'wrong';
-    wrongMode = true;
-    $('pageSub').textContent = (section.title || '') + ' · 错题本';
-    show('viewQuiz');
-    renderQ();
   }
 
   /* ---------- 断点续做 ---------- */
@@ -263,7 +223,6 @@
   function clearState() { try { localStorage.removeItem(storeKey()); } catch (e) {} }
 
   function startQuiz(t) {
-    wrongMode = false;
     typeKey = t.key;
     items = (t.items || []).slice();
     idx = 0;
@@ -377,7 +336,6 @@
     if (results[idx]) return;
     var ok = n === q.answer;
     results[idx] = { ok: ok, pick: n };
-    if (ok) removeWrong(q.id); else addWrong(q.id);
     renderQ();
   }
 
@@ -434,7 +392,6 @@
         var all = true;
         q.parts.forEach(function (p, i) { if (sel[i] !== p.answer) all = false; });
         results[idx] = { ok: all, sel: sel };
-        if (all) removeWrong(q.id); else addWrong(q.id);
         renderQ();
       };
       $('qActions').appendChild(btn);
@@ -531,7 +488,6 @@
       if (!ok) all = false;
     }
     results[idx] = { ok: all, val: val, partOk: partOk };
-    if (all) removeWrong(q.id); else addWrong(q.id);
     renderQ();
   }
 
@@ -600,7 +556,6 @@
         var okAll = true;
         m.A.forEach(function (a) { if (pick[a.n] !== m.ans[a.n]) okAll = false; });
         results[idx] = { ok: okAll, pick: pick };
-        if (okAll) removeWrong(q.id); else addWrong(q.id);
         renderQ();
       };
       $('qActions').appendChild(btn);
@@ -658,7 +613,7 @@
     });
     $('resultScore').textContent = got + ' / ' + full + ' 分';
     var typeLabel = typeKey === 'mc' ? '选择题' : typeKey === 'tf' ? '判断题' : typeKey === 'fill' ? '填空题' : typeKey === 'matching' ? '配对题' : typeKey === 'multi' ? '组合题' : '练习';
-    $('resultTitle').textContent = (section.title || '') + ' · ' + (wrongMode ? '错题本' : typeLabel) + ' 完成';
+    $('resultTitle').textContent = (section.title || '') + ' · ' + typeLabel + ' 完成';
     var note = '已答 ' + done + ' 题，答对 ' + right + ' 题，答错 ' + Math.max(0, done - right - open) + ' 题';
     if (open) note += '（另有 ' + open + ' 道简答题已查看答案，不计分）';
     $('resultNote').textContent = note;
@@ -710,8 +665,6 @@
     $('finishBtn').onclick = function () { finish(); };
   })();
 
-  $('wrongBookBtn').onclick = function () { startWrong(); };
-
   $('retryWrongBtn').onclick = function () {
     var w = [];
     for (var k in results) if (results[k].ok === false) w.push(parseInt(k, 10));
@@ -726,11 +679,10 @@
   };
 
   $('againBtn').onclick = function () {
-    if (wrongMode) { startWrong(); return; }
     var t = (section.types || []).filter(function (x) { return x.key === typeKey; })[0];
     if (t) startQuiz(t);
   };
-  $('backTypesBtn').onclick = function () { wrongMode = false; renderWrongEntry(); show('viewTypes'); };
+  $('backTypesBtn').onclick = function () { show('viewTypes'); };
 
   /* ---------- 图片放大 ---------- */
   function hideLightbox() { $('lightbox').classList.add('hidden'); }
@@ -769,7 +721,7 @@
 
   $('backBtn').onclick = function (e) {
     e.preventDefault();
-    if (current === 'viewQuiz' || current === 'viewResult') { wrongMode = false; renderWrongEntry(); show('viewTypes'); }
+    if (current === 'viewQuiz' || current === 'viewResult') { show('viewTypes'); }
     else { location.href = 'index.html?v=2'; }
   };
 
