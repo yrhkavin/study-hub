@@ -530,7 +530,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "metabolism"
+          "reference": "metabolism",
+          "explain": "矿物质（minerals）的作用是调节体内的代谢（metabolism），例如钙、铁、碘等。"
         },
         {
           "id": "12.2-fill-36",
@@ -540,7 +541,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "Dietary fibre"
+          "reference": "Dietary fibre",
+          "explain": "膳食纤维（dietary fibre）存在于全麦面包和谷物中；它没有能量值，但增加食物体积（bulk），帮助肠道推动食物。"
         },
         {
           "id": "12.2-fill-37",
@@ -550,7 +552,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a)peristalsis, (b)constipation"
+          "reference": "(a)peristalsis, (b)constipation",
+          "explain": "(a) 膳食纤维刺激肠道的蠕动（peristalsis）；(b) 有助预防便秘（constipation）。"
         },
         {
           "id": "12.2-fill-38",
@@ -560,7 +563,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "peristalsis"
+          "reference": "peristalsis",
+          "explain": "食道的肌肉收缩，把食物向下推向胃，这过程称为蠕动（peristalsis）。"
         },
         {
           "id": "12.2-fill-39",
@@ -570,7 +574,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "kwashiorkor"
+          "reference": "kwashiorkor",
+          "explain": "儿童蛋白质摄取不足会患上蛋白质缺乏症 kwashiorkor。"
         },
         {
           "id": "12.2-fill-40",
@@ -580,7 +585,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "deficiency diseases"
+          "reference": "deficiency diseases",
+          "explain": "饮食中缺乏维生素会引致各种缺乏病（deficiency diseases）。"
         },
         {
           "id": "12.2-fill-41",
@@ -590,7 +596,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a)saturated, (b)unsaturated"
+          "reference": "(a)saturated, (b)unsaturated",
+          "explain": "脂肪酸分两类：(a) 饱和脂肪酸（saturated）；(b) 不饱和脂肪酸（unsaturated）。"
         },
         {
           "id": "12.2-fill-42",
@@ -600,7 +607,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "triglyceride"
+          "reference": "triglyceride",
+          "explain": "一分子甘油 + 三分子脂肪酸 = 甘油三酯（triglyceride）。"
         },
         {
           "id": "12.2-fill-43",
@@ -610,7 +618,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "amino acids"
+          "reference": "amino acids",
+          "explain": "蛋白质的基本单位（building blocks）是氨基酸（amino acids）。"
         },
         {
           "id": "12.2-fill-44",
@@ -620,7 +629,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a)protein test paper, (b)yellow, (c)green"
+          "reference": "(a)protein test paper, (b)yellow, (c)green",
+          "explain": "用 (a) 蛋白质试纸（protein test paper）测蛋白质，颜色由 (b) 黄色变为 (c) 绿色。"
         },
         {
           "id": "12.2-fill-45",
@@ -630,7 +640,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "protein"
+          "reference": "protein",
+          "explain": "蛋白质试纸（protein test paper）用于测试食物中的蛋白质。"
         },
         {
           "id": "12.2-fill-46",
@@ -640,7 +651,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "glucose test paper"
+          "reference": "glucose test paper",
+          "explain": "测试葡萄糖用葡萄糖试纸（glucose test paper）。"
         },
         {
           "id": "12.2-fill-47",
@@ -650,7 +662,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "permanent translucent spot"
+          "reference": "permanent translucent spot",
+          "explain": "油脂在滤纸上会留下永久的半透明斑（permanent translucent spot）。"
         }
       ]
     },
@@ -666,7 +679,8 @@
           "marks": 1,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1. vitamin A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\trickets</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2. vitamin C</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\tanaemia</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3. vitamin D</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\tgoitre</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4. protein</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\tnight blindness</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5. calcium</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\tkwashiorkor</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6. iron</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(f)\tconstipation</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7. iodine</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(g)\tscurvy</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>8. dietary fibre</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr></table></div>",
-          "reference": "1(d), 2(g), 3(a), 4(e), 5(a), 6(b), 7(c), 8(f)"
+          "reference": "1(d), 2(g), 3(a), 4(e), 5(a), 6(b), 7(c), 8(f)",
+          "explain": "配对结果：1. vitamin A → (d) night blindness；2. vitamin C → (g) scurvy；3. vitamin D → (a) rickets；4. protein → (e) kwashiorkor；5. calcium → (a) rickets；6. iron → (b) anaemia；7. iodine → (c) goitre；8. dietary fibre → (f) constipation。"
         },
         {
           "id": "12.2-matching-49",
@@ -676,7 +690,8 @@
           "marks": 1,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.\tvitamin A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\tstimulates peristalsis</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.\tvitamin C</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\timportant for making haemoglobin</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.\tvitamin D</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\tthe body’s main energy source</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.\tprotein</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\timportant for the healing of wounds</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5.\tiodine</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\timportant for vision in dim light</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6.\tdietary fibre</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(f)\tessential for growth and repair of body tissues</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7.\twater</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(g)\timportant for maintaining the functions of the thyroid gland</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>8.\tiron</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(h)\timportant for maintaining strong bones and teeth</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>9.\tcarbohydrates</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(i)\tact as insulator of heat to keep us warm</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>10.\tlipids</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(j)\tmakes up 70% of the body mass of a human body</span></td></tr></table></div>",
-          "reference": "1(e), 2(d), 3(h), 4(f), 5(g), 6(a), 7(j), 8(b), 9(c), 10(i)"
+          "reference": "1(e), 2(d), 3(h), 4(f), 5(g), 6(a), 7(j), 8(b), 9(c), 10(i)",
+          "explain": "配对结果：1. vitamin A → (e) important for vision in dim light；2. vitamin C → (d) important for the healing of wounds；3. vitamin D → (h) important for maintaining strong bones and teeth；4. protein → (f) essential for growth and repair of body tissues；5. iodine → (g) important for maintaining the functions of the thyroid gland；6. dietary fibre → (a) stimulates peristalsis；7. water → (j) makes up 70% of the body mass of a human body；8. iron → (b) important for making haemoglobin；9. carbohydrates → (c) the body’s main energy source；10. lipids → (i) act as insulator of heat to keep us warm。"
         },
         {
           "id": "12.2-matching-50",
@@ -686,7 +701,8 @@
           "marks": 1,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.\tfilter paper</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\tchanges from brown to blue-black in the presence of starch</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.\tDCPIP solution</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\ta simple carbohydrate that can join together to form starch</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3. iodine solution</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\tcan be joined together like building blocks to form proteins</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.\tfatty acid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\tchanges from blue to colourless in the presence of vitamin C</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5.\tamino acid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\tused to test for the presence of lipids</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6.\tglucose</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(f)\tcombines with glycerol to form triglyceride</span></td></tr></table></div>",
-          "reference": "1(e), 2(d), 3(a), 4(f), 5(c), 6(b)"
+          "reference": "1(e), 2(d), 3(a), 4(f), 5(c), 6(b)",
+          "explain": "配对结果：1. filter paper → (e) used to test for the presence of lipids；2. DCPIP solution → (d) changes from blue to colourless in the presence of vitamin C；3. iodine solution → (a) changes from brown to blue-black in the presence of starch；4. fatty acid → (f) combines with glycerol to form triglyceride；5. amino acid → (c) can be joined together like building blocks to form proteins；6. glucose → (b) a simple carbohydrate that can join together to form starch。"
         }
       ]
     },
@@ -832,7 +848,8 @@
                 "54 kg",
                 "57 kg"
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "从图中读出两周后总质量约 54 kg（三条曲线合计）。"
             },
             {
               "label": "b",
@@ -843,7 +860,8 @@
                 "carbohydrate, protein, lipid",
                 "carbohydrate, lipid, protein"
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "身体先消耗碳水化合物（糖原），再分解脂肪，最后才分解蛋白质，所以顺序是 carbohydrate, lipid, protein。"
             }
           ],
           "images": [
@@ -917,7 +935,8 @@
             "<div style=\"text-align:center\"><img src=\"data/bio12/img/12.2-q62-t1-c2-0.jpeg\" style=\"max-width:100%;height:auto\"><div style=\"font-size:12.5px;margin-top:4px\">C.\tBeans</div></div>",
             "<div style=\"text-align:center\"><img src=\"data/bio12/img/12.2-q62-t1-c3-0.jpeg\" style=\"max-width:100%;height:auto\"><div style=\"font-size:12.5px;margin-top:4px\">D.\tOrange</div></div>"
           ],
-          "answer": 3
+          "answer": 3,
+          "explain": "牙龈出血是缺乏维生素 C 的症状；橙（D）含丰富维生素 C，最能改善问题。"
         },
         {
           "id": "12.2-mc-63",
@@ -967,7 +986,8 @@
             "Insufficient intake of: vitamin D · Deficiency disease: night blindness",
             "Insufficient intake of: iodine · Deficiency disease: goitre"
           ],
-          "answer": 2
+          "answer": 2,
+          "explain": "C 错误：缺乏维生素 D 会引致佝偻病（rickets）；夜盲症（night blindness）是缺乏维生素 A 所致。"
         },
         {
           "id": "12.2-mc-66",
@@ -1018,7 +1038,8 @@
                 "milk",
                 "potatoes"
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "贫血与缺铁有关，肝脏含丰富铁质。"
             },
             {
               "label": "b",
@@ -1029,7 +1050,8 @@
                 "milk",
                 "potatoes"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "便秘与缺乏膳食纤维有关，玉米片（全谷类）含较多纤维。"
             },
             {
               "label": "c",
@@ -1040,7 +1062,8 @@
                 "milk",
                 "potatoes"
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "生长需要蛋白质，肝脏含丰富蛋白质。"
             }
           ],
           "images": [],
@@ -1197,7 +1220,8 @@
             "<div style=\"text-align:center\"><img src=\"data/bio12/img/12.2-q77-t1-c2-0.jpeg\" style=\"max-width:100%;height:auto\"><div style=\"font-size:12.5px;margin-top:4px\">C.\tShrimps</div></div>",
             "<div style=\"text-align:center\"><img src=\"data/bio12/img/12.2-q77-t1-c3-0.jpeg\" style=\"max-width:100%;height:auto\"><div style=\"font-size:12.5px;margin-top:4px\">D.\tTofu</div></div>"
           ],
-          "answer": 1
+          "answer": 1,
+          "explain": "夜盲症由缺乏维生素 A 引起；胡萝卜（B）含丰富胡萝卜素，可在体内转化为维生素 A。"
         },
         {
           "id": "12.2-mc-78",
@@ -1273,7 +1297,7 @@
           "id": "12.2-mc-82",
           "kind": "mc",
           "num": 82,
-          "stem": "The diagrams below represent glucose, glycerol and fatty acid.",
+          "stem": "The diagrams below represent glucose, glycerol and fatty acid.\nWhich of the following represents a lipid molecule?",
           "marks": 1,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>glucose</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>glycerol</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>fatty acid</span></td></tr></table></div>",
@@ -1283,7 +1307,8 @@
             "<img src=\"data/bio12/img/12.2-mc-82-optC.png\" alt=\"\">",
             "<img src=\"data/bio12/img/12.2-mc-82-optD.png\" alt=\"\">"
           ],
-          "answer": 1
+          "answer": 1,
+          "explain": "脂质分子由 1 分子甘油 + 3 分子脂肪酸组成，B 图符合此结构。"
         },
         {
           "id": "12.2-mc-83",
@@ -1334,7 +1359,8 @@
                 "(2) and (3) only",
                 "(1), (2) and (3)"
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "P 是细胞膜：它是细胞的基本结构之一（动物细胞也有），并非细胞壁。"
             },
             {
               "label": "b",
@@ -1345,7 +1371,8 @@
                 "Dietary fibre",
                 "Carbohydrate"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "细胞膜的主要成分是脂质（lipid）和蛋白质，其中脂质占主要部分。"
             }
           ],
           "images": [
@@ -1369,7 +1396,8 @@
                 "(1) and (2) only",
                 "(2) and (3) only"
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "鱼肝油富含维生素 A 和 D，乳制品亦含维生素 A、D，两者共有的是 (1) 和 (2)。"
             },
             {
               "label": "b",
@@ -1380,7 +1408,8 @@
                 "(1) and (2) only",
                 "(2) and (3) only"
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "贫血与缺铁有关，鱼肝油和乳制品都不能提供足够的铁，故不能预防 (1)。"
             }
           ],
           "images": [],
