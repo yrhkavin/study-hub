@@ -37,7 +37,12 @@
     {
       "id": "phys",
       "name": "物理",
-      "units": []
+      "units": [
+        {
+          "unit": "Unit 14",
+          "root": "data/phys14/"
+        }
+      ]
     },
     {
       "id": "engo",
