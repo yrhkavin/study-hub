@@ -605,7 +605,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "food pyramid"
+          "reference": "food pyramid",
+          "explain": "食物金字塔（food pyramid）是三角形的指引，帮助规划均衡饮食。"
         },
         {
           "id": "12.4-fill-41",
@@ -615,7 +616,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) Fat/oil, salt and sugar, (b) Dairy products, (c) Fish, meat, eggs and beans, (d) Vegetables, (e) Fruits, (f) Grains"
+          "reference": "(a) Fat/oil, salt and sugar, (b) Dairy products, (c) Fish, meat, eggs and beans, (d) Vegetables, (e) Fruits, (f) Grains",
+          "explain": "均衡饮食的六类食物：(a) 脂肪／油、盐和糖；(b) 奶类；(c) 鱼、肉、蛋及豆类；(d) 蔬菜；(e) 水果；(f) 谷物。"
         },
         {
           "id": "12.4-fill-42",
@@ -625,7 +627,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) kilojoules, (b) kilocalories"
+          "reference": "(a) kilojoules, (b) kilocalories",
+          "explain": "食物能量以 (a) 千焦（kilojoules, kJ/g）或 (b) 千卡（kilocalories, kcal/g）表示。"
         },
         {
           "id": "12.4-fill-43",
@@ -635,7 +638,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "energy value"
+          "reference": "energy value",
+          "explain": "脂类的能量值（energy value）约为碳水化合物的两倍。"
         },
         {
           "id": "12.4-fill-44",
@@ -645,7 +649,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) age, (b) gender, (c) activity level, (d) occupation"
+          "reference": "(a) age, (b) gender, (c) activity level, (d) occupation",
+          "explain": "每日能量需求取决于 (a) 年龄、(b) 性别、(c) 活动量、(d) 职业。"
         },
         {
           "id": "12.4-fill-45",
@@ -655,7 +660,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) energy input, (b) energy output"
+          "reference": "(a) energy input, (b) energy output",
+          "explain": "要保持健康，需平衡从食物获得的 (a) 能量输入（energy input）与活动消耗的 (b) 能量输出（energy output）。"
         },
         {
           "id": "12.4-fill-46",
@@ -665,7 +671,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a) body mass, (b) obese"
+          "reference": "(a) body mass, (b) obese",
+          "explain": "(a) 体重（body mass）超过正常水平即超重；严重超重称为 (b) 肥胖（obese）。"
         },
         {
           "id": "12.4-fill-47",
@@ -675,7 +682,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "underweight"
+          "reference": "underweight",
+          "explain": "体重低于正常水平称为过轻（underweight）。"
         },
         {
           "id": "12.4-fill-48",
@@ -685,7 +693,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "anorexia"
+          "reference": "anorexia",
+          "explain": "厌食症（anorexia）患者觉得自己「太肥」，对正常进食感到内疚。"
         },
         {
           "id": "12.4-fill-49",
@@ -695,7 +704,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "Body Mass Index"
+          "reference": "Body Mass Index",
+          "explain": "身体质量指数（Body Mass Index, BMI）用来判断体重是否在正常范围。"
         }
       ]
     },
@@ -711,7 +721,8 @@
           "marks": 1,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.\tkilocalorie</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\tincludes the six main types of food substances in the right amounts and proportions</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.\tfood pyramid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\tbody mass lower than normal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.\tobese</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\tan eating disorder in which the patient refuses to eat</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.\tBody Mass Index (BMI)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\tbody mass extremely high</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5.\tbalanced diet</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\ta guideline for a balanced diet</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6.\tanorexia</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(f)\tcalculated from body mass (kg) divided by height² (m²).</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7.\tunderweight</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(g)\tthe unit of measurement of the energy value of food</span></td></tr></table></div>",
-          "reference": "1(g), 2(e), 3(d), 4(f), 5(a), 6(c), 7(b)"
+          "reference": "1(g), 2(e), 3(d), 4(f), 5(a), 6(c), 7(b)",
+          "explain": "配对结果：1. kilocalorie → (g) the unit of measurement of the energy value of food；2. food pyramid → (e) a guideline for a balanced diet；3. obese → (d) body mass extremely high；4. Body Mass Index (BMI) → (f) calculated from body mass (kg) divided by height² (m²).；5. balanced diet → (a) includes the six main types of food substances in the right amounts and proportions；6. anorexia → (c) an eating disorder in which the patient refuses to eat；7. underweight → (b) body mass lower than normal。"
         }
       ]
     },
@@ -857,7 +868,8 @@
                 "calcium.",
                 "proteins."
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "第一组食物（肉、鱼、蛋、豆）富含蛋白质。"
             },
             {
               "label": "b",
@@ -868,7 +880,8 @@
                 "Food groups 1, 2 and 3 only",
                 "Food groups 1, 2, 3 and 4"
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "第 1、2、3 组（含谷物、脂肪及蛋白质食物）都是主要能量来源。"
             }
           ],
           "images": [
@@ -1079,7 +1092,8 @@
                 "Playing tennis",
                 "Running upstairs"
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "表中「Running upstairs」所需的能量最高。"
             },
             {
               "label": "b",
@@ -1090,7 +1104,8 @@
                 "for swimming and running upstairs increases.",
                 "for jogging and playing tennis increases."
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "从表中可见，体重越大，所有活动所需的能量都增加。"
             }
           ],
           "images": [],
@@ -1197,7 +1212,8 @@
                 "Organ R",
                 "Organ S"
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "蛋白质的消化在胃（P）进行。"
             },
             {
               "label": "b",
@@ -1208,7 +1224,8 @@
                 "Enzymes in organ P unable to function",
                 "Inability to eat a large amount of food at one time"
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "缩小胃的容量不会令胃内的酶无法运作（酶仍能正常工作），这不是手术的后果。"
             }
           ],
           "images": [
