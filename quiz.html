@@ -363,7 +363,7 @@
   $('backBtn').onclick = function (e) {
     e.preventDefault();
     if (current === 'viewQuiz' || current === 'viewResult') { show('viewTypes'); }
-    else { location.href = 'index.html'; }
+    else { location.href = 'index.html?v=2'; }
   };
 
   (async function guard() {
@@ -384,7 +384,7 @@
         var sec = (index.sections || []).filter(function (x) { return x.id === sid; })[0];
         if (sec) { openSection(sec); return; }
       }
-      location.replace('index.html');
+      location.replace('index.html?v=2');
     }).catch(function () {
       $('chapterList').innerHTML = '<div class="muted">题目数据加载失败，请刷新重试。</div>';
     });
