@@ -275,7 +275,7 @@
           "kind": "short",
           "num": 15,
           "stem": "Mrs. Ho is 42 years old and has a BMI of 26.7. Her mother has breast cancer. Mrs. Ho wants to know if she also has a high chance of developing breast cancer.\n(a)\tWhat risk factors does Mrs. Ho have for breast cancer?\t(2 marks)\n(b)\tSuggest how biotechnology can help Mrs. Ho find out if she has a high risk of developing breast cancer.\t(2 marks)",
-          "marks": 1,
+          "marks": 4,
           "images": [],
           "table": "",
           "reference": "(a)Obesity and family history(2m)\n(b)Biotechnology can be used to detect whether or not Mrs. Ho has inherited certain abnormal genes that lead to a higher risk of breast cancer.(2m)"
@@ -285,7 +285,7 @@
           "kind": "short",
           "num": 16,
           "stem": "Suggest ONE application of biotechnology that can help patients with each of the following diseases:\n(a)\tInfluenza\t(1 mark)\n(b)\tDiabetes\t(1 mark)\n(c)\tBreast cancer\t(1 mark)",
-          "marks": 1,
+          "marks": 3,
           "images": [],
           "table": "",
           "reference": "(a)Using biotechnology to produce vaccine/medicine for influenza /\nUsing biotechnology to identify influenza virus (1m)\n(b)Using biotechnology to produce insulin for treating diabetes(1m)\n(c)Using biotechnology to detect abnormal genes/DNA mutations that lead to cancer(1m)"
@@ -295,7 +295,7 @@
           "kind": "short",
           "num": 17,
           "stem": "The diagram below represents the idea of modern biotechnology.\n(a)\tWhat materials of living things do modern biotechnology often involves changing?\t(1 mark)\n(b)\t(i)\tWhat is injected into the tomato?\t(1 mark)\n(ii)\tUse a term to describe the crop after the injection of the substance mentioned in (b)(i).\t(1 mark)\n(c)\tSuggest ONE trait of the crop produced that is beneficial to humans.\t(1 mark)",
-          "marks": 1,
+          "marks": 4,
           "images": [
             "data/bio12/img/12.6-q17-1.jpeg",
             "data/bio12/img/12.6-q17-2.jpeg"
@@ -314,7 +314,7 @@
           "kind": "long",
           "num": 18,
           "stem": "The diagram below shows a genetically modified bacterium. It is made by introducing a piece of circular DNA into the bacterium. The circular DNA contains a section of DNA which encodes for hormone H. The bacterium is designed to produce large amounts of hormone H, which can help diabetes patients control their blood glucose levels.\n(a)\tName hormone H.\t(1 mark)\n(b)\tDescribe how scientists can produce a large amount of hormone H using this bacterium.\t(2 marks)\n(c)\tSuggest TWO advantages of producing hormone H using this method.\t(2 marks)",
-          "marks": 1,
+          "marks": 5,
           "images": [
             "data/bio12/img/12.6-long-18-fig.png"
           ],
@@ -326,7 +326,7 @@
           "kind": "long",
           "num": 19,
           "stem": "Study the following conversation between two students.\n(a)\tWhat is biotechnology?\t(2 marks)\n(b)\tIs the conversation between the students related to biotechnology? Explain.\n(3 marks)\n(c)\tSuggest ONE application of biotechnology in solving the problem of food shortage.\t(1 mark)",
-          "marks": 1,
+          "marks": 6,
           "images": [
             "data/bio12/img/12.6-q19-1.png"
           ],
@@ -338,7 +338,7 @@
           "kind": "long",
           "num": 20,
           "stem": "The picture below shows a rapid test kit commonly used by doctors to test for influenza type A.\n(a)\tWhat is the type of pathogen causing influenza?\t(1 mark)\n(b)\tHow does the doctor get the sample from the patient for testing for influenza type A? \t(1 mark)\n(c)\tWhat is the purpose of identifying the type of influenza that the patient suffers from? \t(1 mark)\n(d)\tWhy can different types of influenza pathogens be identified?\t(1 mark)\n(e)\tIdentification of pathogens using rapid test kit is one of the health-related applications of biotechnology. Suggest ONE other health-related application of biotechnology. \t(1 mark)",
-          "marks": 1,
+          "marks": 5,
           "images": [
             "data/bio12/img/12.6-q20-1.jpeg"
           ],
@@ -350,7 +350,7 @@
           "kind": "long",
           "num": 21,
           "stem": "Golden rice is a kind of genetically modified food (GM food). It contains an orange pigment called beta-carotene (β-胡蘿蔔素) which is converted to vitamin A in our bodies. In December 2019, the Philippines government has approved golden rice with biosafety permit for direct use as food, feeding and processing. It is hoped that golden rice will solve the problems with thousands of citizens suffering from vitamin A deficiency.\n(a)\tState TWO functions of vitamin A.\t(2 marks)\n_________________________________________________________________\n_________________________________________________________________\n(b)\tVitamin A is soluble in lipids but not in water. In order to absorb vitamin A more effectively, a certain amount of lipids is required in the diet. Suggest ONE food that is rich in lipids.\t(1 mark)\n_________________________________________________________________\n(c)\tGolden rice is genetically modified with an improved nutrition value. Other GM foods are also given other desirable traits. State TWO GM food examples.\n(2 marks)\n_________________________________________________________________\n_________________________________________________________________\n(d)\tDespite the advantages of GM food, some people still opt for non-GM foods. State ONE possible reason why these people have chosen non-GM foods.\n(1 mark)\n_________________________________________________________________\n(e)\tSome people are also concerned about the impact caused by GM foods on the environment. Suggest TWO possible effects of GM food on the environment.\n(2 marks)\n_________________________________________________________________\n_________________________________________________________________",
-          "marks": 1,
+          "marks": 8,
           "images": [
             "data/bio12/img/12.6-q21-1.jpeg"
           ],
