@@ -1988,7 +1988,7 @@
           "kind": "short",
           "num": 126,
           "stem": "A doctor gives a baby a vaccine to protect her from measles (麻疹).\nMeasles is a disease caused by the measles virus. It causes high fever and skin rash. Severe cases of measles are dangerous and may lead to death.\n(a)\tWhat does the measles vaccine contain?\t(1 mark)\n(b)\tA few weeks after vaccination, the baby comes into contact with someone who has measles. How does the vaccine protect her from the disease?\t(2 marks)",
-          "marks": 1,
+          "marks": 3,
           "images": [
             "data/bio12/img/12.5-q126-1.jpeg"
           ],
@@ -2000,7 +2000,7 @@
           "kind": "short",
           "num": 127,
           "stem": "(a)\tComplete the following table by putting a ‘’ if the statement applies to the disease.\t(3 marks)\n(b)\tSuggest ONE way to prevent each disease.\t(3 marks)\n(i)\tCholera\n_____________________________________________________________\n(ii)\tTuberculosis\n_____________________________________________________________\n(iii)\tAIDS\n_____________________________________________________________",
-          "marks": 1,
+          "marks": 6,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Statement</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Cholera</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Tuberculosis</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>AIDS</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>It is caused by a virus.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>It is caused by a bacterium.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>It is transmitted by air/droplets.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>It is transmitted by water/food.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>It is sexually transmitted.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr></table></div>",
           "reference": "(a)(0.5m6)\nStatement\nCholera\nTuberculosis\nAIDS\nIt is caused by a virus.\nIt is caused by a bacterium.\nIt is transmitted by air/droplets.\nIt is transmitted by water/food.\nIt is sexually transmitted.\n(b)(i)Boil drinking water thoroughly/Wash hands after using the toilet(1m)\n(ii)Wear surgical mask/Wash hands frequently(1m)\n(iii)Wear condom during sexual intercourse.(1m)"
@@ -2010,7 +2010,7 @@
           "kind": "short",
           "num": 128,
           "stem": "The following passage is adapted from ‘HIV/AIDS in the South-East Asia Region: progress report 2011’, published by the World Health Organization.\n(a)\tState two ways by which HIV is transmitted.\t(2 marks)\n(b)\tSuggest TWO things the governments of South-East Asian countries can do to reduce the number of cases of AIDS.\t(2 marks)",
-          "marks": 1,
+          "marks": 4,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Acquired Immunodeficiency Syndrome (AIDS) is caused by the human immunodeficiency virus (HIV). HIV infection is a serious public health concern globally with a large number of new HIV cases occurring each year and millions of people dying because of AIDS. In 2010, an estimated 34 million people were living with HIV in the world. Of these, 3.5 million were in the South-East Asia Region. Most cases of HIV infections are transmitted sexually. Injecting drug use is the second most common mode of HIV transmission. HIV can also be transmitted from an HIV-positive mother to her child during pregnancy, labour, delivery or breastfeeding (mother-to-child transmission). The number of HIV-positive children in the South-East Asia Region is estimated to be 140 000, and the numbers are still increasing.</span></td></tr></table></div>",
           "reference": "(a)Sexual intercourse with infected person(1m)\nSharing needles with infected person(1m)\n(b)Encourage the use of condoms\nEducate the public on the awareness of the spread of AIDS\n(Or any other reasonable answers)(1m2)"
@@ -2030,7 +2030,7 @@
           "kind": "short",
           "num": 130,
           "stem": "Mr. Chan is 48 years old. He is a smoker, often eats in restaurants and drinks alcohol. Recently, he has been suffering from chest pain. He worries that he has heart disease so he has a medical check-up at a clinic. The doctor found that his blood pressure and the level of lipids in his blood are very high.\n(a)\tBased on the doctor’s findings, what diseases might Mr. Chan develop?\t(2 marks)\n(b)\tSuggest THREE changes Mr. Chan should make to his lifestyle in order to reduce the chance of developing the diseases in (a).\t(3 marks)",
-          "marks": 1,
+          "marks": 5,
           "images": [],
           "table": "",
           "reference": "(a)Cardiovascular diseases and diabetes(2m)\n(b)Quit drinking / Quit smoking / Eat less fatty food / Do more exercise(3m)"
@@ -2040,7 +2040,7 @@
           "kind": "short",
           "num": 131,
           "stem": "A research jointly done by the Faculty of Medicine of the University of Hong Kong and the University of Science and Technology reveals that 14.3% of the local population are suffering from constipation. Experts pointed out that constipation may be a warning sign of the second cancer killer—colorectal cancer. People suffering from constipation are advised to change their diets and consult doctors as soon as possible if the symptoms persist.\n(a)\tAccording to the report above, how many students in a class of 42 might have the problem of constipation?\t(1 mark)\n(b)\tWhat kind of cancer is constipation related to?\t(1 mark)\n(c)\tHow should people suffering from constipation improve their diets? Why?\n(3 marks)",
-          "marks": 1,
+          "marks": 5,
           "images": [],
           "table": "",
           "reference": "(a)About 6 students(1m)\n(b)Colorectal cancer(1m)\n(c)They should drink more water to soften the faeces so that the faeces can be passed out more easily. They should also eat more vegetables and fruits rich in dietary fibre, in order to stimulate peristalsis and facilitate passing of faeces. (3m)"
@@ -2050,7 +2050,7 @@
           "kind": "short",
           "num": 132,
           "stem": "Write THREE types of pathogens, and an example of disease that is caused by each type of pathogen. \t(6 marks)",
-          "marks": 1,
+          "marks": 6,
           "images": [],
           "table": "",
           "reference": "Virus: influenza / common cold\nBacterium: tuberculosis / cholera\nFungus: athlete’s foot\n(Or any other reasonable answers)(2m3)"
@@ -2060,7 +2060,7 @@
           "kind": "short",
           "num": 133,
           "stem": "Japanese encephalitis (日本腦炎) is a disease that can be transmitted by mosquitoes. Write TWO methods that we can use to prevent the transmission of this disease.\n(2 marks)",
-          "marks": 1,
+          "marks": 2,
           "images": [],
           "table": "",
           "reference": "Spray insecticides around mosquito’s habitats to kill them. /\nWear long-sleeved shirts of light colours when going to countryside to avoid being bitten by mosquitoes. /\nClear accumulated water.\n(Or any other reasonable answers)(1m2)"
@@ -2070,7 +2070,7 @@
           "kind": "short",
           "num": 134,
           "stem": "The build-up of lipid deposits in blood vessels may lead to heart diseases. The diagrams below show the blood vessels of John and Tom.\nJohn’s blood vessel\nTom’s blood vessel\n(a)\tSuggest TWO risk factors that may lead to the formation of lipid deposits in the blood vessels.\t(2 marks)\n(b)\tWith reference to the diagrams, briefly explain why Tom has a greater chance of suffering from heart diseases than John. \t(2 marks)",
-          "marks": 1,
+          "marks": 4,
           "images": [
             "data/bio12/img/12.5-q134-1.png"
           ],
@@ -2082,7 +2082,7 @@
           "kind": "short",
           "num": 135,
           "stem": "(a)  What hormone regulates the blood glucose level in the human body?\t(1 mark)\n(b)\tIn which part of the body is this hormone produced?\t(1 mark)\n(c)\tIf the body does not produce enough of this hormone or does not respond to this hormone properly, what disease may result? \t(1 mark)",
-          "marks": 1,
+          "marks": 3,
           "images": [],
           "table": "",
           "reference": "(a)Insulin(1m)\n(b)Pancreas(1m)\n(c)Diabetes(1m)"
@@ -2092,7 +2092,7 @@
           "kind": "short",
           "num": 136,
           "stem": "Mrs. Chan has body check-up and she is found to have Human papillomavirus (人類乳頭瘤病毒) infection.\n(a)\tWhat cancer does she have a higher risk of developing? \t(1 mark)\n(b)\tOther than infected by viruses, state TWO risk factors of cancer.\t(2 marks)",
-          "marks": 1,
+          "marks": 3,
           "images": [],
           "table": "",
           "reference": "(a)Cervical cancer(1m)\n(b)Genetic factors / exposure to chemicals / exposure to radiation / unbalanced diet\n(2m)"
@@ -2102,7 +2102,7 @@
           "kind": "short",
           "num": 137,
           "stem": "Unhealthy lifestyles may increase the risk of developing cancers. Suggest ONE unhealthy lifestyle that may lead to each of the following cancers.\t(3 marks)",
-          "marks": 1,
+          "marks": 3,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Cancer</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Unhealthy lifestyle</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>lung cancer</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a) _______________________________________________</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>colorectal cancer</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b) _______________________________________________</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>liver cancer</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c) _______________________________________________</span></td></tr></table></div>",
           "reference": "(a)Smoking(1m)\n(b)Unbalanced diet with little vegetables / a lot of fatty food(1m)\n(c)Drinking alcohol(1m)\n(Or any other reasonable answers)"
@@ -2131,7 +2131,7 @@
           "kind": "long",
           "num": 139,
           "stem": "Tuberculosis (肺結核) is a disease that affects the lungs. It causes chest pain and coughing. Vaccination programme against tuberculosis began in the 1950s. The following graph shows the number of cases of tuberculosis in country K between 1913 and 2016.\n(a)\tWhat kind of pathogen causes tuberculosis?\t(1 mark)\n(b)\tSuggest one way of transmission of tuberculosis.\t(1 mark)\n(c)\tAccording to the graph, describe the changes in the number of cases of tuberculosis in country K between 1913 and 2016.\t(2 marks)\n(d)\tSuggest one factor in reducing the number of cases of tuberculosis.\t(1 mark)",
-          "marks": 1,
+          "marks": 5,
           "images": [
             "data/bio12/img/12.5-long-139-fig.png"
           ],
@@ -2143,7 +2143,7 @@
           "kind": "long",
           "num": 140,
           "stem": "The diagram below is a human blood vessel.\n(a)\tWhat are cardiovascular diseases?\t(2 marks)\n(b)\t(i)\tIf you eat too much lipids, what will happen to your blood vessels? Draw the blood vessel in the space provided.\t(3 marks)\n(ii)\tHow does eating too much lipids lead to coronary heart disease?\t(4 marks)",
-          "marks": 1,
+          "marks": 9,
           "images": [
             "data/bio12/img/12.5-q140-1.png"
           ],
@@ -2155,7 +2155,7 @@
           "kind": "long",
           "num": 141,
           "stem": "Mr. Wong is reading the newspaper about heart disease in Hong Kong.\n(a)\t(i)\tWhat is coronary heart disease? \t(2 marks)\n(ii)\tWhy are there more and more young patients? \t(2 marks)\n(b)\t(i)\tHow can rope skipping promote good health? \t(2 marks)\n(ii)\tList TWO reasons why rope skipping instead of other exercises is being promoted in Hong Kong. \t(2 marks)\n(iii)\tName TWO other habits of a healthy lifestyle. \t(2 marks)",
-          "marks": 1,
+          "marks": 10,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Cardiovascular diseases are the number three killer in Hong Kong. They take away about 6000 lives each year. Among various types of cardiovascular diseases, coronary heart disease is the most deadly. In recent years, the disease is increasingly common in younger patients…</span></td></tr></table></div><div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>In order to promote the importance of keeping our heart healthy, with the help of the Department of Health and the Tung Wah Hospitals, the Hong Kong College of Cardiology organized a “Jump Rope for Heart” programme in 1999. The aim of the programme was to promote rope skipping and a healthy lifestyle to schoolchildren so as to prevent them from having the disease in the future.</span></td></tr></table></div>",
           "reference": "(a)(i)Coronary heart disease is the blockage of the coronary artery by lipid deposits.(2m)\n(ii)It may be due to the lack of exercise and the consumption of high lipid diet, (e.g. fast food) of the younger generation. (2m)\n(b)(i)Rope skipping can improve muscle strength, body suppleness and stamina. It also improves the functions of the heart and lung and uses up excess energy.(2m)\n(ii)Simple equipment of just a rope. /\nSkipping takes up lesser space than other sports. /\nIt involves only one person for the exercise.\n(Or other reasonable answers)(1m2)\n(iii)A balanced diet/Regular exercise/Enough rest/Good hygiene/Avoiding smoking, alcohol and drugs(1m2)"
@@ -2165,7 +2165,7 @@
           "kind": "long",
           "num": 142,
           "stem": "The following diagram shows the coronary blood vessels in two patients, X and Y.\n(a)\tIdentify which patient has a higher risk of heart attack. Explain your answer.\n(3 marks)\n(b)\tBesides heart attack, state ONE other health problem the patient in (a) may have.\t\n\t(1 mark)\n(c)\tSuggest TWO healthy lifestyles to reduce the risk of heart attack.\t(2 marks)",
-          "marks": 1,
+          "marks": 6,
           "images": [
             "data/bio12/img/12.5-long-142-fig.png"
           ],
@@ -2177,7 +2177,7 @@
           "kind": "long",
           "num": 143,
           "stem": "The following table shows the estimated number of deaths in 2016 caused by four diseases in developing countries in Africa and developed countries in Europe.\n(a)\tClassify the diseases into two groups.\t(4 marks)\n(b)\tSuggest ONE risk factor for:\t(2 marks)\n(i)\tLung cancer\n_____________________________________________________________\n(ii)\tDiabetes\n_____________________________________________________________\n(c)\tState and explain the difference between developing countries and developed countries in the number of deaths due to lung cancer.\t(2 marks)",
-          "marks": 1,
+          "marks": 8,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Disease</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Number of deaths per 100 000</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Disease</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Developing countries in Africa</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Developed countries in Europe</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Tuberculosis</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>39.8</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.9</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>AIDS</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>70.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6.4</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Lung cancer</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.8</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>45.8</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Diabetes</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>16.4</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>19.6</span></td></tr></table></div>",
           "reference": "(a)Infectious diseases: tuberculosis, AIDS(2m)\nNon-infectious diseases: lung cancer, diabetes(2m)\n(b)(i)Smoking / exposure to asbestos / exposure to radiation (Any one)(1m)\n(ii)Genetic factor / unbalanced diet / lack of exercise (Any one)(1m)\n(c)The number of deaths due to lung cancer is higher in developed countries.\nIt may be because people in developed countries have more unhealthy lifestyles, such as smoking / unbalanced diet / lack of exercise.(2m)"
@@ -2187,7 +2187,7 @@
           "kind": "long",
           "num": 144,
           "stem": "Read the following leaflet about a disease caused by Zika virus.\n(a)\tIs the disease an infectious disease or non-infectious disease? Explain your answer.\t(2 marks)\n(b)\tIdentify the type of pathogen causing the disease.\t(1 mark)\n(c)\tAccording to the leaflet, state THREE ways of transmission of the disease.\n(3 marks)\n(d)\tSuggest TWO preventive measures to reduce the risk of transmission. \t(2 marks)\n(e)\tName ONE other disease which is transmitted by mosquitoes. \t(1 mark)",
-          "marks": 1,
+          "marks": 9,
           "images": [
             "data/bio12/img/12.5-long-144-fig.png"
           ],
@@ -2199,7 +2199,7 @@
           "kind": "long",
           "num": 145,
           "stem": "The graph below shows the percentage of children under 5 years old who died from infectious diseases in a developed country in four different years.\n(a)\tName the kind of microorganisms that cause diseases.\t(1 mark)\n(b)\t(i)\tWhat is the trend on the percentage of children under 5 years old who died from infectious diseases from year 1750 to 2015?\t(1 mark)\n(ii)\tSuggest and explain one scientific invention for such change.\t(2 marks)\n(c)\tSuggest ONE good personal hygiene practice that the children can do to prevent the transmission of infectious diseases.\t(1 mark)",
-          "marks": 1,
+          "marks": 5,
           "images": [
             "data/bio12/img/12.5-long-145-fig.png"
           ],
@@ -2211,7 +2211,7 @@
           "kind": "long",
           "num": 146,
           "stem": "The diagram below shows the pathogen that causes influenza.\n(a)\tIdentify the type of pathogen that causes influenza.\t(1 mark)\n(b)\tVaccination is one of the methods to protect us from getting influenza.\n(i)\tWhat does vaccine contain?\t(1 mark)\n(ii)\tHow does it work?\t(1 mark)\n(c)\tBesides vaccination, state ONE method to prevent the transmission of influenza and explain the principle behind.\t(2 marks)\n(d)\tName another type of pathogen and give an example of disease it causes.\t(2 marks)",
-          "marks": 1,
+          "marks": 7,
           "images": [
             "data/bio12/img/12.5-q146-1.jpeg"
           ],
@@ -2223,7 +2223,7 @@
           "kind": "long",
           "num": 147,
           "stem": "The following diagrams show the cross-section of the coronary artery of two people.\nThese diagrams by Blausen.com staff of Oregon State University via flickr\n(a)\tWhich organ is connected to the coronary artery?\t(1 mark)\n(b)\t(i)\tJohn suffers from a cardiovascular disease. According to the above diagram, identify which diagram shows the cross-section of the coronary artery of John. Briefly explain your answer. \t(2 marks)\n(ii)\tExplain why the cardiovascular disease that John suffers from can cause death. \t(4 marks)\n(iii)\t\tSuggest TWO ways related to lifestyles that John can do to decrease the risk.\n(2 marks)",
-          "marks": 1,
+          "marks": 9,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.5-q147-t1-c0-0.jpeg\" style=\"max-width:100%;height:auto\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Diagram 1</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Diagram 2</span></td></tr></table></div>",
           "reference": "(a)Heart(1m)\n(b)(i)Diagram 2(1m)\nbecause the coronary artery is narrowed / there is lipid deposit on the inner wall.(1m)\n(ii)As there is lipid deposit on the inner wall of the coronary artery, (1m)\nthe blood flow to the heart is slowed down.(1m)\nThe heart cannot get enough oxygen and nutrients.(1m)\nIt may stop beating, causing death.(1m)\n(iii)Reduce the intake of fatty food in his diet.(1m)\nDo physical activities regularly.(1m)\n(Or any other reasonable answers)"
@@ -2233,7 +2233,7 @@
           "kind": "long",
           "num": 148,
           "stem": "Blood glucose concentration in humans must be kept between 4.4 and 6.1 mmol / dm3. The graph below shows the blood glucose concentration of four different people, P, Q, R and S.\n(a)\tSuggest a title for the graph. \t(1 mark)\n(b)\tWhich of the four people have/has a normal range of blood glucose concentration? \t(1 mark)\n(c)\tAccording to the graph, identify the person most likely suffers from diabetes with reason. \t(2 marks)\n(d)\t(i)\tName the hormone that regulates blood glucose concentration in the body.\n(1 mark)\n(ii)\tName the organ in which this hormone is produced.\t(1 mark)",
-          "marks": 1,
+          "marks": 6,
           "images": [
             "data/bio12/img/12.5-long-148-fig.png"
           ],
@@ -2245,7 +2245,7 @@
           "kind": "long",
           "num": 149,
           "stem": "Vitamin D is essential for maintaining strong bones and teeth. It also helps the absorption of a certain mineral which is important for bone health.\n(a)\tName that mineral and the site where absorption takes place in the body.\n(2 marks)\n_________________________________________________________________\n(b)\tVery few foods are rich in vitamin D naturally, so it is difficult to obtain enough vitamin D from taking in food alone. Our bodies obtain vitamin D mostly from sun exposure. Vitamin D is formed when the skin is exposed to sunlight.\n(i)\tName the deficiency disease caused by the lack of vitamin D.\t(1 mark)\n_____________________________________________________________\n(ii)\tPeople living in high-latitude countries (高緯度國家) are at a higher risk of having vitamin D deficiency. Explain why.\t(2 marks)\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n(iii)\tSuggest ONE way that people living in high-latitude countries can obtain enough vitamin D.\t(1 mark)\n_____________________________________________________________\n(c)\tAlthough sun exposure helps in the formation of vitamin D, it is suggested that prolonged exposure to sunlight can be harmful to one’s health.\n(i)\tBriefly explain why in terms of risk factor of cancer.\t(2 marks)\n_____________________________________________________________\n_____________________________________________________________\n(ii)\tSuggest ONE way to reduce the risk mentioned in (c)(i).\t(1 mark)\n_____________________________________________________________",
-          "marks": 1,
+          "marks": 9,
           "images": [
             "data/bio12/img/12.5-long-149-fig.png"
           ],
@@ -2257,7 +2257,7 @@
           "kind": "long",
           "num": 150,
           "stem": "The glycemic index (GI) is a value assigned to foods based on the extent to which they raise blood glucose levels after eating. The graph below shows the changes in blood glucose level caused by high-GI foods and low-GI foods.\n(a)\tDescribe and compare the two curves in the graph.\t(2 marks)\n_________________________________________________________________\n_________________________________________________________________\n_________________________________________________________________\n(b)\tHence, explain why diabetes patients are advised to adopt a diet mainly consisting of low-GI foods.\t(4 marks)\n_________________________________________________________________\n_________________________________________________________________\n_________________________________________________________________\n_________________________________________________________________\n(c)\tThe food substances containing in different foods play an important role in the GI value. Among the foods rich in carbohydrates, lipids or proteins, which of them would have the highest GI value? Explain your answers.\t(5 marks)\n_________________________________________________________________\n_________________________________________________________________\n_________________________________________________________________\n_________________________________________________________________\n_________________________________________________________________\n_________________________________________________________________",
-          "marks": 1,
+          "marks": 11,
           "images": [
             "data/bio12/img/12.5-long-150-fig.png"
           ],
@@ -2269,7 +2269,7 @@
           "kind": "long",
           "num": 151,
           "stem": "Read the article below and answer the questions that follow.\n(a)\tIs COVID-19 an infectious disease or non-infectious disease? Briefly explain your answer.\t(2 marks)\n_________________________________________________________________\n_________________________________________________________________\n(b)\tNasal cavity is one of the main entry points for the coronavirus. Suggest TWO possible methods to prevent the transmission of COVID-19.\t(2 marks)\n_________________________________________________________________\n_________________________________________________________________\n(c)\tExplain why COVID-19 patients may suffer from the loss of sense of smell if the supporting cells in the nasal cavity fail to function.\t(3 marks)\n_________________________________________________________________\n_________________________________________________________________\n_________________________________________________________________\n(d)\tHence, explain why the loss of sense of smell will weaken the sense of taste or lead to the loss of sense of taste.\t(3 marks)\n_________________________________________________________________\n_________________________________________________________________\n_________________________________________________________________",
-          "marks": 1,
+          "marks": 10,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>COVID-19 patients suffering from loss of senses of smell and taste Coronavirus disease 2019 (COVID-19) has widely spread across the globe. This disease is caused by a kind of coronavirus (冠狀病毒). The number of cases of COVID-19 is 83 million and the number of deaths is over 1.8 million in the world, dated as of the end of 2020. Common symptoms of COVID-19 include dry cough and fever. Some health experts have conducted several studies and found out that some COVID-19 patients also develop loss of senses of smell and taste as a symptom. When the coronaviruses enter the nasal cavity, they target a kind of supporting cell which helps the smell receptors detect the dissolved chemicals from food or other substances. If these supporting cells fail to function, so do the smell receptors. Therefore, it is possible that the patients with COVID-19 will suffer from loss of senses of smell and taste.</span> <img src=\"data/bio12/img/12.5-q151-t1-c0-0.png\" style=\"max-width:100%;height:auto\"></td></tr></table></div>",
           "reference": "(a)Infectious disease(1m)\nbecause it can spread from one person to another.(1m)\n(b)Wear a surgical mask. / Cover mouth and nose when coughing or sneezing. / Wash hands frequently. / Maintain good ventilation.(1m×2)\n(Any two or any other reasonable answers)\n(c)When those supporting cells fail to function, the smell receptors cannot detect the dissolved chemicals from food or other substances and so they are not stimulated.(1m)\nNo signal is sent to the brain through the nerves (1m)\nto produce the sense of smell.(1m)\n(d)The sense of smell affects the sense of taste.(1m)\nWe use the sensory information detected by both our nose and our tongue to determine the full flavour of food.(1m)\nWhen the sense of smell is weakened or loss, we use only our tongue to detect the flavour of food, and so our sense of taste will be affected or even loss.(1m)"
@@ -2279,7 +2279,7 @@
           "kind": "long",
           "num": 152,
           "stem": "Read the passage about ketogenic (‘keto’) diet below and then answer the questions.\n(a)\tJudy is on a ketogenic diet. Which of the following foods can she choose in her diet? Put a ‘’ in the box for the food she can choose.\t(5 marks)\n(b)\t(i)\tIs carbohydrates a primary food substance or a protective food substance?\n(1 mark)\n(ii)\tWhat is the use of carbohydrates to our bodies?\t(1 mark)\n(iii)\tSuggest TWO examples of carbohydrates in our diet. \t(2 marks)\n(c)\tA ketogenic diet has low carbohydrates. Suggest ONE possible negative effect of a ketogenic diet.\t(1 mark)\n(d)\tA ketogenic diet will usually lead to rapid weight loss in short-term. This may be due to water loss and because you get less hungry as the diet is high in fat and protein. It is often suggested for obese people.\n(i)\tState TWO health problems that may result from being obese. \t(2 marks)\n(ii)\tJudy is 79 kg and 1.65 m tall. Calculate her BMI and state whether she is obese.  \t(3 marks)\n(e)\tExplain why diabetic patients may also have health benefits by taking a ketogenic diet.    \t(4 marks)",
-          "marks": 1,
+          "marks": 19,
           "images": [
             "data/bio12/img/12.5-q152-1.jpeg"
           ],
