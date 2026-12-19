@@ -145,6 +145,7 @@
       <p class="muted" id="resultNote"></p>
       <div class="actions">
         <button class="btn primary" id="againBtn">再练一次</button>
+        <button class="btn primary hidden" id="retryWrongBtn">重做本轮错题</button>
         <button class="btn ghost" id="backTypesBtn">换题型</button>
         <button class="btn ghost" id="wrongBookBtn">错题本</button>
       </div>
@@ -666,6 +667,7 @@
     for (var k in results) if (results[k].ok === false) wrong.push(parseInt(k, 10));
     wrong.sort(function (a, b) { return a - b; });
     var box = $('wrongBox');
+    $('retryWrongBtn').classList.toggle('hidden', !wrong.length);
     if (!wrong.length) {
       box.innerHTML = '<p class="muted" style="margin-top:16px">本轮没有错题 🎉</p>';
       return;
@@ -709,6 +711,19 @@
   })();
 
   $('wrongBookBtn').onclick = function () { startWrong(); };
+
+  $('retryWrongBtn').onclick = function () {
+    var w = [];
+    for (var k in results) if (results[k].ok === false) w.push(parseInt(k, 10));
+    if (!w.length) return;
+    w.sort(function (a, b) { return a - b; });
+    items = w.map(function (i) { return items[i]; });
+    results = {};
+    idx = 0;
+    $('pageSub').textContent = (section.title || '') + ' · 重做本轮错题';
+    show('viewQuiz');
+    renderQ();
+  };
 
   $('againBtn').onclick = function () {
     if (wrongMode) { startWrong(); return; }
