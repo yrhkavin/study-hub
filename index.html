@@ -154,7 +154,7 @@
         var b = document.createElement('button');
         b.className = 'row-btn';
         b.innerHTML = '<span>' + sec.title + '</span><span class="tag">' + (sec.desc || '') + '</span>';
-        b.onclick = function () { location.href = 'quiz.html?s=' + encodeURIComponent(sec.id); };
+        b.onclick = function () { location.href = 'quiz.html?s=' + encodeURIComponent(sec.id) + '&v=2'; };
         box.appendChild(b);
       });
     } catch (e) {
