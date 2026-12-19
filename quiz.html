@@ -78,7 +78,7 @@
     </div>
   </div>
 
-  <div id="viewChapters" class="card">
+  <div id="viewChapters" class="card hidden">
     <p class="sec-title">选择章节</p>
     <div class="list" id="chapterList"></div>
   </div>
@@ -133,7 +133,7 @@
       .replace(/^\s+/, '');
   }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
-  var current = 'viewChapters';
+  var current = 'viewTypes';
   function show(v) {
     current = v;
     ['viewChapters', 'viewTypes', 'viewQuiz', 'viewResult'].forEach(function (x) { $(x).classList.toggle('hidden', x !== v); });
@@ -363,7 +363,6 @@
   $('backBtn').onclick = function (e) {
     e.preventDefault();
     if (current === 'viewQuiz' || current === 'viewResult') { show('viewTypes'); }
-    else if (current === 'viewTypes') { show('viewChapters'); }
     else { location.href = 'index.html'; }
   };
 
@@ -383,8 +382,9 @@
       if (m) {
         var sid = decodeURIComponent(m[1]);
         var sec = (index.sections || []).filter(function (x) { return x.id === sid; })[0];
-        if (sec) openSection(sec);
+        if (sec) { openSection(sec); return; }
       }
+      location.replace('index.html');
     }).catch(function () {
       $('chapterList').innerHTML = '<div class="muted">题目数据加载失败，请刷新重试。</div>';
     });
