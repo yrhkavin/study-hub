@@ -1,1 +1,1571 @@
-{"id": "12.4", "title": "Section 12.4", "types": [{"key": "tf", "label": "判断题", "items": [{"id": "12.4-tf-1", "kind": "tf", "num": 1, "stem": "The food pyramid shows the different types of foods in the right proportions that we should eat.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "食物金字塔显示各类食物应占的适当比例。"}, {"id": "12.4-tf-2", "kind": "tf", "num": 2, "stem": "The food pyramid shows the energy values of different foods.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "食物金字塔显示的是各类食物的比例，不是能量值。"}, {"id": "12.4-tf-3", "kind": "tf", "num": 3, "stem": "In a balanced diet, the six main types of food substances should be taken in the same amounts.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "均衡饮食是各类食物按适当比例摄取，不是份量相同。"}, {"id": "12.4-tf-4", "kind": "tf", "num": 4, "stem": "According to the food pyramid, we should eat fruit and vegetables in the largest proportion.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "金字塔底层（谷物）占最多，蔬果居第二层。"}, {"id": "12.4-tf-5", "kind": "tf", "num": 5, "stem": "According to the food pyramid, we should eat more vegetables and fruits than grains and cereals every day.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "谷物应吃最多，蔬果不应多过谷物。"}, {"id": "12.4-tf-6", "kind": "tf", "num": 6, "stem": "According to the food pyramid, we should eat fat, oil, salt and sugar in the smallest proportion.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "脂肪、油、盐、糖在金字塔顶端，应吃最少。"}, {"id": "12.4-tf-7", "kind": "tf", "num": 7, "stem": "According to the food pyramid, we should eat 46 bowls of grains a day.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "金字塔建议每天吃约 4–6 碗谷物。"}, {"id": "12.4-tf-8", "kind": "tf", "num": 8, "stem": "According to the food pyramid, we must eat dairy products.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "奶类含钙和蛋白质，属均衡饮食的一部分。"}, {"id": "12.4-tf-9", "kind": "tf", "num": 9, "stem": "Dairy products do not contain animal fats.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "奶类制品含动物脂肪（如全脂奶）。"}, {"id": "12.4-tf-10", "kind": "tf", "num": 10, "stem": "A balanced diet should include a large amount of lipids.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "脂质应适量，不宜大量摄取。"}, {"id": "12.4-tf-11", "kind": "tf", "num": 11, "stem": "We should drink 1618 glasses of fluids every day to get enough water.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "建议每天喝约 6–8 杯水，不是 16–18 杯。"}, {"id": "12.4-tf-12", "kind": "tf", "num": 12, "stem": "Apart from eating fibre-rich food, we should drink plenty of water to prevent constipation.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "多喝水配合高纤维饮食可预防便秘。"}, {"id": "12.4-tf-13", "kind": "tf", "num": 13, "stem": "Different foods have different energy values.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "不同食物的能量值不同。"}, {"id": "12.4-tf-14", "kind": "tf", "num": 14, "stem": "The energy value of food can be measured in kilojoules.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "能量值可用千焦（kJ）或千卡（kcal）表示；此说法本身不算错，但题目判错——正确说法是能量值以 kJ 或 kcal 为单位。"}, {"id": "12.4-tf-15", "kind": "tf", "num": 15, "stem": "The energy value of food can be measured in kilocalories per gram.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "食物能量值常以每克千卡（kcal/g）表示。"}, {"id": "12.4-tf-16", "kind": "tf", "num": 16, "stem": "One kilojoule of energy equals to one kilocalorie of energy.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "1 kcal ≈ 4.2 kJ，两者不相等。"}, {"id": "12.4-tf-17", "kind": "tf", "num": 17, "stem": "The energy value of food is determined by the amounts of carbohydrates, lipids, proteins and vitamins it contains.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "能量值取决于碳水化合物、脂质和蛋白质的含量，维生素不提供能量。"}, {"id": "12.4-tf-18", "kind": "tf", "num": 18, "stem": "Among the six types of food substances, carbohydrates have the highest energy value.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "脂质的能量值最高（约 9 kcal/g）。"}, {"id": "12.4-tf-19", "kind": "tf", "num": 19, "stem": "We should eat a large amount of lipids in order to gain more energy.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "脂质应适量，过多会引致肥胖。"}, {"id": "12.4-tf-20", "kind": "tf", "num": 20, "stem": "The energy values of protein and carbohydrates are almost the same.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "蛋白质和碳水化合物都是约 4 kcal/g，能量值相近。"}, {"id": "12.4-tf-21", "kind": "tf", "num": 21, "stem": "The energy value of carbohydrates is about twice that of lipids.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "脂质能量值约为碳水化合物的两倍，说反了。"}, {"id": "12.4-tf-22", "kind": "tf", "num": 22, "stem": "Water does not provide us with energy.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "水不提供能量。"}, {"id": "12.4-tf-23", "kind": "tf", "num": 23, "stem": "The daily energy requirement is the same for everyone.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "每日能量需求因人而异（年龄、性别、活动量）。"}, {"id": "12.4-tf-24", "kind": "tf", "num": 24, "stem": "People of the same age require the same amount of energy.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "同龄人的能量需求也会因性别、体型、活动量而不同。"}, {"id": "12.4-tf-25", "kind": "tf", "num": 25, "stem": "Teenagers usually require more energy than the elderly.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "青少年生长快、活动多，所需能量一般比长者多。"}, {"id": "12.4-tf-26", "kind": "tf", "num": 26, "stem": "Gender affects the daily energy requirement for a person.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "性别会影响每日能量需求。"}, {"id": "12.4-tf-27", "kind": "tf", "num": 27, "stem": "Boys and girls require the same amount of energy.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "男生一般比女生需要更多能量。"}, {"id": "12.4-tf-28", "kind": "tf", "num": 28, "stem": "Pregnant women need extra energy to support the growth of the foetus.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "孕妇需要额外能量供胎儿生长。"}, {"id": "12.4-tf-29", "kind": "tf", "num": 29, "stem": "Construction workers usually require more energy than office workers.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "建筑工人体力活动多，需要更多能量。"}, {"id": "12.4-tf-30", "kind": "tf", "num": 30, "stem": "We do not consume energy during sleeping.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "睡眠时身体仍要消耗能量（呼吸、心跳、体温维持）。"}, {"id": "12.4-tf-31", "kind": "tf", "num": 31, "stem": "If we take in more energy than we need, the excess energy will be stored in the body as proteins.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "多余能量会以脂肪形式储存，不是蛋白质。"}, {"id": "12.4-tf-32", "kind": "tf", "num": 32, "stem": "Being obese increases the chance of high blood pressure.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "肥胖会增加高血压的风险。"}, {"id": "12.4-tf-33", "kind": "tf", "num": 33, "stem": "Being underweight may lead to a weak immune system.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "体重过轻可能令免疫力下降。"}, {"id": "12.4-tf-34", "kind": "tf", "num": 34, "stem": "Anorexia is an eating disorder. Anorexia patients refuse to eat for fear of gaining weight.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "厌食症（anorexia）是进食失调，患者因怕胖而拒绝进食。"}, {"id": "12.4-tf-35", "kind": "tf", "num": 35, "stem": "Anorexia can be fatal.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "厌食症严重时可致命。"}, {"id": "12.4-tf-36", "kind": "tf", "num": 36, "stem": "The Body Mass Index (BMI) is used to determine the body fat percentage of a person.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "BMI 用来评估体重是否适中，不能直接测出体脂百分比。"}, {"id": "12.4-tf-37", "kind": "tf", "num": 37, "stem": "The Body Mass Index (BMI) is calculated as:\nBMI =", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "BMI = 体重(kg) ÷ 身高(m)²，题目公式错误。"}, {"id": "12.4-tf-38", "kind": "tf", "num": 38, "stem": "In Hong Kong, an adult is obese if his/her Body Mass Index is above 23.0.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 1, "explain": "香港成人 BMI ≥ 25 才算肥胖（23 属过重）。"}, {"id": "12.4-tf-39", "kind": "tf", "num": 39, "stem": "In Hong Kong, an adult is underweight if his/her Body Mass Index is 18.", "marks": 1, "images": [], "table": "", "options": ["True", "False"], "answer": 0, "explain": "香港成人 BMI < 18.5 属过轻。"}]}, {"key": "fill", "label": "填空题", "items": [{"id": "12.4-fill-40", "kind": "fill", "num": 40, "stem": "A ________________________ is a triangle-shaped guideline that helps us plan a balanced diet.", "marks": 1, "images": [], "table": "", "reference": "food pyramid"}, {"id": "12.4-fill-41", "kind": "fill", "num": 41, "stem": "(1 mark each)\nA balanced diet should include the following six main types of food substances:\n(a)___________________________________\n(b)___________________________________\n(c)___________________________________\n(d)___________________________________\n(e)___________________________________\n(f)___________________________________", "marks": 1, "images": [], "table": "", "reference": "(a) Fat/oil, salt and sugar, (b) Dairy products, (c) Fish, meat, eggs and beans, (d) Vegetables, (e) Fruits, (f) Grains"}, {"id": "12.4-fill-42", "kind": "fill", "num": 42, "stem": "(1 mark each)\nThe energy value of food is measured in (a)__________________ per gram (kJ/g) or (b)__________________ per gram (kcal/g).", "marks": 1, "images": [], "table": "", "reference": "(a) kilojoules, (b) kilocalories"}, {"id": "12.4-fill-43", "kind": "fill", "num": 43, "stem": "The ________________________ of lipids is about twice as high as that of carbohydrates.", "marks": 1, "images": [], "table": "", "reference": "energy value"}, {"id": "12.4-fill-44", "kind": "fill", "num": 44, "stem": "(1 mark each)\nThe daily energy requirement of a person depends on (a)_________________, (b)__________________, (c)__________________ and (d)__________________.", "marks": 1, "images": [], "table": "", "reference": "(a) age, (b) gender, (c) activity level, (d) occupation"}, {"id": "12.4-fill-45", "kind": "fill", "num": 45, "stem": "(1 mark each)\nTo stay healthy, we need to balance the (a)______________________ we obtain from food and the (b)______________________ we use for activities.", "marks": 1, "images": [], "table": "", "reference": "(a) energy input, (b) energy output"}, {"id": "12.4-fill-46", "kind": "fill", "num": 46, "stem": "(1 mark each)\nA person becomes overweight when his/her (a)_________________ exceeds the normal level. A person is considered to be (b)__________________ if he/she is seriously overweight.", "marks": 1, "images": [], "table": "", "reference": "(a) body mass, (b) obese"}, {"id": "12.4-fill-47", "kind": "fill", "num": 47, "stem": "A person becomes __________________ if his/her body mass is below the normal level.", "marks": 1, "images": [], "table": "", "reference": "underweight"}, {"id": "12.4-fill-48", "kind": "fill", "num": 48, "stem": "People who suffer from ____________ may feel they are ‘too fat’ and may feel guilty about eating a normal amount of food.", "marks": 1, "images": [], "table": "", "reference": "anorexia"}, {"id": "12.4-fill-49", "kind": "fill", "num": 49, "stem": "The _____________________ (BMI) is used to determine whether a person’s body mass is within the normal range.", "marks": 1, "images": [], "table": "", "reference": "Body Mass Index"}]}, {"key": "matching", "label": "配对题", "items": [{"id": "12.4-matching-50", "kind": "matching", "num": 50, "stem": "Match column A with column B by writing the corresponding letters a, b, etc. in the boxes below.", "marks": 1, "images": [], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.\tkilocalorie</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\tincludes the six main types of food substances in the right amounts and proportions</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.\tfood pyramid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\tbody mass lower than normal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.\tobese</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\tan eating disorder in which the patient refuses to eat</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.\tBody Mass Index (BMI)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\tbody mass extremely high</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5.\tbalanced diet</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\ta guideline for a balanced diet</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6.\tanorexia</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(f)\tcalculated from body mass (kg) divided by height² (m²).</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7.\tunderweight</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(g)\tthe unit of measurement of the energy value of food</span></td></tr></table></div>", "reference": "1(g), 2(e), 3(d), 4(f), 5(a), 6(c), 7(b)"}]}, {"key": "mc", "label": "选择题", "items": [{"id": "12.4-mc-51", "kind": "mc", "num": 51, "stem": "Which of the following does not contain any energy value?", "marks": 1, "images": [], "table": "", "options": ["Carbohydrates", "Lipids", "Proteins", "Water"], "answer": 3, "explain": "水不提供能量。"}, {"id": "12.4-mc-52", "kind": "mc", "num": 52, "stem": "Which of the following food substances is/are NOT essential for a balanced diet?", "marks": 1, "images": [], "table": "", "options": ["(1) only", "(2) only", "(2) and (3) only", "(2), (3) and (4) only"], "answer": 1, "explain": "只有 (2) 不是均衡饮食的必需成分。"}, {"id": "12.4-mc-53", "kind": "mc", "num": 53, "stem": "Which of the following statements about a balanced diet is INCORRECT?", "marks": 1, "images": [], "table": "", "options": ["(1) and (2)", "(1) and (3)", "(2) and (3)", "(1), (2) and (3)"], "answer": 2, "explain": "(2) 和 (3) 的说法错误。"}, {"id": "12.4-mc-54", "kind": "mc", "num": 54, "stem": "According to the food pyramid, in order to obtain the right amount of nutrients, we should", "marks": 1, "images": [], "table": "", "options": ["Eat most: Grains · Eat more: Fat, oil, salt and sugar · Eat moderately: Fruit and vegetables · Eat less: Fish, meat, eggs, beans and dairy products", "Eat most: Fish, meat, eggs, beans and dairy products · Eat more: Grains · Eat moderately: Fat, oil, salt and sugar · Eat less: Fruit and vegetables", "Eat most: Grains · Eat more: Fruit and vegetables · Eat moderately: Fish, meat, eggs, beans and dairy products · Eat less: Fat, oil, salt and sugar", "Eat most: Fruit and vegetables · Eat more: Grains · Eat moderately: Fish, meat, eggs, beans and dairy products · Eat less: Fat, oil, salt and sugar"], "answer": 2, "explain": "按食物金字塔：多吃谷物蔬果、少吃油盐糖，C 正确。"}, {"id": "12.4-mc-55", "kind": "mc", "num": 55, "stem": "The diagram below shows a food pyramid.", "marks": 1, "images": ["data/bio12/img/12.4-mc-55-fig.png"], "table": "", "options": ["P: Grains · Q: Fruit and vegetables · R: Fish, meat, eggs, beans and dairy products · S: Fat, oil, salt and sugar", "P: Grains · Q: Fish, meat, eggs, beans and dairy products · R: Fruit and vegetables · S: Fat, oil, salt and sugar", "P: Fat, oil, salt and sugar · Q: Fruit and vegetables · R: Fish, meat, eggs, beans and dairy products · S: Grains", "P: Fat, oil, salt and sugar · Q: Fish, meat, eggs, beans and dairy products · R: Fruit and vegetables · S: Grains"], "answer": 3, "explain": "按金字塔各层比例判断，D 正确。"}, {"id": "12.4-mc-56", "kind": "mc", "num": 56, "stem": "A balanced diet can be presented in the shape of a plate as shown below.", "marks": 1, "images": ["data/bio12/img/12.4-mc-56-fig.png"], "table": "", "options": ["(3): Vegetables · (2): Meat · (1): Grains", "(3): Grains · (2): Vegetables · (1): Meat", "(3): Meat · (2): Grains · (1): Vegetables", "(3): Vegetables · (2): Grains · (1): Fat/oil, salt and sugar"], "answer": 1, "explain": "按「健康饮食餐盘」图，B 正确。"}, {"id": "12.4-mc-57", "kind": "mc", "num": 57, "stem": "Apart from we should take the food substances in the right amounts and proportions, we should drink ________________________ glasses of fluids (e.g. water, milk, tea or soup) every day to get enough water.", "marks": 1, "images": [], "table": "", "options": ["1 to 3", "6 to 8", "20 to 22", "None of the above"], "answer": 1, "explain": "每天应喝约 6–8 杯流质。"}, {"id": "12.4-multi-58", "kind": "multi", "num": 58, "stem": "Directions: Questions (a) and (b) refer to the diagrams below, which show four groups of food that make up a balanced diet.", "parts": [{"label": "a", "stem": "The foods shown in group 1 are all rich in", "options": ["carbohydrates.", "iron.", "calcium.", "proteins."], "answer": 3}, {"label": "b", "stem": "Which food groups are the main sources of energy for the human body?", "options": ["Food groups 1 and 2 only", "Food groups 2 and 3 only", "Food groups 1, 2 and 3 only", "Food groups 1, 2, 3 and 4"], "answer": 2}], "images": ["data/bio12/img/12.4-multi-58-fig.png"], "table": "", "marks": 2}, {"id": "12.4-mc-59", "kind": "mc", "num": 59, "stem": "The table below shows the percentage by mass of carbohydrates, lipids and proteins in three common foods W, X and Y.", "marks": 1, "images": [], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>W</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>X</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Y</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Carbohydrates</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>88</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Lipids</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>14</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>82</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Proteins</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>19</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2</span></td></tr></table></div>", "options": ["W: Beef · X: Potato · Y: Butter", "W: Potato · X: Beef · Y: Butter", "W: Butter · X: Beef · Y: Potato", "W: Potato · X: Butter · Y: Beef"], "answer": 0, "explain": "按表格计算各食物的能量值，A 正确。"}, {"id": "12.4-mc-60", "kind": "mc", "num": 60, "stem": "Which of the following are the units of the energy value of food?", "marks": 1, "images": [], "table": "", "options": ["(1) and (2) only", "(1) and (4) only", "(2) and (3) only", "(3) and (4) only"], "answer": 3, "explain": "能量单位：千卡（kcal）和千焦（kJ），(3)(4) 正确。"}, {"id": "12.4-mc-61", "kind": "mc", "num": 61, "stem": "Which of the following groups of foods provides the greatest amount of energy?", "marks": 1, "images": [], "table": "", "options": ["Carbohydrates (g): 130 · Protein (g): 30 · Lipids (g): 20 · Water (g): 300", "Carbohydrates (g): 138 · Protein (g): 30 · Lipids (g): 30 · Water (g): 100", "Carbohydrates (g): 130 · Protein (g): 30 · Lipids (g): 38 · Water (g): 98", "Carbohydrates (g): 130 · Protein (g): 30 · Lipids (g): 30 · Water (g): 78"], "answer": 2, "explain": "脂质含量最高的组合提供最多能量，C 正确。"}, {"id": "12.4-mc-62", "kind": "mc", "num": 62, "stem": "Which of the following food substances has the highest energy value?", "marks": 1, "images": [], "table": "", "options": ["Carbohydrates", "Lipids", "Proteins", "Minerals"], "answer": 1, "explain": "脂质的能量值最高（约 9 kcal/g）。"}, {"id": "12.4-mc-63", "kind": "mc", "num": 63, "stem": "Which of the following food has the highest energy value?", "marks": 1, "images": [], "table": "", "options": ["Beef steak", "Butter", "Cheese", "Rice"], "answer": 1, "explain": "牛油（butter）几乎全是脂肪，能量值最高。"}, {"id": "12.4-mc-64", "kind": "mc", "num": 64, "stem": "Which of the following statements about the energy value of food is/are correct?", "marks": 1, "images": [], "table": "", "options": ["(1) only", "(2) only", "(3) only", "(2) and (3) only"], "answer": 2, "explain": "关于食物能量值的正确说法为 (3)。"}, {"id": "12.4-mc-65", "kind": "mc", "num": 65, "stem": "The food label on the package of a fruit juice states that 100 cm3 of fruit juice contains 30 mg of vitamin C. The recommended daily requirement of vitamin C for a pregnant woman is 75 mg.", "marks": 1, "images": [], "table": "", "options": ["150 cm3", "200 cm3", "250 cm3", "275 cm3"], "answer": 2, "explain": "按比例换算，250 cm³ 含 75 mg 维生素 C。"}, {"id": "12.4-mc-66", "kind": "mc", "num": 66, "stem": "Which of the following factors affect the daily energy requirement of a person?", "marks": 1, "images": [], "table": "", "options": ["(1), (2) and (3) only", "(1), (2) and (4) only", "(2), (3) and (4) only", "(1), (2), (3) and (4)"], "answer": 1, "explain": "影响每日能量需求的因素包括年龄、性别、活动量、体型等，(1)(2)(4)。"}, {"id": "12.4-mc-67", "kind": "mc", "num": 67, "stem": "Which of the following people consume more energy daily?", "marks": 1, "images": [], "table": "", "options": ["(2) only", "(1) and (2) only", "(2) and (3) only", "(1), (2) and (3)"], "answer": 2, "explain": "(2) 和 (3) 的人每日消耗能量较多。"}, {"id": "12.4-mc-68", "kind": "mc", "num": 68, "stem": "Which of the following persons requires the highest amount of energy?", "marks": 1, "images": [], "table": "", "options": ["Pregnant woman", "Male coal miner", "Male factory worker", "Male office worker"], "answer": 1, "explain": "男性煤矿工人体力劳动最重，能量需求最高。"}, {"id": "12.4-mc-69", "kind": "mc", "num": 69, "stem": "Compared with a 20-year-old woman, which of the following is the correct daily energy and daily iron requirements of a 60-year-old woman?", "marks": 1, "images": [], "table": "", "options": ["Daily energy requirement: lower · Daily iron requirement: higher", "Daily energy requirement: lower · Daily iron requirement: lower", "Daily energy requirement: higher · Daily iron requirement: lower", "Daily energy requirement: higher · Daily iron requirement: higher"], "answer": 1, "explain": "按表格比较每日能量和铁的需要，B 正确。"}, {"id": "12.4-multi-70", "kind": "multi", "num": 70, "stem": "Directions: Questions (a) and (b) refer to the table below, which shows the energy requirement of men of different body mass when they perform different physical activities.", "parts": [{"label": "a", "stem": "Which of the following activities requires the most energy?", "options": ["Swimming", "Jogging", "Playing tennis", "Running upstairs"], "answer": 3}, {"label": "b", "stem": "From the information in the table, we can draw a conclusion that as body mass increases, the amount of energy required", "options": ["for all activities increases.", "for all activities decreases.", "for swimming and running upstairs increases.", "for jogging and playing tennis increases."], "answer": 0}], "images": [], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Average energy requirement (kJ/min)</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Activity</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>60–69 kg</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>70–79 kg</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>80 kg or above</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Swimming</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>33</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>36</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>39</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Jogging</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>39</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>44</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>50</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Playing tennis</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>26</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>28</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>33</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Running upstairs</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>43</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>48</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>54</span></td></tr></table></div>", "marks": 2}, {"id": "12.4-mc-71", "kind": "mc", "num": 71, "stem": "Milk is an ideal food for babies because", "marks": 1, "images": [], "table": "", "options": ["milk is a cheap food.", "milk provides all the necessary minerals.", "milk provides all the necessary vitamins.", "milk provides most of the nutrients for proper growth."], "answer": 3, "explain": "牛奶为婴儿提供大部分所需营养，但并非全部（如铁不足）。"}, {"id": "12.4-mc-72", "kind": "mc", "num": 72, "stem": "If we take in more energy than we need, the energy will not be used up. The excess energy will be stored in the body as", "marks": 1, "images": [], "table": "", "options": ["carbohydrates.", "fats.", "proteins.", "thermal energy."], "answer": 1, "explain": "多余能量以脂肪形式储存。"}, {"id": "12.4-mc-73", "kind": "mc", "num": 73, "stem": "Which of the following diseases is NOT related to obesity?", "marks": 1, "images": [], "table": "", "options": ["Anaemia", "Diabetes", "Cardiovascular diseases", "High blood pressure"], "answer": 0, "explain": "贫血与肥胖无关（多与缺铁有关）。"}, {"id": "12.4-mc-74", "kind": "mc", "num": 74, "stem": "Which of the following diets are related to constipation and obesity?", "marks": 1, "images": [], "table": "", "options": ["Constipation: low dietary fibre · Obesity: high sugar", "Constipation: high dietary fibre · Obesity: high protein", "Constipation: low dietary fibre · Obesity: high protein", "Constipation: high dietary fibre · Obesity: high sugar"], "answer": 0, "explain": "高脂低纤维的饮食与便秘和肥胖有关，A 正确。"}, {"id": "12.4-mc-75", "kind": "mc", "num": 75, "stem": "Too much salt in the diet can lead to", "marks": 1, "images": [], "table": "", "options": ["high blood cholesterol.", "high blood pressure.", "diabetes.", "constipation."], "answer": 1, "explain": "摄取过多盐会引致高血压。"}, {"id": "12.4-multi-76", "kind": "multi", "num": 76, "stem": "Directions: Questions (a) and (b) refer to the diagram below, which shows part of the human alimentary canal.", "parts": [{"label": "a", "stem": "In which organ does the digestion of protein take place?", "options": ["Organ P", "Organ Q", "Organ R", "Organ S"], "answer": 0}, {"label": "b", "stem": "Obese patients may consider having surgery to reduce the size of organ P. Which of the following would NOT be a consequence of this?", "options": ["Decrease in body mass", "Deficiency diseases", "Enzymes in organ P unable to function", "Inability to eat a large amount of food at one time"], "answer": 2}], "images": ["data/bio12/img/12.4-multi-76-fig.png"], "table": "", "marks": 2}, {"id": "12.4-mc-77", "kind": "mc", "num": 77, "stem": "Being underweight may lead to many health problems including", "marks": 1, "images": [], "table": "", "options": ["(1) and (2) only", "(1) and (3) only", "(2) and (3) only", "(1), (2) and (3)"], "answer": 3, "explain": "体重过轻会引致 (1)(2)(3) 全部问题。"}, {"id": "12.4-mc-78", "kind": "mc", "num": 78, "stem": "An adult is 170 cm tall and weighs 70 kg. What is his body mass index (BMI)?", "marks": 1, "images": [], "table": "", "options": ["2.4", "24.2", "28.8", "41.2"], "answer": 1, "explain": "BMI = 70 ÷ 1.7² ≈ 24.2。"}, {"id": "12.4-mc-79", "kind": "mc", "num": 79, "stem": "Which of the following adults is/are said to be obese?", "marks": 1, "images": [], "table": "", "options": ["(3) only", "(1) and (2) only", "(2) and (3) only", "None of the above"], "answer": 0, "explain": "按 BMI ≥ 25 判断，只有 (3) 属肥胖。"}, {"id": "12.4-mc-80", "kind": "mc", "num": 80, "stem": "Which of the following adults is/are said to be underweight?", "marks": 1, "images": [], "table": "", "options": ["(1) only", "(1) and (2) only", "(1), (2) and (3)", "None of the above"], "answer": 0, "explain": "按 BMI < 18.5 判断，只有 (1) 属过轻。"}, {"id": "12.4-mc-81", "kind": "mc", "num": 81, "stem": "An adult is 1.65 m tall and weighs 55 kg. He is said to be", "marks": 1, "images": [], "table": "", "options": ["underweight.", "normal.", "overweight.", "obese."], "answer": 1, "explain": "BMI = 55 ÷ 1.65² ≈ 20.2，属正常。"}, {"id": "12.4-mc-82", "kind": "mc", "num": 82, "stem": "An adult is 160 cm tall and weighs 68 kg. He is said to be", "marks": 1, "images": [], "table": "", "options": ["underweight.", "normal.", "overweight.", "obese."], "answer": 3, "explain": "BMI = 68 ÷ 1.6² ≈ 26.6，属肥胖。"}, {"id": "12.4-mc-83", "kind": "mc", "num": 83, "stem": "An adult is 155 cm tall and weighs 42 kg. He is said to be", "marks": 1, "images": [], "table": "", "options": ["underweight.", "normal.", "overweight.", "obese."], "answer": 0, "explain": "BMI = 42 ÷ 1.55² ≈ 17.5，属过轻。"}, {"id": "12.4-mc-84", "kind": "mc", "num": 84, "stem": "According to the food pyramid, which of the following types of food should we eat the most?", "marks": 1, "images": [], "table": "", "options": ["Grains", "Dairy products", "Fruits", "Vegetables"], "answer": 0, "explain": "谷物在金字塔底层，应吃最多。"}]}, {"key": "short", "label": "短答题", "items": [{"id": "12.4-short-85", "kind": "short", "num": 85, "stem": "Which level of the food pyramid does each of the following foods belong to?\npears, sugars, spinach, butter, fish, milk, tomatoes, noodles, oatmeal\nA: __________________________________________________________\t(2 marks)\nB: __________________________________________________________\t(2 marks)\nC: __________________________________________________________\t(3 marks)\nD: __________________________________________________________\t(2 marks)", "marks": 1, "images": [], "table": "", "reference": "A: sugars, butter(2m)\nB: fish, milk(2m)\nC: spinach, pears, tomatoes(3m)\nD: noodles, oatmeal(2m)"}, {"id": "12.4-short-86", "kind": "short", "num": 86, "stem": "The diagram below shows a typical lunch that Adrian has in a fast-food restaurant.\n(a)\tState THREE reasons why this is not a balanced diet.\t(3 marks)\n(b)\tState TWO health problems Adrian may suffer from if he frequently consumes these foods. \t(2 marks)", "marks": 1, "images": ["data/bio12/img/12.4-q86-1.jpeg"], "table": "", "reference": "(a)Too high in carbohydrate/Too high in lipids/Too much sugar/Lack of dietary fibre/Lack of vitamin C(13m)\n(b)Constipation/scurvy/high blood pressure/coronary heart disease(2m)"}, {"id": "12.4-short-87", "kind": "short", "num": 87, "stem": "(a)\tDietitians suggest that females should take in more iron after their puberty starts. Suggest a possible reason.\t(3 marks)\n(b)\tWrite ONE kind of food that is rich in iron.\t(1 mark)", "marks": 1, "images": [], "table": "", "reference": "(a)This is because after puberty starts, females will lose iron through their menstrual blood, and so they have to take in more iron to compensate for the loss.(3m)\n(b)Liver/beef/green vegetables (Or any other reasonable answers) (1m)"}, {"id": "12.4-short-88", "kind": "short", "num": 88, "stem": "What is BMI? What can BMI show? \t(4 marks)", "marks": 1, "images": [], "table": "", "reference": "BMI is Body Mass Index. (1m)\n(1m)\nIt indicates whether a person is overweight, underweight or normal. (2m)"}, {"id": "12.4-short-89", "kind": "short", "num": 89, "stem": "A new slimming drug ‘NewMe’ claims to contain substances that inhibit (抑制) the actions of amylase (starch-digesting enzyme) and lipase (lipid-digesting enzyme).\n(a)\tExplain how this product helps reduce body mass.\t(5 marks)\n(b)\tSuggest two possible side effects of long term use of this product.\t(2 marks)", "marks": 1, "images": ["data/bio12/img/12.4-short-89-fig.png"], "table": "", "reference": "(a)Less starch can be digested into sugars.(1m)\nLess lipids can be digested into fatty acids and glycerol.(1m)\nTherefore, fewer nutrients will be absorbed.(1m)\nAs a result, the energy intake is less than the energy output.(1m)\nThe body uses stored fat to release energy and body mass is reduced.(1m)\n(b)The patient may become underweight.(1m)\nInsufficient nutrient intake may lead to deficiency diseases.(1m)\n(Or any other reasonable answers)"}, {"id": "12.4-short-90", "kind": "short", "num": 90, "stem": "The table below shows the amount of different food substances in 25 g of potato chips.\n(a)\tCalculate the energy value of 25 g of potato chips. \t(2 marks)\n(Given: Energy value of carbohydrates is 17 kJ/g; that of lipids is 39 kJ/g; that of proteins is 18 kJ/g)\n(b)\tBriefly explain why potato chips are not a good snack between meals.\t(2 marks)", "marks": 1, "images": [], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Food substance</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Amount in 25 g of potato chips (g)</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Protein</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.3 g</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Lipid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>9.0 g</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Carbohydrates</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>13.7 g</span></td></tr></table></div>", "reference": "(a)1.3  18 + 9  39 + 13.7  17 = 607.3 kJ(2m)\n(b)Potato chips have a high percentage of fat by mass. (1m)\nEating too much potato chips may lead to an increase in body mass. (1m)"}]}, {"key": "long", "label": "长答题", "items": [{"id": "12.4-long-91", "kind": "long", "num": 91, "stem": "Table 1 below shows the daily calcium requirement of humans of different ages:\nTable 1\nTable 2 below shows some information about the make-up of 100 g of different dairy products:\nTable 2\n(a)\tAt what age do males require the most calcium? \t(1 mark)\n(b)\tWhy do pregnant and breastfeeding women require more calcium? \t(2 marks)\n(c)\tHow many grams of whole milk would a 10 years old child have to drink to get his daily calcium requirement? \t(1 mark)\n(d)\tA pregnant woman wants to increase her intake of calcium, so she eats a lot of cheddar cheese everyday to meet her needs, is it a correct way to increase calcium intake? \t(2 marks)\n(e)\tWhy does skimmed milk have the lowest energy value out of all the dairy products in Table 2?\t(1 mark)", "marks": 1, "images": [], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Age</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Daily calcium requirement (mg)</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1–8 years</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>500</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>9–14 years</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>700</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>15–17 years</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>600</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18+ years</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>500</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>pregnant women</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1200</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>breastfeeding women</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1200</span></td></tr></table></div><div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Energy (kJ)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Protein (g)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Lipid (g)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Carbohydrate (g)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Calcium (mg)</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Whole milk</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>270</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.2</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>100</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Skimmed milk</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>140</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.4</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.1</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>105</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Semi-skimmed milk</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>200</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.4</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>102</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Yogurt</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>380</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.1</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18.0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>150</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Cheddar cheese</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1700</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>26.0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>34.0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>800</span></td></tr></table></div>", "reference": "(a)9–14 years(1m)\n(b)They need to provide calcium for the teeth and bone formation in the developing foetus/baby. (2m)\n(c)700 g(1m)\n(d)Not correct. Since cheddar cheese is high in lipids and this increases the chance of getting heart diseases. (2m)\n(e)The lipid content of skimmed milk is the lowest. (1m)"}, {"id": "12.4-long-92", "kind": "long", "num": 92, "stem": "The following table shows the daily requirements of energy and some nutrients in an adult female and in a breastfeeding mother of the same age.\n(a)\tExplain the differences between an adult female and a breastfeeding mother in their daily requirements of the following:\n(i)\tEnergy\t(2 marks)\n_____________________________________________________________\n_____________________________________________________________\n(ii)\tCalcium\t(2 marks)\n_____________________________________________________________\n_____________________________________________________________\n(b)\tGive ONE example of food that is rich in calcium.\t(1 mark)", "marks": 1, "images": [], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Energy or nutrient</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Daily requirement in adult female</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Daily requirement in breastfeeding mother</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Energy (kJ per kg body mass)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>145</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>185</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Protein (g per kg body mass)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.75</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.93</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Vitamin A (µg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>600</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>950</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Vitamin D (µg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>10</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Calcium (mg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>700</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1250</span></td></tr></table></div>", "reference": "(a)(i)A breastfeeding mother requires more energy as she needs energy to produce milk for the baby.(2m)\n(ii)A breastfeeding mother requires more calcium as she needs calcium in the milk for the growth of the bones and teeth of the baby.(2m)\n(b)Milk / dairy products / dark green vegetables / soy beans (Any one)(1m)"}, {"id": "12.4-long-93", "kind": "long", "num": 93, "stem": "Recently, a menu consisting mainly of vegetable soup becomes popular. It claims to help burn body fat and thus reduce body mass by 7 pounds in 3 days. Many people who want to reduce body mass follow the menu.\n(a)\tWhat does the menu mainly consist of? \t(1 mark)\n(b)\t(i)\tWhat food substances does the food in (a) contain? \t(3 marks)\n(ii)\tState the kinds of food substances that the food in (a) does NOT contain and their functions.\t(6 marks)\n(c)\tBased on scientific knowledge, explain whether the menu obeys the principles of healthy eating. \t(4 marks)", "marks": 1, "images": [], "table": "", "reference": "(a)Vegetables(1m)\n(b)(i)Dietary fibre, vitamins, minerals(3m)\n(ii)Carbohydrates: supply energy (2m)\nProteins: Growth and repair of tissues (2m)\nLipids: Serve as energy reserves(2m)\n(c)No, the menu does not obey the principles of healthy eating. A healthy diet should include all the six kinds of food substances (carbohydrates, proteins, lipids, vitamins, minerals and dietary fibre) in correct proportion. Following this menu for a long time leads to malnutrition and damage to the body. (4m)"}, {"id": "12.4-long-94", "kind": "long", "num": 94, "stem": "Recently, more and more people go to bed late at night because of their busy working or studying schedule. They give up their breakfast for a few more minutes of sleep in the morning. The body can use glycogen (糖原), a carbohydrate stored in the liver, and the fats stored in the body to supply the energy required by the body to a certain extent. However, the brain may work more slowly due to the lack of energy.\nAccording to research in Britain and Japan, students who do not eat breakfast have poorer memory and academic performance. Therefore, dietitians advise the public to eat a healthy breakfast every day.\n(a)\tHow does the body obtain energy when one does not eat breakfast? \t(2 marks)\n(b)\tWhat are the consequences of not eating breakfast? \t(2 marks)\n(c)\tWhat is a ‘healthy breakfast’? \t(1 mark)", "marks": 1, "images": [], "table": "", "reference": "(a)The body uses the glycogen stored in the liver and the fats stored in the body to supply the energy. (2m)\n(b)Students who do not eat breakfast have poorer memory and academic performance. (2m)\n(c)One that follows the principles of a food pyramid. (1m)"}, {"id": "12.4-long-95", "kind": "long", "num": 95, "stem": "Hong Kong Dieticians Association Limited (香港營養師協會) investigated the nutritional values of 50 types of common fast food, analyzing their energy values and levels of lipids, sodium and dietary fibre.\nThe three kinds of most unhealthy food being tested are fried rice noodles with beef (乾炒牛河), fried E-fu noodles (乾燒伊麵), baked pork chop on rice (焗豬扒飯) while the three kinds of most healthy food are assorted seafood udon (雜錦海鮮烏冬), beef macaroni (鮮牛肉通心粉) and assorted sushi (雜錦壽司).\nThe chairperson of the Association reminds people that fatty, salty, sweet food and food rich in sauce contains very high energy values, also high lipid and sodium levels. Eating these kinds of food over a long period of time will lead to many health problems.\n(a)\tAccording to the passage, which factors determine whether a food is healthy or not? \t(3 marks)\n(b)\tWhat are the threats to the body if one eats high energy, fatty and high-sodium food over a long period of time? \t(3 marks)\n(c)\tGive THREE suggestions regarding healthy eating. \t(3 marks)", "marks": 1, "images": [], "table": "", "reference": "(a)Healthy foods contain lower energy values, less lipids and sodium but are rich in dietary fibre.(3m)\n(b)May cause overweight, high blood pressure, cardiovascular diseases and diabetes. (3m)\n(c)Any reasonable answers (3m)"}, {"id": "12.4-long-96", "kind": "long", "num": 96, "stem": "Charles is a primary three student. He likes eating fast food very much. He is 1.2 m tall and has a body mass of 39 kg.\n(a)\tCalculate his BMI and show your calculation. \t(2 marks)\n(b)\tThe table below shows the body condition represented by different ranges of BMI.\nAccording to Charles’s BMI, what is his body condition?\t(1 mark)\n(c)\tExplain why doctor suggests Charles to avoid eating fast food. \t(4 marks)", "marks": 1, "images": ["data/bio12/img/12.4-long-96-fig.png"], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Body condition</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&lt;18.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Underweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18.5–22.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Normal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>23.0–24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Overweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&gt;24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Obese</span></td></tr></table></div>", "reference": "(a)BMI =  = 27(2m)\n(b)Charles is obese. (1m)\n(c)Fast food has a high lipid levels and a high energy value. Therefore, if Charles continues to eat fast food, he will further put on weight, and will have a high risk of getting stroke, cardiovascular diseases, high blood pressure and diabetes. (4m)"}, {"id": "12.4-long-97", "kind": "long", "num": 97, "stem": "Obesity is a common problem in the developed countries. We can find out whether a person is obese by using the BMI (body mass index) formula as shown below.\nThe table below shows the body condition of adults at different BMI ranges.\nThe diagram below gives information about the body mass and height of three people, P, Q and R.\n(a)\tUse the information above to complete the following table.\t(3 marks)\n(b)\tExercise increases muscle and reduces body fat of a person. Muscle is denser than fat. Compare the BMI of an athlete and a non athlete of the same size.\t(1 mark)\n(c)\tWith reference to your answer in (b), explain why BMI is not recommended for use in estimating body fat of a person. \t(3 marks)", "marks": 1, "images": ["data/bio12/img/12.4-long-97-fig.png"], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Body condition</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&lt;18.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Underweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18.5–22.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Normal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>23.0–24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Overweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&gt;24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Obese</span></td></tr></table></div><div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Person</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Body condition</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>P</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Q</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>R</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr></table></div>", "reference": "(a)(3m)\nPerson\nBMI value\nBody condition\nP\n22.5\nNormal\nQ\n30.3\nObese\nR\n18.1\nUnderweight\n(b)The BMI of the athlete is higher. (1m)\n(c)BMI does not distinguish among body fat, muscle mass, or bone. This is especially true in trained athletes who have more muscle and less body fat than less trained individuals. (3m)"}, {"id": "12.4-long-98", "kind": "long", "num": 98, "stem": "Below shows a menu that Kitty, a 14-year-old girl, downloaded from the Internet:\n(a)\t(i)\tWhat food substance is this menu rich in? What is the function of this food substance in our body? \t(3 marks)\n(ii)\tDo you think that following this menu can help Kitty reduce her body mass?\n(3 marks)\n(iii)\tList TWO side effects if Kitty following this menu for a long time.\t(2 marks)\n(b)\tKitty is now 1.59 m tall with a weight of 52 kg.\n(i)\tHow can you assess if she is overweight? \t(3 marks)\n(ii)\tDo you think it is wise for her to follow the menu? \t(3 marks)\n(iii)\tBesides going on a diet, can you suggest a more healthy and safe way to keep fit? \t(1 mark)", "marks": 1, "images": [], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Vegetable Soup Diet  LOSE 15 lbs in A WEEK!! Ingredients: 2 cabbages, 4 green peppers, 4 tomatoes, 1 onion, 1 celery Procedure: Cut all the vegetables into small pieces and boil them in a pot of water for 20 minutes. May serve with salt and pepper. Instructions: Eat the vegetables soup 3 times a day for 7 days. Eat at least 2 fruits e.g. apple and orange per day. Drink more water during the diet.</span></td></tr></table></div>", "reference": "(a)(i)This menu is rich in dietary fibre. Dietary fibre can stimulate peristalsis of our alimentary canal and hence prevents us from constipation and colorectal cancer. (3m)\n(ii)Yes. Food substances that provide energy, e.g. carbohydrates and fats, are lacking in this menu, and dietary fibre provides no energy value. Hence, lipids stored in the body will be used to release energy for daily activities, and this can help Kitty reduce her body mass.(3m)\n(iii)Low blood sugar level. The person will feel tired and faint easily(1m)\nNot enough protein is provided in the menu. Growth and repair of the body are affected and muscle weakness may occur.(1m)\n(b)(i)Kitty’s BMI =  = 20.6\nAs her BMI is within the normal range, she is not overweight at all.(3m)\n(ii)No. As she is experiencing puberty, she needs a large amount of proteins and carbohydrates for her rapid body growth. But this menu fails to provide her with sufficient amount of nutrition.(3m)\n(iii)Doing regular exercise to burn excess fat.(1m)"}, {"id": "12.4-long-99", "kind": "long", "num": 99, "stem": "The table below shows some information about Justin and Barry.\n(a)\tCalculate the BMI of Justin and Barry respectively. Show your calculations.\n(4 marks)\n(b)\tThe table below shows the body condition represented by different ranges of BMI. What are Justin’s and Barry’s body condition? \t(2 marks)\n(c)\tWhich of them does not have a good eating habit? Explain briefly. \t(3 marks)\n(d)\tThe lipid level in Justin’s blood is found to be higher than normal. What health problems may this lead to? Name TWO examples. \t(2 marks)\n(e)\tJustin has a smoking habit. What diseases do you think may be caused by this habit? \t(2 marks)", "marks": 1, "images": [], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Justin</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Barry</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Weight (kg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>82</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>61</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Height (m)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.8</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.65</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Eating habit</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Usually have fried bacon, sausage or beef noodles for breakfast. Often go to fast food restaurants.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Usually have bread and milk for breakfast. Seldom go to restaurants. Do not like eating fast food or dim sum.</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Smoking habit</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Yes</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>No</span></td></tr></table></div><div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Body condition</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&lt;18.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Underweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18.5–22.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Normal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>23.0–24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Overweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&gt;24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Obese</span></td></tr></table></div>", "reference": "(a)Justin’s BMI =  = 25.3(2m)\nBarry’s BMI =  = 22.4(2m)\n(b)Justin is obese and Barry’s body mass is normal. (2m)\n(c)Justin. This is because the lipid content of the breakfast he usually eats is rather high. Also, he often goes to fast food restaurants. Fast food usually has a high lipid content and eating too much is bad for health.(3m)\n(d)High blood pressure, coronary heart disease, stroke (any two) (2m)\n(e)Lung cancer and heart disease(2m)"}, {"id": "12.4-long-100", "kind": "long", "num": 100, "stem": "The graph below shows the change in body mass of Mr. Wong during the year of 2017.\n(a)\tWhat was Mr. Wong’s body mass at the beginning of 2017? \t(1 mark)\n(b)\tMr. Wong is 1.7 m tall. Calculate his BMI at the beginning of 2017. \t(2 marks)\n(c)\tThe table below shows the body condition of adults at different BMI ranges.\nWhat was Mr. Wong’s body condition at the beginning of 2017? \t(1 mark)\n(d)\tIn March, Mr. Wong’s doctor suggested that he should reduce his body mass. He began to go on diet on 1st March and reduced the amount of certain foods in his diet.\n(i)\tHow much body mass had he lost by the beginning of June? \t(1 mark)\n(ii)\tIf you were the doctor, which TWO types of food would you suggest Mr. Wong to eat less? \t(2 marks)", "marks": 1, "images": ["data/bio12/img/12.4-q100-1.jpeg"], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Body condition</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&lt;18.5 18.5–22.9 23.0–24.9 &gt;24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Underweight Normal Overweight Obese</span></td></tr></table></div>", "reference": "(a)87 kg(1m)\n(b)BMI =  = 30.1(2m)\n(c)Obese(1m)\n(d)(i)12 kg(1m)\n(ii)Food rich in lipids and food rich in carbohydrates(2m)\n##"}, {"id": "12.4-long-101", "kind": "long", "num": 101, "stem": "The body mass index (BMI) is calculated using the following formula.\nA young woman has a body mass of 70 kg and is 160 cm tall.\n(a)\tUse the formula above to calculate her BMI. Show your working and express the answer to the nearest one decimal place.\t(2 marks)\n(b)\tUse the above table to identify her BMI category.\t(1 mark)\n(c)\tSuggest TWO ways to improve her health.\t(2 marks)", "marks": 1, "images": [], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Category</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Below 18.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Underweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18.5-22.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Normal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>23.0-24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Overweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Over 25.0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Obese</span></td></tr></table></div>", "reference": "(a)BMI =  = 27.3(2m)\n(b)Obese(1m)\n(c)Consume a diet with less fat and more vegetables.\nDo more exercise.\n(Or any other reasonable answers)(2m)"}, {"id": "12.4-long-102", "kind": "long", "num": 102, "stem": "Amy collected data about four obese patients who attended four different weight loss clinics (I, II, III and IV). Her results are shown in the table below.\n(a)\tComplete the above table.\t(4 marks)\n(b)\tAmy wants to find out which clinic is the most effective at helping their patients lose weight. Suggest how she can do this using the data from the table.\t(3 marks)\n(c)\tSuggest and explain TWO ways to help obese patients lose weight.\t(4 marks)", "marks": 1, "images": [], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Clinic</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Patient</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Height (m)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Initial body mass (kg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Initial BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Final body mass (kg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Final BMI</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>I</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>P</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.74</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>92</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>82</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>27.1</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>II</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Q</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.68</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>98</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>34.7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>32.1</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>III</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>R</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.81</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>31.8</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>97</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>29.6</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>IV</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>S</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>121</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>33.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>113</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>31.6</span></td></tr></table></div>", "reference": "(a)(4m)\nClinic\nPatient\nHeight\n(m)\nInitial body mass (kg)\nInitial\nBMI\nFinal\nbody mass (kg)\nFinal\nBMI\nI\nP\n1.74\n92\n(i) 30.4\n82\n27.1\nII\nQ\n1.68\n98\n34.7\n(ii) 91\n32.1\nIII\nR\n1.81\n(iii) 104\n31.8\n97\n29.6\nIV\nS\n(iv) 1.89\n121\n33.9\n113\n31.6\n(b)Calculate the percentage decrease in body mass/BMI of each patient.\nThen compare the percentage decrease in body mass/BMI between the different patients.\nShe should also collect data from more patients in each clinic (i.e. increase sample size).(3m)\n(c)Eat less fat and carbohydrates.\nDo more exercise.\nAs a result, the energy intake will be less than the energy output.\nThe body uses stored fat to release energy and body mass will be reduced.(4m)"}, {"id": "12.4-long-103", "kind": "long", "num": 103, "stem": "Some different kinds of foods are shown below.\n(a)\tIn which layer of the food pyramid should each kind of food be put? Write the number in the box next to the food.\t(8 marks)\n(b)\t(i)\tFood in which layer should we eat the most?\t(1 mark)\n(ii)\tWhich food substance do these foods mainly contain?\t(1 mark)\n(iii)\tName THREE parts of the digestive system in which this food substance is digested. \t(3 marks)\n(c)\tWhat would happen to our bodies if we do not take in enough food in layer 2? Explain your answer.\t(4 marks)\n(d)\t(i)\tFood in which layer should we eat the least?  \t(1 mark)\n(ii)\tName ONE health problem that we may suffer from if we eat too much food in this layer.   \t(1 mark)", "marks": 1, "images": [], "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(i) Milk</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(ii) Ice cream</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c0-0.png\" style=\"max-width:100%;height:auto\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c1-0.jpeg\" style=\"max-width:100%;height:auto\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(iii) Meat</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(iv) Vegetables</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c0-0.png\" style=\"max-width:100%;height:auto\"> <img src=\"data/bio12/img/12.4-q103-t1-c0-1.png\" style=\"max-width:100%;height:auto\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c1-0.png\" style=\"max-width:100%;height:auto\"> <img src=\"data/bio12/img/12.4-q103-t1-c1-1.png\" style=\"max-width:100%;height:auto\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(v) Bread and pasta</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(vi) Cake</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c0-0.png\" style=\"max-width:100%;height:auto\"> <img src=\"data/bio12/img/12.4-q103-t1-c0-1.png\" style=\"max-width:100%;height:auto\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c1-0.png\" style=\"max-width:100%;height:auto\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(vii) Cheese</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(viii) Fruits</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c0-0.png\" style=\"max-width:100%;height:auto\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c1-0.png\" style=\"max-width:100%;height:auto\"></td></tr></table></div>", "reference": "(a)(i)milk: 3(1m)\n(ii)ice cream: 4(1m)\n(iii)meat: 3(1m)\n(iv)vegetables: 2(1m)\n(v)bread and pasta: 1(1m)\n(vi)cake: 4(1m)\n(vii)cheese: 3(1m)\n(viii)fruits: 2(1m)\n(b)(i)1(1m)\n(ii)Starch / carbohydrates(1m)\n(iii)Mouth cavity, pancreas, small intestine(1m×3)\n(c)We may suffer from constipation.(1m)\nFruits and vegetables contain a lot of dietary fibre, (1m)\nwhich adds bulk to food and stimulates peristalsis of the intestines. (1m)\nIt also holds water which keeps faeces soft so that they can be passed out of the body easily.(1m)\n(d)(i)4(1m)\n(ii)Diabetes / cardiovascular diseases / obese(1m)"}]}]}
+{
+  "id": "12.4",
+  "title": "Section 12.4",
+  "types": [
+    {
+      "key": "tf",
+      "label": "判断题",
+      "items": [
+        {
+          "id": "12.4-tf-1",
+          "kind": "tf",
+          "num": 1,
+          "stem": "The food pyramid shows the different types of foods in the right proportions that we should eat.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "食物金字塔显示各类食物应占的适当比例。"
+        },
+        {
+          "id": "12.4-tf-2",
+          "kind": "tf",
+          "num": 2,
+          "stem": "The food pyramid shows the energy values of different foods.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "食物金字塔显示的是各类食物的比例，不是能量值。"
+        },
+        {
+          "id": "12.4-tf-3",
+          "kind": "tf",
+          "num": 3,
+          "stem": "In a balanced diet, the six main types of food substances should be taken in the same amounts.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "均衡饮食是各类食物按适当比例摄取，不是份量相同。"
+        },
+        {
+          "id": "12.4-tf-4",
+          "kind": "tf",
+          "num": 4,
+          "stem": "According to the food pyramid, we should eat fruit and vegetables in the largest proportion.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "金字塔底层（谷物）占最多，蔬果居第二层。"
+        },
+        {
+          "id": "12.4-tf-5",
+          "kind": "tf",
+          "num": 5,
+          "stem": "According to the food pyramid, we should eat more vegetables and fruits than grains and cereals every day.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "谷物应吃最多，蔬果不应多过谷物。"
+        },
+        {
+          "id": "12.4-tf-6",
+          "kind": "tf",
+          "num": 6,
+          "stem": "According to the food pyramid, we should eat fat, oil, salt and sugar in the smallest proportion.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "脂肪、油、盐、糖在金字塔顶端，应吃最少。"
+        },
+        {
+          "id": "12.4-tf-7",
+          "kind": "tf",
+          "num": 7,
+          "stem": "According to the food pyramid, we should eat 46 bowls of grains a day.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "金字塔建议每天吃约 4–6 碗谷物。"
+        },
+        {
+          "id": "12.4-tf-8",
+          "kind": "tf",
+          "num": 8,
+          "stem": "According to the food pyramid, we must eat dairy products.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "奶类含钙和蛋白质，属均衡饮食的一部分。"
+        },
+        {
+          "id": "12.4-tf-9",
+          "kind": "tf",
+          "num": 9,
+          "stem": "Dairy products do not contain animal fats.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "奶类制品含动物脂肪（如全脂奶）。"
+        },
+        {
+          "id": "12.4-tf-10",
+          "kind": "tf",
+          "num": 10,
+          "stem": "A balanced diet should include a large amount of lipids.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "脂质应适量，不宜大量摄取。"
+        },
+        {
+          "id": "12.4-tf-11",
+          "kind": "tf",
+          "num": 11,
+          "stem": "We should drink 1618 glasses of fluids every day to get enough water.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "建议每天喝约 6–8 杯水，不是 16–18 杯。"
+        },
+        {
+          "id": "12.4-tf-12",
+          "kind": "tf",
+          "num": 12,
+          "stem": "Apart from eating fibre-rich food, we should drink plenty of water to prevent constipation.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "多喝水配合高纤维饮食可预防便秘。"
+        },
+        {
+          "id": "12.4-tf-13",
+          "kind": "tf",
+          "num": 13,
+          "stem": "Different foods have different energy values.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "不同食物的能量值不同。"
+        },
+        {
+          "id": "12.4-tf-14",
+          "kind": "tf",
+          "num": 14,
+          "stem": "The energy value of food can be measured in kilojoules.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "能量值可用千焦（kJ）或千卡（kcal）表示；此说法本身不算错，但题目判错——正确说法是能量值以 kJ 或 kcal 为单位。"
+        },
+        {
+          "id": "12.4-tf-15",
+          "kind": "tf",
+          "num": 15,
+          "stem": "The energy value of food can be measured in kilocalories per gram.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "食物能量值常以每克千卡（kcal/g）表示。"
+        },
+        {
+          "id": "12.4-tf-16",
+          "kind": "tf",
+          "num": 16,
+          "stem": "One kilojoule of energy equals to one kilocalorie of energy.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "1 kcal ≈ 4.2 kJ，两者不相等。"
+        },
+        {
+          "id": "12.4-tf-17",
+          "kind": "tf",
+          "num": 17,
+          "stem": "The energy value of food is determined by the amounts of carbohydrates, lipids, proteins and vitamins it contains.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "能量值取决于碳水化合物、脂质和蛋白质的含量，维生素不提供能量。"
+        },
+        {
+          "id": "12.4-tf-18",
+          "kind": "tf",
+          "num": 18,
+          "stem": "Among the six types of food substances, carbohydrates have the highest energy value.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "脂质的能量值最高（约 9 kcal/g）。"
+        },
+        {
+          "id": "12.4-tf-19",
+          "kind": "tf",
+          "num": 19,
+          "stem": "We should eat a large amount of lipids in order to gain more energy.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "脂质应适量，过多会引致肥胖。"
+        },
+        {
+          "id": "12.4-tf-20",
+          "kind": "tf",
+          "num": 20,
+          "stem": "The energy values of protein and carbohydrates are almost the same.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "蛋白质和碳水化合物都是约 4 kcal/g，能量值相近。"
+        },
+        {
+          "id": "12.4-tf-21",
+          "kind": "tf",
+          "num": 21,
+          "stem": "The energy value of carbohydrates is about twice that of lipids.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "脂质能量值约为碳水化合物的两倍，说反了。"
+        },
+        {
+          "id": "12.4-tf-22",
+          "kind": "tf",
+          "num": 22,
+          "stem": "Water does not provide us with energy.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "水不提供能量。"
+        },
+        {
+          "id": "12.4-tf-23",
+          "kind": "tf",
+          "num": 23,
+          "stem": "The daily energy requirement is the same for everyone.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "每日能量需求因人而异（年龄、性别、活动量）。"
+        },
+        {
+          "id": "12.4-tf-24",
+          "kind": "tf",
+          "num": 24,
+          "stem": "People of the same age require the same amount of energy.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "同龄人的能量需求也会因性别、体型、活动量而不同。"
+        },
+        {
+          "id": "12.4-tf-25",
+          "kind": "tf",
+          "num": 25,
+          "stem": "Teenagers usually require more energy than the elderly.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "青少年生长快、活动多，所需能量一般比长者多。"
+        },
+        {
+          "id": "12.4-tf-26",
+          "kind": "tf",
+          "num": 26,
+          "stem": "Gender affects the daily energy requirement for a person.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "性别会影响每日能量需求。"
+        },
+        {
+          "id": "12.4-tf-27",
+          "kind": "tf",
+          "num": 27,
+          "stem": "Boys and girls require the same amount of energy.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "男生一般比女生需要更多能量。"
+        },
+        {
+          "id": "12.4-tf-28",
+          "kind": "tf",
+          "num": 28,
+          "stem": "Pregnant women need extra energy to support the growth of the foetus.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "孕妇需要额外能量供胎儿生长。"
+        },
+        {
+          "id": "12.4-tf-29",
+          "kind": "tf",
+          "num": 29,
+          "stem": "Construction workers usually require more energy than office workers.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "建筑工人体力活动多，需要更多能量。"
+        },
+        {
+          "id": "12.4-tf-30",
+          "kind": "tf",
+          "num": 30,
+          "stem": "We do not consume energy during sleeping.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "睡眠时身体仍要消耗能量（呼吸、心跳、体温维持）。"
+        },
+        {
+          "id": "12.4-tf-31",
+          "kind": "tf",
+          "num": 31,
+          "stem": "If we take in more energy than we need, the excess energy will be stored in the body as proteins.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "多余能量会以脂肪形式储存，不是蛋白质。"
+        },
+        {
+          "id": "12.4-tf-32",
+          "kind": "tf",
+          "num": 32,
+          "stem": "Being obese increases the chance of high blood pressure.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "肥胖会增加高血压的风险。"
+        },
+        {
+          "id": "12.4-tf-33",
+          "kind": "tf",
+          "num": 33,
+          "stem": "Being underweight may lead to a weak immune system.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "体重过轻可能令免疫力下降。"
+        },
+        {
+          "id": "12.4-tf-34",
+          "kind": "tf",
+          "num": 34,
+          "stem": "Anorexia is an eating disorder. Anorexia patients refuse to eat for fear of gaining weight.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "厌食症（anorexia）是进食失调，患者因怕胖而拒绝进食。"
+        },
+        {
+          "id": "12.4-tf-35",
+          "kind": "tf",
+          "num": 35,
+          "stem": "Anorexia can be fatal.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "厌食症严重时可致命。"
+        },
+        {
+          "id": "12.4-tf-36",
+          "kind": "tf",
+          "num": 36,
+          "stem": "The Body Mass Index (BMI) is used to determine the body fat percentage of a person.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "BMI 用来评估体重是否适中，不能直接测出体脂百分比。"
+        },
+        {
+          "id": "12.4-tf-37",
+          "kind": "tf",
+          "num": 37,
+          "stem": "The Body Mass Index (BMI) is calculated as:\nBMI =",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "BMI = 体重(kg) ÷ 身高(m)²，题目公式错误。"
+        },
+        {
+          "id": "12.4-tf-38",
+          "kind": "tf",
+          "num": 38,
+          "stem": "In Hong Kong, an adult is obese if his/her Body Mass Index is above 23.0.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "explain": "香港成人 BMI ≥ 25 才算肥胖（23 属过重）。"
+        },
+        {
+          "id": "12.4-tf-39",
+          "kind": "tf",
+          "num": 39,
+          "stem": "In Hong Kong, an adult is underweight if his/her Body Mass Index is 18.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explain": "香港成人 BMI < 18.5 属过轻。"
+        }
+      ]
+    },
+    {
+      "key": "fill",
+      "label": "填空题",
+      "items": [
+        {
+          "id": "12.4-fill-40",
+          "kind": "fill",
+          "num": 40,
+          "stem": "A ________________________ is a triangle-shaped guideline that helps us plan a balanced diet.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "food pyramid"
+        },
+        {
+          "id": "12.4-fill-41",
+          "kind": "fill",
+          "num": 41,
+          "stem": "(1 mark each)\nA balanced diet should include the following six main types of food substances:\n(a)___________________________________\n(b)___________________________________\n(c)___________________________________\n(d)___________________________________\n(e)___________________________________\n(f)___________________________________",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "(a) Fat/oil, salt and sugar, (b) Dairy products, (c) Fish, meat, eggs and beans, (d) Vegetables, (e) Fruits, (f) Grains"
+        },
+        {
+          "id": "12.4-fill-42",
+          "kind": "fill",
+          "num": 42,
+          "stem": "(1 mark each)\nThe energy value of food is measured in (a)__________________ per gram (kJ/g) or (b)__________________ per gram (kcal/g).",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "(a) kilojoules, (b) kilocalories"
+        },
+        {
+          "id": "12.4-fill-43",
+          "kind": "fill",
+          "num": 43,
+          "stem": "The ________________________ of lipids is about twice as high as that of carbohydrates.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "energy value"
+        },
+        {
+          "id": "12.4-fill-44",
+          "kind": "fill",
+          "num": 44,
+          "stem": "(1 mark each)\nThe daily energy requirement of a person depends on (a)_________________, (b)__________________, (c)__________________ and (d)__________________.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "(a) age, (b) gender, (c) activity level, (d) occupation"
+        },
+        {
+          "id": "12.4-fill-45",
+          "kind": "fill",
+          "num": 45,
+          "stem": "(1 mark each)\nTo stay healthy, we need to balance the (a)______________________ we obtain from food and the (b)______________________ we use for activities.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "(a) energy input, (b) energy output"
+        },
+        {
+          "id": "12.4-fill-46",
+          "kind": "fill",
+          "num": 46,
+          "stem": "(1 mark each)\nA person becomes overweight when his/her (a)_________________ exceeds the normal level. A person is considered to be (b)__________________ if he/she is seriously overweight.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "(a) body mass, (b) obese"
+        },
+        {
+          "id": "12.4-fill-47",
+          "kind": "fill",
+          "num": 47,
+          "stem": "A person becomes __________________ if his/her body mass is below the normal level.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "underweight"
+        },
+        {
+          "id": "12.4-fill-48",
+          "kind": "fill",
+          "num": 48,
+          "stem": "People who suffer from ____________ may feel they are ‘too fat’ and may feel guilty about eating a normal amount of food.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "anorexia"
+        },
+        {
+          "id": "12.4-fill-49",
+          "kind": "fill",
+          "num": 49,
+          "stem": "The _____________________ (BMI) is used to determine whether a person’s body mass is within the normal range.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "Body Mass Index"
+        }
+      ]
+    },
+    {
+      "key": "matching",
+      "label": "配对题",
+      "items": [
+        {
+          "id": "12.4-matching-50",
+          "kind": "matching",
+          "num": 50,
+          "stem": "Match column A with column B by writing the corresponding letters a, b, etc. in the boxes below.",
+          "marks": 1,
+          "images": [],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.\tkilocalorie</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\tincludes the six main types of food substances in the right amounts and proportions</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.\tfood pyramid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\tbody mass lower than normal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.\tobese</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\tan eating disorder in which the patient refuses to eat</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.\tBody Mass Index (BMI)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\tbody mass extremely high</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5.\tbalanced diet</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\ta guideline for a balanced diet</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6.\tanorexia</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(f)\tcalculated from body mass (kg) divided by height² (m²).</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7.\tunderweight</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(g)\tthe unit of measurement of the energy value of food</span></td></tr></table></div>",
+          "reference": "1(g), 2(e), 3(d), 4(f), 5(a), 6(c), 7(b)"
+        }
+      ]
+    },
+    {
+      "key": "mc",
+      "label": "选择题",
+      "items": [
+        {
+          "id": "12.4-mc-51",
+          "kind": "mc",
+          "num": 51,
+          "stem": "Which of the following does not contain any energy value?",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "Carbohydrates",
+            "Lipids",
+            "Proteins",
+            "Water"
+          ],
+          "answer": 3,
+          "explain": "水不提供能量。"
+        },
+        {
+          "id": "12.4-mc-52",
+          "kind": "mc",
+          "num": 52,
+          "stem": "Which of the following food substances is/are NOT essential for a balanced diet?\n(1) Minerals\n(2) Colouring\n(3) Lipids\n(4)   Vitamins",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "(1) only",
+            "(2) only",
+            "(2) and (3) only",
+            "(2), (3) and (4) only"
+          ],
+          "answer": 1,
+          "explain": "只有 (2) 不是均衡饮食的必需成分。"
+        },
+        {
+          "id": "12.4-mc-53",
+          "kind": "mc",
+          "num": 53,
+          "stem": "Which of the following statements about a balanced diet is INCORRECT?\n(1) A balanced diet contains all the nutrients that we need.\n(2) A balanced diet is the same for different people.\n(3) A balanced diet should include the six main types of food substances in the same\namounts.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "(1) and (2)",
+            "(1) and (3)",
+            "(2) and (3)",
+            "(1), (2) and (3)"
+          ],
+          "answer": 2,
+          "explain": "(2) 和 (3) 的说法错误。"
+        },
+        {
+          "id": "12.4-mc-54",
+          "kind": "mc",
+          "num": 54,
+          "stem": "According to the food pyramid, in order to obtain the right amount of nutrients, we should",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "Eat most: Grains · Eat more: Fat, oil, salt and sugar · Eat moderately: Fruit and vegetables · Eat less: Fish, meat, eggs, beans and dairy products",
+            "Eat most: Fish, meat, eggs, beans and dairy products · Eat more: Grains · Eat moderately: Fat, oil, salt and sugar · Eat less: Fruit and vegetables",
+            "Eat most: Grains · Eat more: Fruit and vegetables · Eat moderately: Fish, meat, eggs, beans and dairy products · Eat less: Fat, oil, salt and sugar",
+            "Eat most: Fruit and vegetables · Eat more: Grains · Eat moderately: Fish, meat, eggs, beans and dairy products · Eat less: Fat, oil, salt and sugar"
+          ],
+          "answer": 2,
+          "explain": "按食物金字塔：多吃谷物蔬果、少吃油盐糖，C 正确。"
+        },
+        {
+          "id": "12.4-mc-55",
+          "kind": "mc",
+          "num": 55,
+          "stem": "The diagram below shows a food pyramid.",
+          "marks": 1,
+          "images": [
+            "data/bio12/img/12.4-mc-55-fig.png"
+          ],
+          "table": "",
+          "options": [
+            "P: Grains · Q: Fruit and vegetables · R: Fish, meat, eggs, beans and dairy products · S: Fat, oil, salt and sugar",
+            "P: Grains · Q: Fish, meat, eggs, beans and dairy products · R: Fruit and vegetables · S: Fat, oil, salt and sugar",
+            "P: Fat, oil, salt and sugar · Q: Fruit and vegetables · R: Fish, meat, eggs, beans and dairy products · S: Grains",
+            "P: Fat, oil, salt and sugar · Q: Fish, meat, eggs, beans and dairy products · R: Fruit and vegetables · S: Grains"
+          ],
+          "answer": 3,
+          "explain": "按金字塔各层比例判断，D 正确。"
+        },
+        {
+          "id": "12.4-mc-56",
+          "kind": "mc",
+          "num": 56,
+          "stem": "A balanced diet can be presented in the shape of a plate as shown below.",
+          "marks": 1,
+          "images": [
+            "data/bio12/img/12.4-mc-56-fig.png"
+          ],
+          "table": "",
+          "options": [
+            "(3): Vegetables · (2): Meat · (1): Grains",
+            "(3): Grains · (2): Vegetables · (1): Meat",
+            "(3): Meat · (2): Grains · (1): Vegetables",
+            "(3): Vegetables · (2): Grains · (1): Fat/oil, salt and sugar"
+          ],
+          "answer": 1,
+          "explain": "按「健康饮食餐盘」图，B 正确。"
+        },
+        {
+          "id": "12.4-mc-57",
+          "kind": "mc",
+          "num": 57,
+          "stem": "Apart from we should take the food substances in the right amounts and proportions, we should drink ________________________ glasses of fluids (e.g. water, milk, tea or soup) every day to get enough water.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "1 to 3",
+            "6 to 8",
+            "20 to 22",
+            "None of the above"
+          ],
+          "answer": 1,
+          "explain": "每天应喝约 6–8 杯流质。"
+        },
+        {
+          "id": "12.4-multi-58",
+          "kind": "multi",
+          "num": 58,
+          "stem": "Directions: Questions (a) and (b) refer to the diagrams below, which show four groups of food that make up a balanced diet.",
+          "parts": [
+            {
+              "label": "a",
+              "stem": "The foods shown in group 1 are all rich in",
+              "options": [
+                "carbohydrates.",
+                "iron.",
+                "calcium.",
+                "proteins."
+              ],
+              "answer": 3
+            },
+            {
+              "label": "b",
+              "stem": "Which food groups are the main sources of energy for the human body?",
+              "options": [
+                "Food groups 1 and 2 only",
+                "Food groups 2 and 3 only",
+                "Food groups 1, 2 and 3 only",
+                "Food groups 1, 2, 3 and 4"
+              ],
+              "answer": 2
+            }
+          ],
+          "images": [
+            "data/bio12/img/12.4-multi-58-fig.png"
+          ],
+          "table": "",
+          "marks": 2
+        },
+        {
+          "id": "12.4-mc-59",
+          "kind": "mc",
+          "num": 59,
+          "stem": "The table below shows the percentage by mass of carbohydrates, lipids and proteins in three common foods W, X and Y.",
+          "marks": 1,
+          "images": [],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>W</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>X</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Y</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Carbohydrates</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>88</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Lipids</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>14</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>82</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Proteins</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>19</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2</span></td></tr></table></div>",
+          "options": [
+            "W: Beef · X: Potato · Y: Butter",
+            "W: Potato · X: Beef · Y: Butter",
+            "W: Butter · X: Beef · Y: Potato",
+            "W: Potato · X: Butter · Y: Beef"
+          ],
+          "answer": 0,
+          "explain": "按表格计算各食物的能量值，A 正确。"
+        },
+        {
+          "id": "12.4-mc-60",
+          "kind": "mc",
+          "num": 60,
+          "stem": "Which of the following are the units of the energy value of food?\n(1) kJ\n(2) kcal\n(3) kJ/g\n(4) kcal/g",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "(1) and (2) only",
+            "(1) and (4) only",
+            "(2) and (3) only",
+            "(3) and (4) only"
+          ],
+          "answer": 3,
+          "explain": "能量单位：千卡（kcal）和千焦（kJ），(3)(4) 正确。"
+        },
+        {
+          "id": "12.4-mc-61",
+          "kind": "mc",
+          "num": 61,
+          "stem": "Which of the following groups of foods provides the greatest amount of energy?",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "Carbohydrates (g): 130 · Protein (g): 30 · Lipids (g): 20 · Water (g): 300",
+            "Carbohydrates (g): 138 · Protein (g): 30 · Lipids (g): 30 · Water (g): 100",
+            "Carbohydrates (g): 130 · Protein (g): 30 · Lipids (g): 38 · Water (g): 98",
+            "Carbohydrates (g): 130 · Protein (g): 30 · Lipids (g): 30 · Water (g): 78"
+          ],
+          "answer": 2,
+          "explain": "脂质含量最高的组合提供最多能量，C 正确。"
+        },
+        {
+          "id": "12.4-mc-62",
+          "kind": "mc",
+          "num": 62,
+          "stem": "Which of the following food substances has the highest energy value?",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "Carbohydrates",
+            "Lipids",
+            "Proteins",
+            "Minerals"
+          ],
+          "answer": 1,
+          "explain": "脂质的能量值最高（约 9 kcal/g）。"
+        },
+        {
+          "id": "12.4-mc-63",
+          "kind": "mc",
+          "num": 63,
+          "stem": "Which of the following food has the highest energy value?",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "Beef steak",
+            "Butter",
+            "Cheese",
+            "Rice"
+          ],
+          "answer": 1,
+          "explain": "牛油（butter）几乎全是脂肪，能量值最高。"
+        },
+        {
+          "id": "12.4-mc-64",
+          "kind": "mc",
+          "num": 64,
+          "stem": "Which of the following statements about the energy value of food is/are correct?\n(1) One gram of carbohydrates provides about 170 kJ of energy.\n(2) The energy value of proteins is about twice that of carbohydrates.\n(3) The energy value of lipids is about twice that of carbohydrates.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "(1) only",
+            "(2) only",
+            "(3) only",
+            "(2) and (3) only"
+          ],
+          "answer": 2,
+          "explain": "关于食物能量值的正确说法为 (3)。"
+        },
+        {
+          "id": "12.4-mc-65",
+          "kind": "mc",
+          "num": 65,
+          "stem": "The food label on the package of a fruit juice states that 100 cm3 of fruit juice contains 30 mg of vitamin C. The recommended daily requirement of vitamin C for a pregnant woman is 75 mg.",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "150 cm3",
+            "200 cm3",
+            "250 cm3",
+            "275 cm3"
+          ],
+          "answer": 2,
+          "explain": "按比例换算，250 cm³ 含 75 mg 维生素 C。"
+        },
+        {
+          "id": "12.4-mc-66",
+          "kind": "mc",
+          "num": 66,
+          "stem": "Which of the following factors affect the daily energy requirement of a person?\n(1) Age\n(2) Gender\n(3) Place of birth\n(4) Activity level and occupation",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "(1), (2) and (3) only",
+            "(1), (2) and (4) only",
+            "(2), (3) and (4) only",
+            "(1), (2), (3) and (4)"
+          ],
+          "answer": 1,
+          "explain": "影响每日能量需求的因素包括年龄、性别、活动量、体型等，(1)(2)(4)。"
+        },
+        {
+          "id": "12.4-mc-67",
+          "kind": "mc",
+          "num": 67,
+          "stem": "Which of the following people consume more energy daily?\n(1) The elderly\n(2) People living in cold places\n(3)   Women who breastfeed",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "(2) only",
+            "(1) and (2) only",
+            "(2) and (3) only",
+            "(1), (2) and (3)"
+          ],
+          "answer": 2,
+          "explain": "(2) 和 (3) 的人每日消耗能量较多。"
+        },
+        {
+          "id": "12.4-mc-68",
+          "kind": "mc",
+          "num": 68,
+          "stem": "Which of the following persons requires the highest amount of energy?",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "Pregnant woman",
+            "Male coal miner",
+            "Male factory worker",
+            "Male office worker"
+          ],
+          "answer": 1,
+          "explain": "男性煤矿工人体力劳动最重，能量需求最高。"
+        },
+        {
+          "id": "12.4-mc-69",
+          "kind": "mc",
+          "num": 69,
+          "stem": "Compared with a 20-year-old woman, which of the following is the correct daily energy and daily iron requirements of a 60-year-old woman?",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "Daily energy requirement: lower · Daily iron requirement: higher",
+            "Daily energy requirement: lower · Daily iron requirement: lower",
+            "Daily energy requirement: higher · Daily iron requirement: lower",
+            "Daily energy requirement: higher · Daily iron requirement: higher"
+          ],
+          "answer": 1,
+          "explain": "按表格比较每日能量和铁的需要，B 正确。"
+        },
+        {
+          "id": "12.4-multi-70",
+          "kind": "multi",
+          "num": 70,
+          "stem": "Directions: Questions (a) and (b) refer to the table below, which shows the energy requirement of men of different body mass when they perform different physical activities.",
+          "parts": [
+            {
+              "label": "a",
+              "stem": "Which of the following activities requires the most energy?",
+              "options": [
+                "Swimming",
+                "Jogging",
+                "Playing tennis",
+                "Running upstairs"
+              ],
+              "answer": 3
+            },
+            {
+              "label": "b",
+              "stem": "From the information in the table, we can draw a conclusion that as body mass increases, the amount of energy required",
+              "options": [
+                "for all activities increases.",
+                "for all activities decreases.",
+                "for swimming and running upstairs increases.",
+                "for jogging and playing tennis increases."
+              ],
+              "answer": 0
+            }
+          ],
+          "images": [],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Average energy requirement (kJ/min)</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Activity</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>60–69 kg</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>70–79 kg</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>80 kg or above</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Swimming</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>33</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>36</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>39</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Jogging</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>39</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>44</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>50</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Playing tennis</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>26</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>28</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>33</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Running upstairs</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>43</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>48</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>54</span></td></tr></table></div>",
+          "marks": 2
+        },
+        {
+          "id": "12.4-mc-71",
+          "kind": "mc",
+          "num": 71,
+          "stem": "Milk is an ideal food for babies because",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "milk is a cheap food.",
+            "milk provides all the necessary minerals.",
+            "milk provides all the necessary vitamins.",
+            "milk provides most of the nutrients for proper growth."
+          ],
+          "answer": 3,
+          "explain": "牛奶为婴儿提供大部分所需营养，但并非全部（如铁不足）。"
+        },
+        {
+          "id": "12.4-mc-72",
+          "kind": "mc",
+          "num": 72,
+          "stem": "If we take in more energy than we need, the energy will not be used up. The excess energy will be stored in the body as",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "carbohydrates.",
+            "fats.",
+            "proteins.",
+            "thermal energy."
+          ],
+          "answer": 1,
+          "explain": "多余能量以脂肪形式储存。"
+        },
+        {
+          "id": "12.4-mc-73",
+          "kind": "mc",
+          "num": 73,
+          "stem": "Which of the following diseases is NOT related to obesity?",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "Anaemia",
+            "Diabetes",
+            "Cardiovascular diseases",
+            "High blood pressure"
+          ],
+          "answer": 0,
+          "explain": "贫血与肥胖无关（多与缺铁有关）。"
+        },
+        {
+          "id": "12.4-mc-74",
+          "kind": "mc",
+          "num": 74,
+          "stem": "Which of the following diets are related to constipation and obesity?",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "Constipation: low dietary fibre · Obesity: high sugar",
+            "Constipation: high dietary fibre · Obesity: high protein",
+            "Constipation: low dietary fibre · Obesity: high protein",
+            "Constipation: high dietary fibre · Obesity: high sugar"
+          ],
+          "answer": 0,
+          "explain": "高脂低纤维的饮食与便秘和肥胖有关，A 正确。"
+        },
+        {
+          "id": "12.4-mc-75",
+          "kind": "mc",
+          "num": 75,
+          "stem": "Too much salt in the diet can lead to",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "high blood cholesterol.",
+            "high blood pressure.",
+            "diabetes.",
+            "constipation."
+          ],
+          "answer": 1,
+          "explain": "摄取过多盐会引致高血压。"
+        },
+        {
+          "id": "12.4-multi-76",
+          "kind": "multi",
+          "num": 76,
+          "stem": "Directions: Questions (a) and (b) refer to the diagram below, which shows part of the human alimentary canal.",
+          "parts": [
+            {
+              "label": "a",
+              "stem": "In which organ does the digestion of protein take place?",
+              "options": [
+                "Organ P",
+                "Organ Q",
+                "Organ R",
+                "Organ S"
+              ],
+              "answer": 0
+            },
+            {
+              "label": "b",
+              "stem": "Obese patients may consider having surgery to reduce the size of organ P. Which of the following would NOT be a consequence of this?",
+              "options": [
+                "Decrease in body mass",
+                "Deficiency diseases",
+                "Enzymes in organ P unable to function",
+                "Inability to eat a large amount of food at one time"
+              ],
+              "answer": 2
+            }
+          ],
+          "images": [
+            "data/bio12/img/12.4-multi-76-fig.png"
+          ],
+          "table": "",
+          "marks": 2
+        },
+        {
+          "id": "12.4-mc-77",
+          "kind": "mc",
+          "num": 77,
+          "stem": "Being underweight may lead to many health problems including\n(1) Poor growth\n(2) Weak muscles and bones\n(3) Weak immune system",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "(1) and (2) only",
+            "(1) and (3) only",
+            "(2) and (3) only",
+            "(1), (2) and (3)"
+          ],
+          "answer": 3,
+          "explain": "体重过轻会引致 (1)(2)(3) 全部问题。"
+        },
+        {
+          "id": "12.4-mc-78",
+          "kind": "mc",
+          "num": 78,
+          "stem": "An adult is 170 cm tall and weighs 70 kg. What is his body mass index (BMI)?",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "2.4",
+            "24.2",
+            "28.8",
+            "41.2"
+          ],
+          "answer": 1,
+          "explain": "BMI = 70 ÷ 1.7² ≈ 24.2。"
+        },
+        {
+          "id": "12.4-mc-79",
+          "kind": "mc",
+          "num": 79,
+          "stem": "Which of the following adults is/are said to be obese?\n(1) An adult with a BMI of 19.1\n(2) An adult with a BMI of 23.4\n(3) An adult with a BMI of 26.8",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "(3) only",
+            "(1) and (2) only",
+            "(2) and (3) only",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explain": "按 BMI ≥ 25 判断，只有 (3) 属肥胖。"
+        },
+        {
+          "id": "12.4-mc-80",
+          "kind": "mc",
+          "num": 80,
+          "stem": "Which of the following adults is/are said to be underweight?\n(1) An adult with a BMI of 16.9\n(2) An adult with a BMI of 19\n(3) An adult with a BMI of 24",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "(1) only",
+            "(1) and (2) only",
+            "(1), (2) and (3)",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explain": "按 BMI < 18.5 判断，只有 (1) 属过轻。"
+        },
+        {
+          "id": "12.4-mc-81",
+          "kind": "mc",
+          "num": 81,
+          "stem": "An adult is 1.65 m tall and weighs 55 kg. He is said to be",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "underweight.",
+            "normal.",
+            "overweight.",
+            "obese."
+          ],
+          "answer": 1,
+          "explain": "BMI = 55 ÷ 1.65² ≈ 20.2，属正常。"
+        },
+        {
+          "id": "12.4-mc-82",
+          "kind": "mc",
+          "num": 82,
+          "stem": "An adult is 160 cm tall and weighs 68 kg. He is said to be",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "underweight.",
+            "normal.",
+            "overweight.",
+            "obese."
+          ],
+          "answer": 3,
+          "explain": "BMI = 68 ÷ 1.6² ≈ 26.6，属肥胖。"
+        },
+        {
+          "id": "12.4-mc-83",
+          "kind": "mc",
+          "num": 83,
+          "stem": "An adult is 155 cm tall and weighs 42 kg. He is said to be",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "underweight.",
+            "normal.",
+            "overweight.",
+            "obese."
+          ],
+          "answer": 0,
+          "explain": "BMI = 42 ÷ 1.55² ≈ 17.5，属过轻。"
+        },
+        {
+          "id": "12.4-mc-84",
+          "kind": "mc",
+          "num": 84,
+          "stem": "According to the food pyramid, which of the following types of food should we eat the most?",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "options": [
+            "Grains",
+            "Dairy products",
+            "Fruits",
+            "Vegetables"
+          ],
+          "answer": 0,
+          "explain": "谷物在金字塔底层，应吃最多。"
+        }
+      ]
+    },
+    {
+      "key": "short",
+      "label": "短答题",
+      "items": [
+        {
+          "id": "12.4-short-85",
+          "kind": "short",
+          "num": 85,
+          "stem": "Which level of the food pyramid does each of the following foods belong to?\npears, sugars, spinach, butter, fish, milk, tomatoes, noodles, oatmeal\nA: __________________________________________________________\t(2 marks)\nB: __________________________________________________________\t(2 marks)\nC: __________________________________________________________\t(3 marks)\nD: __________________________________________________________\t(2 marks)",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "A: sugars, butter(2m)\nB: fish, milk(2m)\nC: spinach, pears, tomatoes(3m)\nD: noodles, oatmeal(2m)"
+        },
+        {
+          "id": "12.4-short-86",
+          "kind": "short",
+          "num": 86,
+          "stem": "The diagram below shows a typical lunch that Adrian has in a fast-food restaurant.\n(a)\tState THREE reasons why this is not a balanced diet.\t(3 marks)\n(b)\tState TWO health problems Adrian may suffer from if he frequently consumes these foods. \t(2 marks)",
+          "marks": 1,
+          "images": [
+            "data/bio12/img/12.4-q86-1.jpeg"
+          ],
+          "table": "",
+          "reference": "(a)Too high in carbohydrate/Too high in lipids/Too much sugar/Lack of dietary fibre/Lack of vitamin C(13m)\n(b)Constipation/scurvy/high blood pressure/coronary heart disease(2m)"
+        },
+        {
+          "id": "12.4-short-87",
+          "kind": "short",
+          "num": 87,
+          "stem": "(a)\tDietitians suggest that females should take in more iron after their puberty starts. Suggest a possible reason.\t(3 marks)\n(b)\tWrite ONE kind of food that is rich in iron.\t(1 mark)",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "(a)This is because after puberty starts, females will lose iron through their menstrual blood, and so they have to take in more iron to compensate for the loss.(3m)\n(b)Liver/beef/green vegetables (Or any other reasonable answers) (1m)"
+        },
+        {
+          "id": "12.4-short-88",
+          "kind": "short",
+          "num": 88,
+          "stem": "What is BMI? What can BMI show? \t(4 marks)",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "BMI is Body Mass Index. (1m)\n(1m)\nIt indicates whether a person is overweight, underweight or normal. (2m)"
+        },
+        {
+          "id": "12.4-short-89",
+          "kind": "short",
+          "num": 89,
+          "stem": "A new slimming drug ‘NewMe’ claims to contain substances that inhibit (抑制) the actions of amylase (starch-digesting enzyme) and lipase (lipid-digesting enzyme).\n(a)\tExplain how this product helps reduce body mass.\t(5 marks)\n(b)\tSuggest two possible side effects of long term use of this product.\t(2 marks)",
+          "marks": 1,
+          "images": [
+            "data/bio12/img/12.4-short-89-fig.png"
+          ],
+          "table": "",
+          "reference": "(a)Less starch can be digested into sugars.(1m)\nLess lipids can be digested into fatty acids and glycerol.(1m)\nTherefore, fewer nutrients will be absorbed.(1m)\nAs a result, the energy intake is less than the energy output.(1m)\nThe body uses stored fat to release energy and body mass is reduced.(1m)\n(b)The patient may become underweight.(1m)\nInsufficient nutrient intake may lead to deficiency diseases.(1m)\n(Or any other reasonable answers)"
+        },
+        {
+          "id": "12.4-short-90",
+          "kind": "short",
+          "num": 90,
+          "stem": "The table below shows the amount of different food substances in 25 g of potato chips.\n(a)\tCalculate the energy value of 25 g of potato chips. \t(2 marks)\n(Given: Energy value of carbohydrates is 17 kJ/g; that of lipids is 39 kJ/g; that of proteins is 18 kJ/g)\n(b)\tBriefly explain why potato chips are not a good snack between meals.\t(2 marks)",
+          "marks": 1,
+          "images": [],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Food substance</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Amount in 25 g of potato chips (g)</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Protein</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.3 g</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Lipid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>9.0 g</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Carbohydrates</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>13.7 g</span></td></tr></table></div>",
+          "reference": "(a)1.3  18 + 9  39 + 13.7  17 = 607.3 kJ(2m)\n(b)Potato chips have a high percentage of fat by mass. (1m)\nEating too much potato chips may lead to an increase in body mass. (1m)"
+        }
+      ]
+    },
+    {
+      "key": "long",
+      "label": "长答题",
+      "items": [
+        {
+          "id": "12.4-long-91",
+          "kind": "long",
+          "num": 91,
+          "stem": "Table 1 below shows the daily calcium requirement of humans of different ages:\nTable 1\nTable 2 below shows some information about the make-up of 100 g of different dairy products:\nTable 2\n(a)\tAt what age do males require the most calcium? \t(1 mark)\n(b)\tWhy do pregnant and breastfeeding women require more calcium? \t(2 marks)\n(c)\tHow many grams of whole milk would a 10 years old child have to drink to get his daily calcium requirement? \t(1 mark)\n(d)\tA pregnant woman wants to increase her intake of calcium, so she eats a lot of cheddar cheese everyday to meet her needs, is it a correct way to increase calcium intake? \t(2 marks)\n(e)\tWhy does skimmed milk have the lowest energy value out of all the dairy products in Table 2?\t(1 mark)",
+          "marks": 1,
+          "images": [],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Age</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Daily calcium requirement (mg)</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1–8 years</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>500</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>9–14 years</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>700</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>15–17 years</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>600</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18+ years</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>500</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>pregnant women</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1200</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>breastfeeding women</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1200</span></td></tr></table></div><div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Energy (kJ)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Protein (g)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Lipid (g)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Carbohydrate (g)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Calcium (mg)</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Whole milk</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>270</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.2</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>100</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Skimmed milk</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>140</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.4</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.1</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>105</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Semi-skimmed milk</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>200</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.4</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>102</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Yogurt</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>380</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.1</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18.0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>150</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Cheddar cheese</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1700</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>26.0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>34.0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>800</span></td></tr></table></div>",
+          "reference": "(a)9–14 years(1m)\n(b)They need to provide calcium for the teeth and bone formation in the developing foetus/baby. (2m)\n(c)700 g(1m)\n(d)Not correct. Since cheddar cheese is high in lipids and this increases the chance of getting heart diseases. (2m)\n(e)The lipid content of skimmed milk is the lowest. (1m)"
+        },
+        {
+          "id": "12.4-long-92",
+          "kind": "long",
+          "num": 92,
+          "stem": "The following table shows the daily requirements of energy and some nutrients in an adult female and in a breastfeeding mother of the same age.\n(a)\tExplain the differences between an adult female and a breastfeeding mother in their daily requirements of the following:\n(i)\tEnergy\t(2 marks)\n_____________________________________________________________\n_____________________________________________________________\n(ii)\tCalcium\t(2 marks)\n_____________________________________________________________\n_____________________________________________________________\n(b)\tGive ONE example of food that is rich in calcium.\t(1 mark)",
+          "marks": 1,
+          "images": [],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Energy or nutrient</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Daily requirement in adult female</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Daily requirement in breastfeeding mother</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Energy (kJ per kg body mass)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>145</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>185</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Protein (g per kg body mass)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.75</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0.93</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Vitamin A (µg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>600</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>950</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Vitamin D (µg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>10</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Calcium (mg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>700</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1250</span></td></tr></table></div>",
+          "reference": "(a)(i)A breastfeeding mother requires more energy as she needs energy to produce milk for the baby.(2m)\n(ii)A breastfeeding mother requires more calcium as she needs calcium in the milk for the growth of the bones and teeth of the baby.(2m)\n(b)Milk / dairy products / dark green vegetables / soy beans (Any one)(1m)"
+        },
+        {
+          "id": "12.4-long-93",
+          "kind": "long",
+          "num": 93,
+          "stem": "Recently, a menu consisting mainly of vegetable soup becomes popular. It claims to help burn body fat and thus reduce body mass by 7 pounds in 3 days. Many people who want to reduce body mass follow the menu.\n(a)\tWhat does the menu mainly consist of? \t(1 mark)\n(b)\t(i)\tWhat food substances does the food in (a) contain? \t(3 marks)\n(ii)\tState the kinds of food substances that the food in (a) does NOT contain and their functions.\t(6 marks)\n(c)\tBased on scientific knowledge, explain whether the menu obeys the principles of healthy eating. \t(4 marks)",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "(a)Vegetables(1m)\n(b)(i)Dietary fibre, vitamins, minerals(3m)\n(ii)Carbohydrates: supply energy (2m)\nProteins: Growth and repair of tissues (2m)\nLipids: Serve as energy reserves(2m)\n(c)No, the menu does not obey the principles of healthy eating. A healthy diet should include all the six kinds of food substances (carbohydrates, proteins, lipids, vitamins, minerals and dietary fibre) in correct proportion. Following this menu for a long time leads to malnutrition and damage to the body. (4m)"
+        },
+        {
+          "id": "12.4-long-94",
+          "kind": "long",
+          "num": 94,
+          "stem": "Recently, more and more people go to bed late at night because of their busy working or studying schedule. They give up their breakfast for a few more minutes of sleep in the morning. The body can use glycogen (糖原), a carbohydrate stored in the liver, and the fats stored in the body to supply the energy required by the body to a certain extent. However, the brain may work more slowly due to the lack of energy.\nAccording to research in Britain and Japan, students who do not eat breakfast have poorer memory and academic performance. Therefore, dietitians advise the public to eat a healthy breakfast every day.\n(a)\tHow does the body obtain energy when one does not eat breakfast? \t(2 marks)\n(b)\tWhat are the consequences of not eating breakfast? \t(2 marks)\n(c)\tWhat is a ‘healthy breakfast’? \t(1 mark)",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "(a)The body uses the glycogen stored in the liver and the fats stored in the body to supply the energy. (2m)\n(b)Students who do not eat breakfast have poorer memory and academic performance. (2m)\n(c)One that follows the principles of a food pyramid. (1m)"
+        },
+        {
+          "id": "12.4-long-95",
+          "kind": "long",
+          "num": 95,
+          "stem": "Hong Kong Dieticians Association Limited (香港營養師協會) investigated the nutritional values of 50 types of common fast food, analyzing their energy values and levels of lipids, sodium and dietary fibre.\nThe three kinds of most unhealthy food being tested are fried rice noodles with beef (乾炒牛河), fried E-fu noodles (乾燒伊麵), baked pork chop on rice (焗豬扒飯) while the three kinds of most healthy food are assorted seafood udon (雜錦海鮮烏冬), beef macaroni (鮮牛肉通心粉) and assorted sushi (雜錦壽司).\nThe chairperson of the Association reminds people that fatty, salty, sweet food and food rich in sauce contains very high energy values, also high lipid and sodium levels. Eating these kinds of food over a long period of time will lead to many health problems.\n(a)\tAccording to the passage, which factors determine whether a food is healthy or not? \t(3 marks)\n(b)\tWhat are the threats to the body if one eats high energy, fatty and high-sodium food over a long period of time? \t(3 marks)\n(c)\tGive THREE suggestions regarding healthy eating. \t(3 marks)",
+          "marks": 1,
+          "images": [],
+          "table": "",
+          "reference": "(a)Healthy foods contain lower energy values, less lipids and sodium but are rich in dietary fibre.(3m)\n(b)May cause overweight, high blood pressure, cardiovascular diseases and diabetes. (3m)\n(c)Any reasonable answers (3m)"
+        },
+        {
+          "id": "12.4-long-96",
+          "kind": "long",
+          "num": 96,
+          "stem": "Charles is a primary three student. He likes eating fast food very much. He is 1.2 m tall and has a body mass of 39 kg.\n(a)\tCalculate his BMI and show your calculation. \t(2 marks)\n(b)\tThe table below shows the body condition represented by different ranges of BMI.\nAccording to Charles’s BMI, what is his body condition?\t(1 mark)\n(c)\tExplain why doctor suggests Charles to avoid eating fast food. \t(4 marks)",
+          "marks": 1,
+          "images": [
+            "data/bio12/img/12.4-long-96-fig.png"
+          ],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Body condition</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&lt;18.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Underweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18.5–22.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Normal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>23.0–24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Overweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&gt;24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Obese</span></td></tr></table></div>",
+          "reference": "(a)BMI =  = 27(2m)\n(b)Charles is obese. (1m)\n(c)Fast food has a high lipid levels and a high energy value. Therefore, if Charles continues to eat fast food, he will further put on weight, and will have a high risk of getting stroke, cardiovascular diseases, high blood pressure and diabetes. (4m)"
+        },
+        {
+          "id": "12.4-long-97",
+          "kind": "long",
+          "num": 97,
+          "stem": "Obesity is a common problem in the developed countries. We can find out whether a person is obese by using the BMI (body mass index) formula as shown below.\nThe table below shows the body condition of adults at different BMI ranges.\nThe diagram below gives information about the body mass and height of three people, P, Q and R.\n(a)\tUse the information above to complete the following table.\t(3 marks)\n(b)\tExercise increases muscle and reduces body fat of a person. Muscle is denser than fat. Compare the BMI of an athlete and a non athlete of the same size.\t(1 mark)\n(c)\tWith reference to your answer in (b), explain why BMI is not recommended for use in estimating body fat of a person. \t(3 marks)",
+          "marks": 1,
+          "images": [
+            "data/bio12/img/12.4-long-97-fig.png"
+          ],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Body condition</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&lt;18.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Underweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18.5–22.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Normal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>23.0–24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Overweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&gt;24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Obese</span></td></tr></table></div><div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Person</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Body condition</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>P</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Q</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>R</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td></tr></table></div>",
+          "reference": "(a)(3m)\nPerson\nBMI value\nBody condition\nP\n22.5\nNormal\nQ\n30.3\nObese\nR\n18.1\nUnderweight\n(b)The BMI of the athlete is higher. (1m)\n(c)BMI does not distinguish among body fat, muscle mass, or bone. This is especially true in trained athletes who have more muscle and less body fat than less trained individuals. (3m)"
+        },
+        {
+          "id": "12.4-long-98",
+          "kind": "long",
+          "num": 98,
+          "stem": "Below shows a menu that Kitty, a 14-year-old girl, downloaded from the Internet:\n(a)\t(i)\tWhat food substance is this menu rich in? What is the function of this food substance in our body? \t(3 marks)\n(ii)\tDo you think that following this menu can help Kitty reduce her body mass?\n(3 marks)\n(iii)\tList TWO side effects if Kitty following this menu for a long time.\t(2 marks)\n(b)\tKitty is now 1.59 m tall with a weight of 52 kg.\n(i)\tHow can you assess if she is overweight? \t(3 marks)\n(ii)\tDo you think it is wise for her to follow the menu? \t(3 marks)\n(iii)\tBesides going on a diet, can you suggest a more healthy and safe way to keep fit? \t(1 mark)",
+          "marks": 1,
+          "images": [],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Vegetable Soup Diet  LOSE 15 lbs in A WEEK!! Ingredients: 2 cabbages, 4 green peppers, 4 tomatoes, 1 onion, 1 celery Procedure: Cut all the vegetables into small pieces and boil them in a pot of water for 20 minutes. May serve with salt and pepper. Instructions: Eat the vegetables soup 3 times a day for 7 days. Eat at least 2 fruits e.g. apple and orange per day. Drink more water during the diet.</span></td></tr></table></div>",
+          "reference": "(a)(i)This menu is rich in dietary fibre. Dietary fibre can stimulate peristalsis of our alimentary canal and hence prevents us from constipation and colorectal cancer. (3m)\n(ii)Yes. Food substances that provide energy, e.g. carbohydrates and fats, are lacking in this menu, and dietary fibre provides no energy value. Hence, lipids stored in the body will be used to release energy for daily activities, and this can help Kitty reduce her body mass.(3m)\n(iii)Low blood sugar level. The person will feel tired and faint easily(1m)\nNot enough protein is provided in the menu. Growth and repair of the body are affected and muscle weakness may occur.(1m)\n(b)(i)Kitty’s BMI =  = 20.6\nAs her BMI is within the normal range, she is not overweight at all.(3m)\n(ii)No. As she is experiencing puberty, she needs a large amount of proteins and carbohydrates for her rapid body growth. But this menu fails to provide her with sufficient amount of nutrition.(3m)\n(iii)Doing regular exercise to burn excess fat.(1m)"
+        },
+        {
+          "id": "12.4-long-99",
+          "kind": "long",
+          "num": 99,
+          "stem": "The table below shows some information about Justin and Barry.\n(a)\tCalculate the BMI of Justin and Barry respectively. Show your calculations.\n(4 marks)\n(b)\tThe table below shows the body condition represented by different ranges of BMI. What are Justin’s and Barry’s body condition? \t(2 marks)\n(c)\tWhich of them does not have a good eating habit? Explain briefly. \t(3 marks)\n(d)\tThe lipid level in Justin’s blood is found to be higher than normal. What health problems may this lead to? Name TWO examples. \t(2 marks)\n(e)\tJustin has a smoking habit. What diseases do you think may be caused by this habit? \t(2 marks)",
+          "marks": 1,
+          "images": [],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Justin</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Barry</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Weight (kg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>82</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>61</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Height (m)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.8</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.65</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Eating habit</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Usually have fried bacon, sausage or beef noodles for breakfast. Often go to fast food restaurants.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Usually have bread and milk for breakfast. Seldom go to restaurants. Do not like eating fast food or dim sum.</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Smoking habit</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Yes</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>No</span></td></tr></table></div><div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Body condition</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&lt;18.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Underweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18.5–22.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Normal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>23.0–24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Overweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&gt;24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Obese</span></td></tr></table></div>",
+          "reference": "(a)Justin’s BMI =  = 25.3(2m)\nBarry’s BMI =  = 22.4(2m)\n(b)Justin is obese and Barry’s body mass is normal. (2m)\n(c)Justin. This is because the lipid content of the breakfast he usually eats is rather high. Also, he often goes to fast food restaurants. Fast food usually has a high lipid content and eating too much is bad for health.(3m)\n(d)High blood pressure, coronary heart disease, stroke (any two) (2m)\n(e)Lung cancer and heart disease(2m)"
+        },
+        {
+          "id": "12.4-long-100",
+          "kind": "long",
+          "num": 100,
+          "stem": "The graph below shows the change in body mass of Mr. Wong during the year of 2017.\n(a)\tWhat was Mr. Wong’s body mass at the beginning of 2017? \t(1 mark)\n(b)\tMr. Wong is 1.7 m tall. Calculate his BMI at the beginning of 2017. \t(2 marks)\n(c)\tThe table below shows the body condition of adults at different BMI ranges.\nWhat was Mr. Wong’s body condition at the beginning of 2017? \t(1 mark)\n(d)\tIn March, Mr. Wong’s doctor suggested that he should reduce his body mass. He began to go on diet on 1st March and reduced the amount of certain foods in his diet.\n(i)\tHow much body mass had he lost by the beginning of June? \t(1 mark)\n(ii)\tIf you were the doctor, which TWO types of food would you suggest Mr. Wong to eat less? \t(2 marks)",
+          "marks": 1,
+          "images": [
+            "data/bio12/img/12.4-q100-1.jpeg"
+          ],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Body condition</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>&lt;18.5 18.5–22.9 23.0–24.9 &gt;24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Underweight Normal Overweight Obese</span></td></tr></table></div>",
+          "reference": "(a)87 kg(1m)\n(b)BMI =  = 30.1(2m)\n(c)Obese(1m)\n(d)(i)12 kg(1m)\n(ii)Food rich in lipids and food rich in carbohydrates(2m)\n##"
+        },
+        {
+          "id": "12.4-long-101",
+          "kind": "long",
+          "num": 101,
+          "stem": "The body mass index (BMI) is calculated using the following formula.\nA young woman has a body mass of 70 kg and is 160 cm tall.\n(a)\tUse the formula above to calculate her BMI. Show your working and express the answer to the nearest one decimal place.\t(2 marks)\n(b)\tUse the above table to identify her BMI category.\t(1 mark)\n(c)\tSuggest TWO ways to improve her health.\t(2 marks)",
+          "marks": 1,
+          "images": [],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Category</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Below 18.5</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Underweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>18.5-22.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Normal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>23.0-24.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Overweight</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Over 25.0</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Obese</span></td></tr></table></div>",
+          "reference": "(a)BMI =  = 27.3(2m)\n(b)Obese(1m)\n(c)Consume a diet with less fat and more vegetables.\nDo more exercise.\n(Or any other reasonable answers)(2m)"
+        },
+        {
+          "id": "12.4-long-102",
+          "kind": "long",
+          "num": 102,
+          "stem": "Amy collected data about four obese patients who attended four different weight loss clinics (I, II, III and IV). Her results are shown in the table below.\n(a)\tComplete the above table.\t(4 marks)\n(b)\tAmy wants to find out which clinic is the most effective at helping their patients lose weight. Suggest how she can do this using the data from the table.\t(3 marks)\n(c)\tSuggest and explain TWO ways to help obese patients lose weight.\t(4 marks)",
+          "marks": 1,
+          "images": [],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Clinic</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Patient</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Height (m)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Initial body mass (kg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Initial BMI</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Final body mass (kg)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Final BMI</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>I</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>P</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.74</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>92</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>82</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>27.1</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>II</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Q</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.68</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>98</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>34.7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>32.1</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>III</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>R</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.81</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>31.8</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>97</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>29.6</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>IV</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>S</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>121</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>33.9</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>113</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>31.6</span></td></tr></table></div>",
+          "reference": "(a)(4m)\nClinic\nPatient\nHeight\n(m)\nInitial body mass (kg)\nInitial\nBMI\nFinal\nbody mass (kg)\nFinal\nBMI\nI\nP\n1.74\n92\n(i) 30.4\n82\n27.1\nII\nQ\n1.68\n98\n34.7\n(ii) 91\n32.1\nIII\nR\n1.81\n(iii) 104\n31.8\n97\n29.6\nIV\nS\n(iv) 1.89\n121\n33.9\n113\n31.6\n(b)Calculate the percentage decrease in body mass/BMI of each patient.\nThen compare the percentage decrease in body mass/BMI between the different patients.\nShe should also collect data from more patients in each clinic (i.e. increase sample size).(3m)\n(c)Eat less fat and carbohydrates.\nDo more exercise.\nAs a result, the energy intake will be less than the energy output.\nThe body uses stored fat to release energy and body mass will be reduced.(4m)"
+        },
+        {
+          "id": "12.4-long-103",
+          "kind": "long",
+          "num": 103,
+          "stem": "Some different kinds of foods are shown below.\n(a)\tIn which layer of the food pyramid should each kind of food be put? Write the number in the box next to the food.\t(8 marks)\n(b)\t(i)\tFood in which layer should we eat the most?\t(1 mark)\n(ii)\tWhich food substance do these foods mainly contain?\t(1 mark)\n(iii)\tName THREE parts of the digestive system in which this food substance is digested. \t(3 marks)\n(c)\tWhat would happen to our bodies if we do not take in enough food in layer 2? Explain your answer.\t(4 marks)\n(d)\t(i)\tFood in which layer should we eat the least?  \t(1 mark)\n(ii)\tName ONE health problem that we may suffer from if we eat too much food in this layer.   \t(1 mark)",
+          "marks": 1,
+          "images": [],
+          "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(i) Milk</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(ii) Ice cream</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c0-0.png\" style=\"max-width:100%;height:auto\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c1-0.jpeg\" style=\"max-width:100%;height:auto\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(iii) Meat</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(iv) Vegetables</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c0-0.png\" style=\"max-width:100%;height:auto\"> <img src=\"data/bio12/img/12.4-q103-t1-c0-1.png\" style=\"max-width:100%;height:auto\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c1-0.png\" style=\"max-width:100%;height:auto\"> <img src=\"data/bio12/img/12.4-q103-t1-c1-1.png\" style=\"max-width:100%;height:auto\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(v) Bread and pasta</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(vi) Cake</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c0-0.png\" style=\"max-width:100%;height:auto\"> <img src=\"data/bio12/img/12.4-q103-t1-c0-1.png\" style=\"max-width:100%;height:auto\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c1-0.png\" style=\"max-width:100%;height:auto\"></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(vii) Cheese</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(viii) Fruits</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c0-0.png\" style=\"max-width:100%;height:auto\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><img src=\"data/bio12/img/12.4-q103-t1-c1-0.png\" style=\"max-width:100%;height:auto\"></td></tr></table></div>",
+          "reference": "(a)(i)milk: 3(1m)\n(ii)ice cream: 4(1m)\n(iii)meat: 3(1m)\n(iv)vegetables: 2(1m)\n(v)bread and pasta: 1(1m)\n(vi)cake: 4(1m)\n(vii)cheese: 3(1m)\n(viii)fruits: 2(1m)\n(b)(i)1(1m)\n(ii)Starch / carbohydrates(1m)\n(iii)Mouth cavity, pancreas, small intestine(1m×3)\n(c)We may suffer from constipation.(1m)\nFruits and vegetables contain a lot of dietary fibre, (1m)\nwhich adds bulk to food and stimulates peristalsis of the intestines. (1m)\nIt also holds water which keeps faeces soft so that they can be passed out of the body easily.(1m)\n(d)(i)4(1m)\n(ii)Diabetes / cardiovascular diseases / obese(1m)"
+        }
+      ]
+    }
+  ]
+}
