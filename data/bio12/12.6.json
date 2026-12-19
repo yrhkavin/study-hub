@@ -95,7 +95,8 @@
           "marks": 1,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.\tstarch</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\tcolour of DCPIP solution changes from blue to colourless</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.\tproteins</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\tmay lead to deficiency diseases and anorexia</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.\tvitamin C</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\tmade up of 20 different amino acids.</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.\tvaccine</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\tinvolves the use of living organisms to make useful products</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5.\tlipids</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\tcan be produced using genetically modified bacteria</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6.\tbody mass increases</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(f)\tmay lead to obesity, high blood pressure, cardiovascular diseases and diabetes</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7.\tbody mass decreases</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(g)\tmade up of many molecules of glucose</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>8.\tbiotechnology</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(h)\tcause cardiovascular disease if they accumulate in blood vessels</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>9.\thuman insulin</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(i)\tcontains weakened or dead pathogens that do not cause disease</span></td></tr></table></div>",
-          "reference": "1(g), 2(c), 3(a), 4(i), 5(h), 6(f), 7(b), 8(d), 9(e)"
+          "reference": "1(g), 2(c), 3(a), 4(i), 5(h), 6(f), 7(b), 8(d), 9(e)",
+          "explain": "配对结果：1. starch → (g) made up of many molecules of glucose；2. proteins → (c) made up of 20 different amino acids.；3. vitamin C → (a) colour of DCPIP solution changes from blue to colourless；4. vaccine → (i) contains weakened or dead pathogens that do not cause disease；5. lipids → (h) cause cardiovascular disease if they accumulate in blood vessels；6. body mass increases → (f) may lead to obesity, high blood pressure, cardiovascular diseases and diabetes；7. body mass decreases → (b) may lead to deficiency diseases and anorexia；8. biotechnology → (d) involves the use of living organisms to make useful products；9. human insulin → (e) can be produced using genetically modified bacteria。"
         }
       ]
     },
@@ -241,7 +242,8 @@
                 "Family history",
                 "Age"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "HPV 感染与子宫颈癌有关，并非乳癌的危险因素。"
             },
             {
               "label": "b",
@@ -252,7 +254,8 @@
                 "(2) and (3) only",
                 "(2) and (4) only"
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "基因筛查需要 (1) 抽取血液样本，再 (3) 检测异常基因。"
             }
           ],
           "images": [
