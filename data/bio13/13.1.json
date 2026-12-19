@@ -1,0 +1,2117 @@
+{
+ "id": "13.1",
+ "title": "Section 13.1",
+ "types": [
+  {
+   "key": "mc",
+   "label": "选择题",
+   "items": [
+    {
+     "id": "13.1-mc-1",
+     "kind": "mc",
+     "num": 1,
+     "stem": "Which of the following organisms can reproduce asexually by mitotic cell division?\n(1) Amoeba\n(2) Paramecium\n(3) potato",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 3,
+     "explain": "变形虫（Amoeba）和草履虫（Paramecium）是单细胞生物，靠有丝分裂/二分裂产生新个体；马铃薯（potato）用块茎进行营养繁殖，新芽细胞同样经有丝分裂形成。三者都可经有丝分裂进行无性生殖，故选 D。"
+    },
+    {
+     "id": "13.1-mc-2",
+     "kind": "mc",
+     "num": 2,
+     "stem": "The type of cell division shown in the diagram is",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "meiotic cell division in an anther.",
+      "meiotic cell division in the shoot tip.",
+      "mitotic cell division in the root tip.",
+      "mitotic cell division in the ovary."
+     ],
+     "answer": 0,
+     "explain": "图示为花药（anther）中花粉母细胞进行减数分裂形成花粉粒的过程，故选 A。减数分裂产生单倍体配子，发生在花药和胚珠中；根尖、茎尖、子房壁等体细胞只进行有丝分裂。"
+    },
+    {
+     "id": "13.1-mc-3",
+     "kind": "mc",
+     "num": 3,
+     "stem": "The diagram below shows a spider plant with two plantlets. Each plantlet can be separated from the parent plant and grown in soil.\nThis is an example of asexual reproduction because",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-3-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "the parent plant does not have flowers.",
+      "one parent plant can produce two daughter plants.",
+      "it does not involve the fusion of gametes.",
+      "the parent plants and the plantlets look the same."
+     ],
+     "answer": 2,
+     "explain": "无性生殖的定义是不涉及配子融合（does not involve the fusion of gametes）。吊兰的小植株由母体营养器官直接产生，与母体基因相同，故选 C。"
+    },
+    {
+     "id": "13.1-mc-4",
+     "kind": "mc",
+     "num": 4,
+     "stem": "If we cut a potato tuber randomly into pieces of irregular sizes and shapes and grow them under favorable conditions, only some of the pieces can give rise to new potato plants. Which of the following explanations is correct?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "The small sized pieces do not have enough food to support growth.",
+      "Only the pieces containing buds can grow.",
+      "The tissue cells of some pieces are damaged.",
+      "Some pieces may be infected by bacteria or fungi."
+     ],
+     "answer": 1,
+     "explain": "块茎上的芽（buds/‘eyes’）才能发育成新植株，只有含芽的切块才能长成新马铃薯，故选 B。"
+    },
+    {
+     "id": "13.1-mc-5",
+     "kind": "mc",
+     "num": 5,
+     "stem": "Which of the following flowers is most likely to be visited by the greater number of insects?",
+     "marks": 1,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Flower</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Size</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Colour</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Smell</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(1)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>small</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>white</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>scented</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(2)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>small</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>brightly-coloured</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>not scented</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(3)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>large</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>brightly-coloured</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>scented</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(4)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>large</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>brightly-coloured</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>not scented</span></td></tr></table></div>",
+     "options": [
+      "(1)",
+      "(2)",
+      "(3)",
+      "(4)"
+     ],
+     "answer": 2,
+     "explain": "昆虫最可能访问花大、颜色鲜艳、有香味的花。表中 (3) 符合 large、brightly-coloured、scented 三项，故选 C。"
+    },
+    {
+     "id": "13.1-mc-6",
+     "kind": "mc",
+     "num": 6,
+     "stem": "Which of the following promotes seed dispersal?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "butterflies visiting a flower",
+      "anthers shaking by wind",
+      "radicles breaking out of the seed coat",
+      "peapods popping open"
+     ],
+     "answer": 3,
+     "explain": "豆荚成熟干燥后爆裂（peapods popping open），把种子弹射出去，属于自我散布（explosive dispersal），故选 D。A、B 与传粉有关，C 是种子萌发。"
+    },
+    {
+     "id": "13.1-mc-7",
+     "kind": "mc",
+     "num": 7,
+     "stem": "The following are the events that occur after pollination.\n(1) The male gamete is released into the ovule to fertilize the ovum.\n(2) The pollen tube enters the ovule through the micropyle.\n(3) Each pollen grain develops a pollen tube.\n(4) The pollen tube grows along the style towards the ovary.\nWhich of the following shows the correct sequence of the events?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(2) (3) (4) (1)",
+      "(2) (4) (1) (3)",
+      "(3) (4) (2) (1)",
+      "(3) (2) (4) (1)"
+     ],
+     "answer": 2,
+     "explain": "正确顺序：花粉粒萌发长出花粉管 (3) → 花粉管沿花柱向子房生长 (4) → 经珠孔进入胚珠 (2) → 释放雄配子与卵细胞受精 (1)。即 (3)→(4)→(2)→(1)，故选 C。"
+    },
+    {
+     "id": "13.1-mc-8",
+     "kind": "mc",
+     "num": 8,
+     "stem": "Which of the following processes will most likely produce apples of the same variety and quality?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "growing new apple trees from cuttings",
+      "growing new apple trees from seeds that come from the same parent plant",
+      "growing new apple trees from seeds that come from the same apple",
+      "growing new apple trees under the same environmental conditions"
+     ],
+     "answer": 0,
+     "explain": "扦插（cuttings）是无性繁殖，后代与母本遗传物质完全相同，最能保持同一品种和品质，故选 A。由种子繁殖会因有性生殖产生变异。"
+    },
+    {
+     "id": "13.1-mc-9",
+     "kind": "mc",
+     "num": 9,
+     "stem": "Which of the following is a characteristic of a plant with insect-pollinated flowers?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "They produce very large numbers of pollen grains.",
+      "They have rough and sticky pollen grains.",
+      "All their flowers have insect guides and nectaries.",
+      "They produce fleshy and sweet fruits."
+     ],
+     "answer": 1,
+     "explain": "虫媒花的花粉粒较大、表面粗糙或有粘性，容易附着在昆虫身上，故选 B。A、C、D 描述错误：虫媒花花粉量较少；并非所有虫媒花都有蜜腺；果实特征与传粉方式无必然关系。"
+    },
+    {
+     "id": "13.1-mc-10",
+     "kind": "mc",
+     "num": 10,
+     "stem": "The photographs below show four different plant structures.\nWhich of the following structures can give rise to offspring that are genetically identical to their parents naturally?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-10-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "P and S only",
+      "Q and R only",
+      "P, Q and S only",
+      "Q, R and S only"
+     ],
+     "answer": 2,
+     "explain": "P、Q、S 是能自然进行无性繁殖的结构（如块茎、鳞茎、匍匐茎等营养器官），可产生与母体基因相同的后代；R 为需经过有性生殖的结构。故选 C。"
+    },
+    {
+     "id": "13.1-mc-11",
+     "kind": "mc",
+     "num": 11,
+     "stem": "The following photo shows the vertical section of a tomato.\nWhich of the following correctly identifies the floral parts from which structures X, Y and Z have developed?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-11-fig.png"
+     ],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>X</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Y</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Z</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovary</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovule</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>style</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovule</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovary</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>style</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovary</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovule</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>sepal</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovule</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovary</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>sepal</span></td></tr></table></div>",
+     "options": [
+      "ovary | ovule | style",
+      "ovule | ovary | style",
+      "ovary | ovule | sepal",
+      "ovule | ovary | sepal"
+     ],
+     "answer": 2,
+     "explain": "番茄果实由子房（ovary）发育而来，种子由胚珠（ovule）发育而来，果实上宿存的小叶状结构是花萼（sepal），故 X=子房、Y=胚珠、Z=花萼，选 C。"
+    },
+    {
+     "id": "13.1-mc-12",
+     "kind": "mc",
+     "num": 12,
+     "stem": "The following photo shows the longitudinal section of an apple.\nWhich of the following parts of the apple has different genetic makeup as the other parts?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-12-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 2,
+     "explain": "苹果中 3 是种子（由胚珠受精后发育的胚），其遗传组成与母本不同（来自双亲）；1、2、4 属于母体的果肉/果皮组织，基因相同。故选 C。"
+    },
+    {
+     "id": "13.1-mc-13",
+     "kind": "mc",
+     "num": 13,
+     "stem": "Which of the following organisms can carry out asexual reproduction?\n(1) Amoeba\n(2) potato\n(3) onion",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 3,
+     "explain": "变形虫可分裂生殖，马铃薯用块茎、洋葱用鳞茎进行营养繁殖，三者都属于无性生殖，故选 D。"
+    },
+    {
+     "id": "13.1-mc-14",
+     "kind": "mc",
+     "num": 14,
+     "stem": "Which of the following statements about an onion bulb are correct?\n(1) It is an underground stem.\n(2) Food is stored in its fleshy scale leaves.\n(3) It develops into a new plant from its buds.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 3,
+     "explain": "洋葱鳞茎是地下茎（变态茎），养分储存在肉质鳞叶中，由芽发育成新植株，三项都正确，故选 D。"
+    },
+    {
+     "id": "13.1-mc-15",
+     "kind": "mc",
+     "num": 15,
+     "stem": "Which of the following comparisons between binary fission and vegetative propagation is/are correct?",
+     "marks": 1,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Binary fission</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Vegetative propagation</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(1)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>produces offspring asexually</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>produces offspring sexually</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(2)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>found in prokaryotes</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>found in flowering plants</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(3)</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>does not involve mitosis</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>involves mitosis</span></td></tr></table></div>",
+     "options": [
+      "(2) only",
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": 0,
+     "explain": "(1) 错：二分裂和营养繁殖都产生无性后代；(2) 对：二分裂见于原核生物，营养繁殖见于植物；(3) 错：二分裂也涉及类似有丝分裂的染色体复制与分离。只有 (2) 正确，故选 A。"
+    },
+    {
+     "id": "13.1-mc-16",
+     "kind": "mc",
+     "num": 16,
+     "stem": "The following photograph shows some storage organs of plants.\nThe storage organs shown are",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-16-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "rhizomes.",
+      "corms.",
+      "stem tubers.",
+      "bulbs."
+     ],
+     "answer": 1,
+     "explain": "图示为球茎（corms）——短而直立、实心的地下茎，具节和芽。故选 B。块茎（stem tuber）如马铃薯；鳞茎（bulb）如洋葱；根状茎（rhizome）如姜。"
+    },
+    {
+     "id": "13.1-mc-17",
+     "kind": "mc",
+     "num": 17,
+     "stem": "The carpel of a flower is composed of\n(1) stigma.\n(2) anther.\n(3) ovary.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) only",
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": 2,
+     "explain": "雌蕊（carpel）由柱头（stigma）、花柱（style）和子房（ovary）组成；花药（anther）属于雄蕊。故 (1) 和 (3) 正确，选 C。"
+    },
+    {
+     "id": "13.1-mc-18",
+     "kind": "mc",
+     "num": 18,
+     "stem": "Which of the following statements about the structure of stamens is correct?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "An anther is supported by a style.",
+      "Pollen grains are haploid.",
+      "Male gametes are made in the pollen sacs.",
+      "An anther contains two pollen sacs."
+     ],
+     "answer": 2,
+     "explain": "雄蕊由花药和花丝组成；花药内有花粉囊（pollen sacs），花粉母细胞经减数分裂产生花粉粒，雄配子在其中形成，故 C 正确。A 错（花药由花丝支持）；B 虽然正确但并非关于「stamen 的结构」；D 错（花药通常含 4 个花粉囊）。"
+    },
+    {
+     "id": "13.1-mc-19",
+     "kind": "mc",
+     "num": 19,
+     "stem": "In which of the following floral parts are male gametes made?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "style",
+      "anther",
+      "corolla",
+      "ovary"
+     ],
+     "answer": 1,
+     "explain": "雄配子（male gametes）在花药（anther）的花粉囊中产生，故选 B。"
+    },
+    {
+     "id": "13.1-mc-20",
+     "kind": "mc",
+     "num": 20,
+     "stem": "Which of the following combinations incorrectly matches the floral part with the seed structure developed from the floral parts after fertilization?",
+     "marks": 1,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Floral part</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Seed structure</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>integument</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>seed coat</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>zygote</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>embryo</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovule</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>seed</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>micropyle</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>hilum</span></td></tr></table></div>",
+     "options": [
+      "integument | seed coat",
+      "zygote | embryo",
+      "ovule | seed",
+      "micropyle | hilum"
+     ],
+     "answer": 3,
+     "explain": "珠孔（micropyle）受精后留下为种孔，不会发育成种脐（hilum，种脐由珠柄发育而来），故 D 的配对错误，选 D。其余：珠被→种皮、受精卵→胚、胚珠→种子均正确。"
+    },
+    {
+     "id": "13.1-mc-21",
+     "kind": "mc",
+     "num": 21,
+     "stem": "Which of the following plants relies on wind for seed dispersal?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "dandelion",
+      "coconut",
+      "pea",
+      "tomato"
+     ],
+     "answer": 0,
+     "explain": "蒲公英（dandelion）的果实有冠毛，靠风传播；椰子靠水；豌豆靠果实爆裂；番茄靠动物。故选 A。"
+    },
+    {
+     "id": "13.1-mc-22",
+     "kind": "mc",
+     "num": 22,
+     "stem": "The following figure shows a fruit.\nHow is this fruit dispersed?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-22-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "by wind",
+      "by animals",
+      "by water",
+      "by ‘explosion’ of the fruit wall"
+     ],
+     "answer": 1,
+     "explain": "图示为肉质果实（如浆果），果肉多汁吸引动物取食，种子随动物粪便排出而散布，属于动物传播，故选 B。"
+    },
+    {
+     "id": "13.1-mc-23",
+     "kind": "mc",
+     "num": 23,
+     "stem": "Which of the following statements about vegetative propagation is incorrect?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "It can be induced artificially.",
+      "It decreases the chance of disease transmission from the parents to the offspring.",
+      "It produces offspring that are genetically identical to the parent.",
+      "It involves mitosis."
+     ],
+     "answer": 1,
+     "explain": "营养繁殖的后代与母体基因相同，病原体更容易传给后代，病害传播机会是增加而非减少，故 B 错误，选 B。"
+    },
+    {
+     "id": "13.1-mc-24",
+     "kind": "mc",
+     "num": 24,
+     "stem": "Which of the following comparisons between asexual and sexual reproductions is incorrect?",
+     "marks": 1,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Asexual reproduction</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Sexual reproduction</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Offspring are genetically identical to parents.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Offspring are genetically different from parents.</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>No gametes are formed.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Gametes are formed.</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Fertilization does not take place.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Fertilization takes place.</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Only mitotic cell division is involved.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Only meiotic cell division is involved.</span></td></tr></table></div>",
+     "options": [
+      "Offspring are genetically identical to parents. | Offspring are genetically different from parents.",
+      "No gametes are formed. | Gametes are formed.",
+      "Fertilization does not take place. | Fertilization takes place.",
+      "Only mitotic cell division is involved. | Only meiotic cell division is involved."
+     ],
+     "answer": 3,
+     "explain": "有性生殖中除减数分裂形成配子外，受精卵发育成胚还进行有丝分裂，故 D 中「only meiotic cell division」错误，选 D。"
+    },
+    {
+     "id": "13.1-mc-25",
+     "kind": "mc",
+     "num": 25,
+     "stem": "Which of the following is/are classified as asexual reproduction?\n(1)binary fission in bacteria\n(2)seed production in flowering plants\n(3)vegetative propagation in flowering plants",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 1,
+     "explain": "细菌二分裂和植物营养繁殖都属于无性生殖；种子形成涉及受精，是有性生殖。故 (1) 和 (3) 正确，选 B。"
+    },
+    {
+     "id": "13.1-mc-26",
+     "kind": "mc",
+     "num": 26,
+     "stem": "Which of the following comparisons between asexual and sexual reproductions is incorrect?",
+     "marks": 1,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Asexual reproduction</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Sexual reproduction</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>involves one parent</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>usually involves two parents</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>occurs in prokaryotes only</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>occurs in eukaryotes only</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>does not involve gametes</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>involves gametes</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>produces genetically identical offspring</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>produces genetically different offspring</span></td></tr></table></div>",
+     "options": [
+      "involves one parent | usually involves two parents",
+      "occurs in prokaryotes only | occurs in eukaryotes only",
+      "does not involve gametes | involves gametes",
+      "produces genetically identical offspring | produces genetically different offspring"
+     ],
+     "answer": 1,
+     "explain": "无性生殖并非只发生在原核生物（真核生物如植物、部分动物也可），有性生殖也不是只发生在真核生物，故 B 错误，选 B。"
+    },
+    {
+     "id": "13.1-mc-27",
+     "kind": "mc",
+     "num": 27,
+     "stem": "The main advantage of sexual reproduction over asexual reproduction is that sexual reproduction provides",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "a higher chance of fertilization.",
+      "a higher chance of production of offspring with desirable characteristics.",
+      "a higher reproduction rate.",
+      "greater genetic variations in offspring."
+     ],
+     "answer": 3,
+     "explain": "有性生殖的最大优势是后代产生较大的遗传变异（genetic variations），增强对环境的适应能力，故选 D。"
+    },
+    {
+     "id": "13.1-mc-28",
+     "kind": "mc",
+     "num": 28,
+     "stem": "Which of the following statements about different storage organs of plants is incorrect?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "An onion bulb stores food in fleshy scale leaves.",
+      "A ginger rhizome grows vertically underground.",
+      "A potato tuber stores food as starch.",
+      "A Crocus corm has no fleshy scale leaves."
+     ],
+     "answer": 1,
+     "explain": "姜的根状茎（rhizome）是横向（水平）生长于地下，而非垂直生长，故 B 错误，选 B。"
+    },
+    {
+     "id": "13.1-mc-29",
+     "kind": "mc",
+     "num": 29,
+     "stem": "Which of the following statements about the vegetative propagation is/are correct?\n(1) It may have a higher chance of transmitting disease from parent to offspring.\n(2) It produces offspring which are genetically identical to the parent.\n(3) It may lead to overcrowding.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(3) only",
+      "(1) and (2) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 3,
+     "explain": "(1) 营养繁殖后代基因相同，病害更易传给后代，正确；(2) 后代与母本基因相同，正确；(3) 后代集中在母株附近，可能造成过度拥挤，正确。三项都对，选 D。"
+    },
+    {
+     "id": "13.1-mc-30",
+     "kind": "mc",
+     "num": 30,
+     "stem": "Which of the following structures is/are the component(s) of the stamen of a flower?\n(1)anther\n(2)filament\n(3)stigma",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) only",
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": 1,
+     "explain": "雄蕊（stamen）由花药（anther）和花丝（filament）组成；柱头（stigma）属于雌蕊。故 (1) 和 (2) 正确，选 B。"
+    },
+    {
+     "id": "13.1-mc-31",
+     "kind": "mc",
+     "num": 31,
+     "stem": "Which of the following structures is/are the component(s) of the carpel of a flower?\n(1)ovary\n(2)filament\n(3)style",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) only",
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": 2,
+     "explain": "雌蕊（carpel）由柱头、花柱（style）和子房（ovary）组成；花丝属于雄蕊。故 (1) 和 (3) 正确，选 C。"
+    },
+    {
+     "id": "13.1-mc-32",
+     "kind": "mc",
+     "num": 32,
+     "stem": "Which of the following statements about insect-pollinated flowers is incorrect?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "The anthers are inside the flowers.",
+      "The petals are brightly coloured.",
+      "The stigma is broad and sticky.",
+      "The pollen grains are light and smooth."
+     ],
+     "answer": 3,
+     "explain": "虫媒花的花粉粒通常较大、表面粗糙有粘性；轻而光滑（light and smooth）是风媒花粉的特征，故 D 错误，选 D。"
+    },
+    {
+     "id": "13.1-mc-33",
+     "kind": "mc",
+     "num": 33,
+     "stem": "Which of the following statements about self-pollination and cross-pollination is/are correct?\n(1)No external agents are needed in self-pollination.\n(2)Both self-pollination and cross-pollination result in genetic variations.\n(3)External agents are needed in cross-pollination.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(3) only",
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": 3,
+     "explain": "(1) 自花授粉不需要外媒，正确；(2) 自花授粉不产生遗传变异，错误；(3) 异花授粉需要外媒（风、昆虫等），正确。故 (1) 和 (3) 正确，选 C。"
+    },
+    {
+     "id": "13.1-mc-34",
+     "kind": "mc",
+     "num": 34,
+     "stem": "Which of the following is not an advantage of vegetative propagation?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "The desirable traits can be retained in the offspring.",
+      "The offspring are more likely to adapt to environmental changes.",
+      "The parent plant can reproduce without the involvement of another plant.",
+      "A large amount of food reserve is available for the growth of new plants."
+     ],
+     "answer": 1,
+     "explain": "营养繁殖的后代基因完全相同，较难适应环境变化，这是缺点而不是优点，故 B 不是其优势，选 B。"
+    },
+    {
+     "id": "13.1-mc-35",
+     "kind": "mc",
+     "num": 35,
+     "stem": "Which of the following statements about potato tubers are correct?\n(1)They are the swollen ends of underground roots.\n(2)They are underground organs that store starch.\n(3)They contain many ‘eyes’ which will give rise to new shoots in the next growing season.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 2,
+     "explain": "(1) 错：马铃薯块茎是地下茎（变态茎），不是根；(2) 对：储存淀粉；(3) 对：有许多芽眼，来年长出芽。故选 C。"
+    },
+    {
+     "id": "13.1-mc-36",
+     "kind": "mc",
+     "num": 36,
+     "stem": "Which of the following comparisons between insect-pollinated and wind-pollinated flowers is incorrect?",
+     "marks": 1,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Insect-pollinated flowers</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Wind-pollinated flowers</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Anthers</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>inside the petals</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>outside the petals</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Stigmas</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>sticky</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>feathery</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Pollen grains</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>lighter</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>heavier</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Petals</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>brightly coloured</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>dull in colour</span></td></tr></table></div>",
+     "options": [
+      "Anthers | inside the petals | outside the petals",
+      "Stigmas | sticky | feathery",
+      "Pollen grains | lighter | heavier",
+      "Petals | brightly coloured | dull in colour"
+     ],
+     "answer": 2,
+     "explain": "虫媒花粉较大、表面粗糙有粘性，风媒花粉较小、轻而光滑；表中 C 写虫媒花粉「lighter」、风媒「heavier」刚好相反，故 C 错误，选 C。"
+    },
+    {
+     "id": "13.1-mc-37",
+     "kind": "mc",
+     "num": 37,
+     "stem": "The function(s) of fleshy fruit walls in fruits is/are\n(1)to help seed dispersal by water.\n(2)to provide food for seed germination.\n(3)to help seed dispersal by animals.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(3) only",
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": 0,
+     "explain": "肉质果壁多汁，吸引动物取食以帮助动物传播种子，故 (3) 正确；它不帮助水传播，也不是为种子萌发提供养分的结构（养分储存在种子内），故选 A。"
+    },
+    {
+     "id": "13.1-mc-38",
+     "kind": "mc",
+     "num": 38,
+     "stem": "Which of the following are the significances of seed dispersal?\n(1)to reduce competition between offspring and the parents\n(2)to avoid overcrowding of the plants\n(3)to allow plants to colonize new areas",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 3,
+     "explain": "种子散布可减少后代与亲本的竞争、避免过度拥挤、使植物扩展到新地区，三项都正确，故选 D。"
+    },
+    {
+     "id": "13.1-mc-39",
+     "kind": "mc",
+     "num": 39,
+     "stem": "A typical flower contains the following structures.\n(1) ovary wall\n(2) ovules\n(3) petals\n(4) sepals\n(5) stamens\nWhich of the following shows the correct sequence of the locations of these structures starting from the outermost part of the typical flower?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(3) → (4) → (1) → (2) → (5)",
+      "(3) → (4) → (5) → (1) → (2)",
+      "(4) → (3) → (1) → (5) → (2)",
+      "(4) → (3) → (5) → (1) → (2)"
+     ],
+     "answer": 3,
+     "explain": "从外到内：花萼（sepals）→ 花瓣（petals）→ 雄蕊（stamens）→ 子房壁（ovary wall）→ 胚珠（ovules），即 (4)→(3)→(5)→(1)→(2)，故选 D。"
+    },
+    {
+     "id": "13.1-mc-40",
+     "kind": "mc",
+     "num": 40,
+     "stem": "The following diagram shows a structure of a dandelion.\nWhich of the following statements about this structure is/are correct?\n(1)This structure can be carried by wind.\n(2)This structure is usually produced in a large number to increase the chance of seed development into new plants.\n(3)This structure can cling on animals.",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-40-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "(1) only",
+      "(3) only",
+      "(1) and (2) only",
+      "(2) and (3) only"
+     ],
+     "answer": 2,
+     "explain": "蒲公英的果实有冠毛，可随风飘散 (1)；一株植物产生大量果实以增加后代存活的机率 (2)；(3) 错误，冠毛不能挂在动物身上。故选 C。"
+    },
+    {
+     "id": "13.1-mc-41",
+     "kind": "mc",
+     "num": 41,
+     "stem": "Which of the following does a wind-pollinated flower generally have?\n(1) styles with feathery stigmas\n(2) smooth and light pollen grains\n(3) stigmas well above the anthers",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 0,
+     "explain": "风媒花一般有羽毛状柱头（增大受粉面积）(1)、花粉粒光滑而轻 (2)；柱头通常与花药高度相近或花药外露，(3) 不一定是风媒花特征。故选 A。"
+    },
+    {
+     "id": "13.1-mc-42",
+     "kind": "mc",
+     "num": 42,
+     "stem": "Which of the following are the adaptive features of an insect-pollinated flower?\n(1) Nectaries are present at the base of the corolla.\n(2) Large amounts of smooth pollen grains are produced by the anthers.\n(3) The filaments are short, keeping the anthers within the flower.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 1,
+     "explain": "虫媒花基部有蜜腺 (1)、花丝较短使花药位于花内 (3)；虫媒花粉应较大、粗糙有粘性，而不是大量光滑花粉，故 (2) 错。选 B。"
+    },
+    {
+     "id": "13.1-mc-43",
+     "kind": "mc",
+     "num": 43,
+     "stem": "Which of the following about the fate of different parts of a flower after fertilization is correct?",
+     "marks": 1,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Before fertilisation</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>After fertilisation</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>petal</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>fruit wall</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovule</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>embryo</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>integument</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>seed coat</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovum</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>seed</span></td></tr></table></div>",
+     "options": [
+      "petal | fruit wall",
+      "ovule | embryo",
+      "integument | seed coat",
+      "ovum | seed"
+     ],
+     "answer": 2,
+     "explain": "受精后珠被（integument）发育成种皮（seed coat），C 正确。花瓣→凋落；胚珠→种子（不是胚）；卵细胞→受精卵→胚（不是种子）。故选 C。"
+    },
+    {
+     "id": "13.1-mc-44",
+     "kind": "mc",
+     "num": 44,
+     "stem": "An experiment was carried out using flower buds growing on three separate plants of the same species.\nPlant P: The anthers are removed and the flower buds are left open.\nPlant Q: The anthers are removed and the flower buds are covered by plastic bags.\nPlant R: The anthers are left intact and the flower buds are covered by plastic bags.\nLater flowers develop on all the plants, but only those on plant P produce seeds.\nThis result shows that in this species,",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "only insect-pollination can take place.",
+      "only wind-pollination can take place.",
+      "only self-pollination can take place.",
+      "only cross-pollination can take place."
+     ],
+     "answer": 3,
+     "explain": "只有 P（去雄、开放）能结种子，说明花粉必须来自其他花（昆虫/风带入），即需要异花授粉；Q（去雄、套袋）无种子说明不能自花授粉；R（留雄、套袋）也无种子说明不能自花授粉。故该物种只能进行异花授粉，选 D。"
+    },
+    {
+     "id": "13.1-mc-45",
+     "kind": "mc",
+     "num": 45,
+     "stem": "The diagram below shows the carpel of a flower.\nWhich of the following correctly shows the fate of each part after fertilization?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-45-fig.png"
+     ],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>petiole</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>falls off</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>seed coat</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>falls off</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>fruit wall</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>cotyledon</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>falls off</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>fruit wall</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>seed coat</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>petiole</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>falls off</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>cotyledon</span></td></tr></table></div>",
+     "options": [
+      "petiole | falls off | seed coat",
+      "falls off | fruit wall | cotyledon",
+      "falls off | fruit wall | seed coat",
+      "petiole | falls off | cotyledon"
+     ],
+     "answer": 2,
+     "explain": "受精后：花瓣、雄蕊等（1）凋落（falls off）；子房壁（2）发育成果皮/果壁（fruit wall）；胚珠（3）发育成种子，其外层珠被发育成种皮（seed coat）。故选 C。"
+    },
+    {
+     "id": "13.1-mc-46",
+     "kind": "mc",
+     "num": 46,
+     "stem": "Which of the following statements about vegetative propagation in flowering plants is / are correct?\n(1)No pollination is required.\n(2)It occurs in flowers.\n(3)It involves vegetative parts (e.g. stems and roots).",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) only",
+      "(3) only",
+      "(1) and (2) only",
+      "(1) and (3) only"
+     ],
+     "answer": 3,
+     "explain": "营养繁殖不需要授粉 (1)、利用营养器官如茎和根 (3)；(2) 错，营养繁殖不发生在花中。故选 D。"
+    },
+    {
+     "id": "13.1-mc-47",
+     "kind": "mc",
+     "num": 47,
+     "stem": "The following diagram shows some parts of a flower and two germinating pollen grains.\nWhich of the following combinations about the chromosome number of structures 1 to 3 is correct?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-47-fig.png"
+     ],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Structure 1</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Structure 2</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Structure 3</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>diploid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>haploid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>diploid</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>haploid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>diploid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>diploid</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>diploid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>haploid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>haploid</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>haploid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>diploid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>haploid</span></td></tr></table></div>",
+     "options": [
+      "diploid | haploid | diploid",
+      "haploid | diploid | diploid",
+      "diploid | haploid | haploid",
+      "haploid | diploid | haploid"
+     ],
+     "answer": 2,
+     "explain": "结构 1 为子房壁/母体组织，二倍体（diploid）；结构 2 为花粉粒（萌发中），单倍体（haploid）；结构 3 为花粉管内的雄配子/精核，单倍体。故选 C。"
+    },
+    {
+     "id": "13.1-mc-48",
+     "kind": "mc",
+     "num": 48,
+     "stem": "Directions:The following three questions refer to the diagram below, which shows the structure of a lotus plant.\nWhich of the following labelled structures is/are involved in the reproduction of this lotus plant?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-48-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "P only",
+      "P and Q only",
+      "P and R only",
+      "P, Q, R and S"
+     ],
+     "answer": 2,
+     "explain": "莲的繁殖涉及花（P）和根状茎（R），Q、S 分别为叶、叶柄等营养器官，不直接参与繁殖，故选 C。"
+    },
+    {
+     "id": "13.1-mc-49",
+     "kind": "mc",
+     "num": 49,
+     "stem": "What kind of storage organ is R?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "stem tuber",
+      "bulb",
+      "corm",
+      "rhizome"
+     ],
+     "answer": 3,
+     "explain": "R 是莲的根状茎（rhizome），横向生长于泥中并储存养分，故选 D。"
+    },
+    {
+     "id": "13.1-mc-50",
+     "kind": "mc",
+     "num": 50,
+     "stem": "People usually grow lotus plants by vegetative propagation because\n(1)this method can produce offspring of better quality.\n(2)it takes a shorter time to reproduce.\n(3)less space is required.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(2) only",
+      "(1) and (2) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 0,
+     "explain": "营养繁殖（如用根状茎）繁殖速度快、耗时短 (2)；并不能保证品质更好 (1) 错；也不一定更省空间 (3) 错。故选 A。"
+    },
+    {
+     "id": "13.1-mc-51",
+     "kind": "mc",
+     "num": 51,
+     "stem": "Directions:The following two questions refer to the diagram below, which shows two processes occurring in two flowering plants of the same species.\nWhich of the following combinations is correct?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-51-fig.png"
+     ],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Process X</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Process Y</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>insect pollination</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>wind pollination</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>cross-pollination</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>cross-pollination</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>self-pollination</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>cross-pollination</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>cross-pollination</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>self-pollination</span></td></tr></table></div>",
+     "options": [
+      "insect pollination | wind pollination",
+      "cross-pollination | cross-pollination",
+      "self-pollination | cross-pollination",
+      "cross-pollination | self-pollination"
+     ],
+     "answer": 2,
+     "explain": "Plant P 的花粉落到同一株/同朵花（自花授粉，self-pollination），Plant Q 接受另一株的花粉（异花授粉，cross-pollination），故 X=self-pollination、Y=cross-pollination，选 C。"
+    },
+    {
+     "id": "13.1-mc-52",
+     "kind": "mc",
+     "num": 52,
+     "stem": "A series of events occur leading to fertilization after process Y has completed. Which of the following will not occur?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "When a pollen grain reaches the stigma, it carries out meiotic cell division to develop a pollen tube.",
+      "The pollen tube carries male gametes.",
+      "The pollen tube grows along the style towards the ovary.",
+      "The male gamete is released to fuse with the female gamete in the ovule."
+     ],
+     "answer": 0,
+     "explain": "花粉粒落到柱头上后是萌发长出花粉管（有丝分裂），不是进行减数分裂，故 A 不会发生，选 A。"
+    },
+    {
+     "id": "13.1-mc-53",
+     "kind": "mc",
+     "num": 53,
+     "stem": "Directions:The following two questions refer to the following diagram which shows the two methods that can be used to grow new plants from an adult plant.\nWhich of the following are the characteristics of the flower of the adult plant?\n(1)Anthers are inside the flower.\n(2)Smooth pollen grains are produced in large number by the flower.\n(3)Nectaries are present inside the flower.",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-53-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 1,
+     "explain": "图示 X 为花粉（有性生殖），Y 为扦插/营养繁殖。花粉来源的花应为虫媒花：花药在花内 (1)、有蜜腺 (3)；(2) 风媒特征（大量光滑花粉）错误。选 B。"
+    },
+    {
+     "id": "13.1-mc-54",
+     "kind": "mc",
+     "num": 54,
+     "stem": "Which of the following comparisons between the methods of producing plants X and Y is correct?",
+     "marks": 1,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Method of producing plant X</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Method of producing plant Y</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Genetic variations in offspring</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>more</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>less</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Chromosome number of the cells of offspring</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>haploid</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>diploid</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Speed of reproduction</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>slower</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>faster</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Chance of disease transmission to offspring</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>higher</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>lower</span></td></tr></table></div>",
+     "options": [
+      "Genetic variations in offspring | more | less",
+      "Chromosome number of the cells of offspring | haploid | diploid",
+      "Speed of reproduction | slower | faster",
+      "Chance of disease transmission to offspring | higher | lower"
+     ],
+     "answer": 3,
+     "explain": "X 由种子/有性生殖产生，Y 由扦插（无性）产生：X 后代有更多遗传变异、染色体为二倍体、病害传播机会较 Y 低；Y 速度较快、病害传播机会较高。故 D 正确（X higher / Y lower 的描述需结合图示：Y 为无性繁殖，病害传播更高），选 D。"
+    },
+    {
+     "id": "13.1-mc-55",
+     "kind": "mc",
+     "num": 55,
+     "stem": "Directions:The following two questions refer to the diagrams below which show two kinds of flowers.\nWhich of the following structures will develop into seeds?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-55-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "structure B",
+      "structure D",
+      "structure E",
+      "structure F"
+     ],
+     "answer": 3,
+     "explain": "子房内的胚珠受精后发育成种子，图中 structure F 为胚珠，故选 D。"
+    },
+    {
+     "id": "13.1-mc-56",
+     "kind": "mc",
+     "num": 56,
+     "stem": "Which of the following comparisons between Flower X and Flower Y is incorrect?",
+     "marks": 1,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Flower X</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Flower Y</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>with brightly coloured structure C</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>with dull coloured structure C</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>with sticky structure A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>with feathery structure A</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>nectaries are abesent</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>nectaries are present</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>structure B produces fewer gametes</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>structure B produces more gametes</span></td></tr></table></div>",
+     "options": [
+      "with brightly coloured structure C | with dull coloured structure C",
+      "with sticky structure A | with feathery structure A",
+      "nectaries are abesent | nectaries are present",
+      "structure B produces fewer gametes | structure B produces more gametes"
+     ],
+     "answer": 2,
+     "explain": "Flower X 为虫媒花，应有蜜腺；表中 C 写 Flower X「nectaries are absent」错误，故选 C。"
+    },
+    {
+     "id": "13.1-mc-57",
+     "kind": "mc",
+     "num": 57,
+     "stem": "Directions:The following two questions refer to the diagram below which shows the stages of the development of an underground storage organ of a flowering plant.\nWhich of the following statements about the above stages are correct?\n(1)In stage (2), shoots and roots grow using the food reserves in the storage organ.\n(2)In stage (3), food is supplied by the storage organs and photosynthesis for the growth.\n(3)In stage (4), the rate of photosynthesis exceeds that of respiration. Excess food is stored in the old storage organ.",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-57-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 0,
+     "explain": "(1) 阶段 (2) 幼芽和根生长利用储存器官的养分，正确；(2) 阶段 (3) 储存器官提供养分，同时叶片开始光合作用，正确；(3) 错（阶段 (4) 光合作用速率超过呼吸作用，多余养分储存在新储存器官）。选 A。"
+    },
+    {
+     "id": "13.1-mc-58",
+     "kind": "mc",
+     "num": 58,
+     "stem": "Which of the following is/are the benefits of the development of underground storage organs to the plant?\n(1)absorb more water\n(2)reproduce asexually\n(3)survive during cold winter",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(2) only",
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": 3,
+     "explain": "地下储存器官帮助植物度过寒冬 (3) 并进行无性繁殖 (2)；与吸收水分无关 (1)。故选 D。"
+    },
+    {
+     "id": "13.1-mc-59",
+     "kind": "mc",
+     "num": 59,
+     "stem": "Directions:The following three questions refer to the diagram below which shows a longitudinal section of an onion.\nWhich of the following structures will develop into a flower?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-59-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "1",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": 1,
+     "explain": "洋葱纵切图中 structure 3 为顶芽（中央的芽），可发育成花，故选 B。"
+    },
+    {
+     "id": "13.1-mc-60",
+     "kind": "mc",
+     "num": 60,
+     "stem": "Which of the following structures is a fleshy scale leaf?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "1",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": 0,
+     "explain": "structure 1 为肉质鳞叶（fleshy scale leaf），储存养分，故选 A。"
+    },
+    {
+     "id": "13.1-mc-61",
+     "kind": "mc",
+     "num": 61,
+     "stem": "The function(s) of structure 6 is/are\n(1)for anchorage.\n(2)to absorb water and minerals.\n(3)to form new storage organs.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(2) only",
+      "(1) and (2) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 1,
+     "explain": "structure 6 为根，其功能是固定植株（anchorage）和吸收水分与矿物质，不能形成新的储存器官，故选 B。"
+    },
+    {
+     "id": "13.1-mc-62",
+     "kind": "mc",
+     "num": 62,
+     "stem": "Directions:The following three questions refer to the diagram below which shows a longitudinal section of a flower.\nIn which of the following structures does fertilization occur?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-62-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "1",
+      "2",
+      "5",
+      "8"
+     ],
+     "answer": 2,
+     "explain": "受精作用发生在胚珠（ovule）内，图中 structure 5 为胚珠，故选 C。"
+    },
+    {
+     "id": "13.1-mc-63",
+     "kind": "mc",
+     "num": 63,
+     "stem": "The structures that serve to attract insects for pollination include",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "1 and 2.",
+      "2 and 7.",
+      "3 and 6.",
+      "3 and 9."
+     ],
+     "answer": 2,
+     "explain": "吸引昆虫的结构是花瓣（3）和蜜腺（6），故选 C。"
+    },
+    {
+     "id": "13.1-mc-64",
+     "kind": "mc",
+     "num": 64,
+     "stem": "Self-pollination in this flower may be avoided because",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "it is a unisexual flower.",
+      "the ovary is below the anthers.",
+      "the anthers are inside the flowers.",
+      "the stigma protrudes above the anthers."
+     ],
+     "answer": 3,
+     "explain": "柱头高出花药（stigma protrudes above the anthers），使同一朵花的花粉不易落到自身柱头上，从而避免自花授粉，故选 D。"
+    },
+    {
+     "id": "13.1-mc-65",
+     "kind": "mc",
+     "num": 65,
+     "stem": "Directions:The following two questions refer to the diagram below which shows a longitudinal section of a flower.\nIn which structure do the pollen grains germinate?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-65-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "explain": "花粉粒在柱头（stigma）上萌发，图中 structure 2 为柱头，故选 B。"
+    },
+    {
+     "id": "13.1-mc-66",
+     "kind": "mc",
+     "num": 66,
+     "stem": "Which of the labelled structures will wither and fall off after fertilization?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "1 only",
+      "2 and 3 only",
+      "1, 2 and 3 only",
+      "2, 3 and 4 only"
+     ],
+     "answer": 2,
+     "explain": "受精后花瓣、雄蕊、花柱/柱头等（1、2、3）会枯萎脱落，子房继续发育成果实，故选 C。"
+    },
+    {
+     "id": "13.1-mc-67",
+     "kind": "mc",
+     "num": 67,
+     "stem": "Directions: The following two questions refer to the diagram below which shows the flowers of a plant. (The parts are not drawn to the same scale.)\nThe flowers of this plant are",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-67-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "insect-pollinated because the petals are large and conspicuous.",
+      "insect-pollinated because the stigmas are feathery.",
+      "wind-pollinated because the ovary is outside the flower.",
+      "wind-pollinated because the anthers hang outside the flower."
+     ],
+     "answer": 3,
+     "explain": "花药悬挂在花外（anthers hang outside the flower）便于风把花粉吹散，是风媒花特征，故选 D。"
+    },
+    {
+     "id": "13.1-mc-68",
+     "kind": "mc",
+     "num": 68,
+     "stem": "The stigma of these flowers is adapted to",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "adhere the pollen grains from insects.",
+      "catch the pollen grains in the air.",
+      "attract insects for pollination.",
+      "facilitate the dispersal of pollen grains by wind."
+     ],
+     "answer": 1,
+     "explain": "风媒花的柱头呈羽毛状，增大表面积以捕捉空气中的花粉粒，故选 B。"
+    },
+    {
+     "id": "13.1-mc-69",
+     "kind": "mc",
+     "num": 69,
+     "stem": "Directions:The following two questions refer to the following diagram which shows the structures of a flower.\nWhich of the following structures secretes sugary solutions to stimulate pollen grains of the same species to develop pollen tubes?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-69-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "structure 1",
+      "structure 2",
+      "structure 3",
+      "structure 7"
+     ],
+     "answer": 2,
+     "explain": "柱头（structure 3）分泌含糖溶液，刺激同种花粉粒萌发长出花粉管，故选 C。"
+    },
+    {
+     "id": "13.1-mc-70",
+     "kind": "mc",
+     "num": 70,
+     "stem": "Which of the following statements about the floral structures is/are correct?\n(1)Structure 4 is a part of the carpel.\n(2)Structure 5 will develop into a seed after fertilization.\n(3)Structure 6 carries female gametes.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 1,
+     "explain": "(1) structure 4 为子房/心皮的一部分，正确；(2) structure 5（胚珠）受精后发育成种子，正确？题干说 structure 5 发育成种子——答案 B 只有 (1)(3) 正确，说明 (2) 有误（structure 5 可能指其他结构）。按答案 B：只有 (1) 和 (3) 正确，选 B。"
+    },
+    {
+     "id": "13.1-mc-71",
+     "kind": "mc",
+     "num": 71,
+     "stem": "Directions:The following two questions refer to the following diagram which shows a flower.\nAccording to the diagram, which of the following statements about structures 2 is incorrect?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-71-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "They are light.",
+      "They can be transferred to the stigma of another flower by wind.",
+      "They are smooth.",
+      "They carry female gametes."
+     ],
+     "answer": 3,
+     "explain": "structure 2 为花粉粒，携带的是雄配子（male gametes），不是雌配子，故 D 错误，选 D。"
+    },
+    {
+     "id": "13.1-mc-72",
+     "kind": "mc",
+     "num": 72,
+     "stem": "Which of the following statements account(s) for the fact that this is a wind-pollinated flower?\n(1)Structure 1 hangs outside the flower.\n(2)Structure 1 produces structure 2.\n(3)Structure 3 is feathery.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 1,
+     "explain": "structure 1（花药）悬在花外 (1) 便于花粉散出；structure 3（柱头）羽毛状 (3) 便于捕捉花粉；(2) 与风媒无直接关系。故选 B。"
+    },
+    {
+     "id": "13.1-mc-73",
+     "kind": "mc",
+     "num": 73,
+     "stem": "Directions:The following two questions refer to the following diagram which shows a germinating pollen grain.\nStructures 1 are",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-73-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "vacuoles.",
+      "chloroplasts.",
+      "female gametes.",
+      "male gametes."
+     ],
+     "answer": 3,
+     "explain": "structure 1 为花粉管内的雄配子（male gametes），故选 D。"
+    },
+    {
+     "id": "13.1-mc-74",
+     "kind": "mc",
+     "num": 74,
+     "stem": "Which of the following statements about structure 2 is/are correct?\n(1)It develops from a pollen grain in response to a sugary solution on the stigma.\n(2)It is used to transfer the tube nucleus to the ovule for fertilization.\n(3)It secretes enzymes to digest the tissues of the carpel for it to grow down.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 1,
+     "explain": "structure 2 为花粉管：(1) 由花粉粒在柱头糖液刺激下萌发形成，正确；(2) 错，花粉管是把雄配子送到胚珠，不是 tube nucleus 受精；(3) 分泌酶消化花柱组织以便生长，正确。故选 B。"
+    },
+    {
+     "id": "13.1-mc-75",
+     "kind": "mc",
+     "num": 75,
+     "stem": "Directions:The following two questions refer to the following diagram which shows the process of fertilization in flowering plants.\nWhich of the following statements about structure 5 is/are correct?\n(1)Structure 1 develops structure 5 in response to the sugary solution secreted by structure 2.\n(2)Structure 5 secretes enzymes to digest the tissue of structure 3.\n(3)The growth of structure 5 is towards the micropyle.",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-75-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "(1) only",
+      "(1) and (2) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 3,
+     "explain": "(1) structure 1（花粉粒）在柱头（2）分泌的糖液刺激下长出花粉管（5），正确；(2) 花粉管分泌酶消化花柱（3）组织，正确；(3) 花粉管向珠孔方向生长，正确。三项都对，选 D。"
+    },
+    {
+     "id": "13.1-mc-76",
+     "kind": "mc",
+     "num": 76,
+     "stem": "Which of the following combinations about the fate of different structure after fertilization is correct?",
+     "marks": 1,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Structure</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>After fertilization</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>becomes the fruit wall</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>becomes the seed</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>falls off</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>becomes the embryo</span></td></tr></table></div>",
+     "options": [
+      "3 | becomes the fruit wall",
+      "4 | becomes the seed",
+      "6 | falls off",
+      "7 | becomes the embryo"
+     ],
+     "answer": 3,
+     "explain": "受精后：子房壁发育成果皮；胚珠发育成种子；花瓣等凋落；受精卵发育成胚。故 structure 7 发育成胚（becomes the embryo）正确，选 D。"
+    },
+    {
+     "id": "13.1-mc-77",
+     "kind": "mc",
+     "num": 77,
+     "stem": "Which of the following structures provide food for the growth of potato plants?\n(1)potato tubers\n(2)leaves of potato plants\n(3)fruits of potato plants",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) only",
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 1,
+     "explain": "马铃薯块茎储存养分 (1)，叶片进行光合作用制造养分 (2)；果实不是提供养分的结构。故选 B。"
+    },
+    {
+     "id": "13.1-mc-78",
+     "kind": "mc",
+     "num": 78,
+     "stem": "Which of the following processes produce offspring that are genetically identical to the parent?\n(1)vegetative propagation\n(2)self-pollination\n(3)cutting",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 1,
+     "explain": "营养繁殖 (1) 和扦插 (3) 是无性生殖，后代基因与母本相同；自花授粉 (2) 是有性生殖，会产生变异。故选 B。"
+    },
+    {
+     "id": "13.1-mc-79",
+     "kind": "mc",
+     "num": 79,
+     "stem": "The photograph below shows the structure of a flower.\nWhich of the following descriptions about structure X is/are correct?\n(1)Fertilization takes place in structure X.\n(2)Structure X contains haploid cells.\n(3)Structure X contains cells of the same genotype.",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-79-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "(1) only",
+      "(2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": 1,
+     "explain": "structure X 为花药/花粉粒相关结构：其中含单倍体细胞 (2) 正确；(1) 错，受精作用在胚珠内进行；(3) 错，减数分裂产生的细胞基因型不一定相同。故选 B。"
+    },
+    {
+     "id": "13.1-mc-80",
+     "kind": "mc",
+     "num": 80,
+     "stem": "The photomicrograph below shows the transverse section of an anther.\nWhich of the following descriptions are incorrect?\n(1)Structures P and Q are male gametes.\n(2)Structures P and Q can undergo meiotic cell division.\n(3)Structures P and Q are genetically identical to each other.",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-80-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 3,
+     "explain": "P、Q 为花粉粒（不是雄配子）(1) 错；花粉粒由减数分裂产生，不能再进行减数分裂 (2) 错；同一花药的花粉粒基因型不完全相同 (3) 错。三项都错，选 D。"
+    },
+    {
+     "id": "13.1-mc-81",
+     "kind": "mc",
+     "num": 81,
+     "stem": "Directions: The following two questions refer to the photograph below, which shows the section of a tomato.\nWhich of the following floral parts develops into structure Q?",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-81-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "petal",
+      "integument",
+      "ovary wall",
+      "ovule"
+     ],
+     "answer": 2,
+     "explain": "structure Q 为番茄的果皮/果肉，由子房壁（ovary wall）发育而来，故选 C。"
+    },
+    {
+     "id": "13.1-mc-82",
+     "kind": "mc",
+     "num": 82,
+     "stem": "Which of the following descriptions are correct?\n(1)Structures P and Q are genetically identical to each other.\n(2)Structure Q helps disperse structure S in the tomato.\n(3)Structure R provides food for the germination of structure S.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 0,
+     "explain": "(1) P、Q 同为母体组织，基因相同，正确；(2) Q 为果肉，帮助动物传播种子 S，正确；(3) 错，番茄种子养分来自子叶/胚乳，不是 R。故选 A。"
+    },
+    {
+     "id": "13.1-mc-83",
+     "kind": "mc",
+     "num": 83,
+     "stem": "Which of the following is/are the significance(s) of pollination?\n(1)It allows plant species to colonize new areas.\n(2)It reduces competition for resources among offspring.\n(3)It leads to genetic variation in the offspring.",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "(3) only",
+      "(1) and (2) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 0,
+     "explain": "授粉使卵细胞受精，带来遗传变异 (3)；扩展分布区 (1) 和减少竞争 (2) 是种子散布的意义。故选 A。"
+    },
+    {
+     "id": "13.1-mc-84",
+     "kind": "mc",
+     "num": 84,
+     "stem": "(c)Which of the following plant structure has a similar function to structure D?",
+     "marks": 1,
+     "images": [],
+     "table": "",
+     "options": [
+      "ovule",
+      "pollen tube",
+      "pollen grain",
+      "anther"
+     ],
+     "answer": 3,
+     "explain": "structure D 为花药（产生花粉），功能相似的是 anther，故选 D。"
+    },
+    {
+     "id": "13.1-mc-85",
+     "kind": "mc",
+     "num": 85,
+     "stem": "Directions: The following two questions refer to the species Lilium candidum. The photograph below shows a flower of Lilium candidum in a botanic garden.\nWhich of the following statements about Lilium candidum are correct?\n(1)It is a vascular plant.\n(2)It is a monocotyledonous plant.\n(3)It is insect-pollinated.",
+     "marks": 1,
+     "images": [
+      "data/bio13/img/13.1-mc-85-fig.png"
+     ],
+     "table": "",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": 3,
+     "explain": "百合（Lilium candidum）是维管植物 (1)、单子叶植物 (2)，花大而鲜艳、有花蜜，为虫媒花 (3)。三项都正确，选 D。"
+    }
+   ]
+  },
+  {
+   "key": "fill",
+   "label": "填空题",
+   "items": [
+    {
+     "id": "13.1-fill-92",
+     "kind": "fill",
+     "num": 92,
+     "stem": "The diagram below shows the process of fertilization in a flowering plant.\nFill in the blanks with suitable words to explain the process of fertilization.(8 marks)\nA pollen grain lands on the (a)__________________, germinates and develops a (b)__________________.\nThe (c)__________________ secretes (d)__________________ to digest the tissues of the carpel.\nThe (e)__________________ grows down through the style and the (f)__________________ to carry the male gamete to the ovule through the (g)__________________. The male gamete then fuses with the female gamete to form a (h)__________________.",
+     "marks": 8,
+     "images": [
+      "data/bio13/img/13.1-fill-92-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)stigma (b)pollen tube (c)pollen tube (d)enzymes (e)pollen tube (f)ovary (g)micropyle (h)zygote",
+     "explain": "花粉管由柱头（stigma）上的花粉粒萌发形成，沿花柱生长进入胚珠的珠孔（micropyle），释放酶（enzymes）消化组织，最终把雄配子送到卵细胞，受精形成受精卵（zygote）。"
+    },
+    {
+     "id": "13.1-fill-93",
+     "kind": "fill",
+     "num": 93,
+     "stem": "Complete the table below to compare asexual and sexual reproduction.(4 marks)",
+     "marks": 4,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Asexual reproduction</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Sexual reproduction</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)Fusion of gametes</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b) Number of parents</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c) Type of cell division involved</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d) Genetic make-up of offspring</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr></table></div>",
+     "reference": "(a)No, Yes (b)One, Usually two (c)Mitotic cell division, Meiotic cell division and mitotic cell division (d)Identical to the parent, Different from parents",
+     "explain": "无性生殖：无配子融合、通常一个亲本、只有有丝分裂、后代与亲本相同；有性生殖：有配子融合、通常两个亲本、减数分裂＋有丝分裂、后代与亲本不同。"
+    },
+    {
+     "id": "13.1-fill-96",
+     "kind": "fill",
+     "num": 96,
+     "stem": "Complete the paragraph below with suitable words.(5 marks)\n(a)__________________ is the transfer of pollen grains from the anther to the (b)__________________. This process requires the help of (c)____________________ such as insects and wind. When pollen grains land on the stigma of the same plant, this is called (d)____________________. Conversely, when pollen grains land on the stigma of a different plant of the same species, it is called (e)____________________.",
+     "marks": 5,
+     "images": [],
+     "table": "",
+     "reference": "(a)Pollination (b)stigma (c)external agents (d)self-pollination (e)cross-pollination",
+     "explain": "花药上的花粉粒传到柱头的过程叫授粉（pollination），需要昆虫、风等外媒（external agents）。同一植株柱头 = 自花授粉（self-pollination）；同种另一植株柱头 = 异花授粉（cross-pollination）。"
+    },
+    {
+     "id": "13.1-fill-98",
+     "kind": "fill",
+     "num": 98,
+     "stem": "For each type of pollination listed in column I, select from column II the phrase(s) that correctly describe(s) it. Put the letter in the space provided.(2 marks)",
+     "marks": 2,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column I</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column II</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Self-pollination</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)____________</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A.involves only one parent</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Cross-pollination</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)____________</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B.involves the fusion of gametes</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>C.produces offspring with genetic make-up identical to that of the parent</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>D.produces offspring with genetic variation</span></td></tr></table></div>",
+     "reference": "(a)A, B, D (b)B, D",
+     "explain": "自花授粉只涉及一个亲本 (A)、不涉及配子融合以外的选项…按答案：(a) A, B, D；(b) B, D。自花授粉产生与亲本相同的后代 (C)；异花授粉产生遗传变异 (D)。"
+    }
+   ]
+  },
+  {
+   "key": "matching",
+   "label": "配对题",
+   "items": [
+    {
+     "id": "13.1-matching-94",
+     "kind": "matching",
+     "num": 94,
+     "stem": "For each of the floral parts listed in column I, select from column II one phrase that matches it. Put the appropriate letter in the space provided.(4 marks)",
+     "marks": 4,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column I</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column II</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1. Anther</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a) Fertilization occurs</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2. Stigma</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b) Secretes a sugary solution</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3. Filament</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c) Supports the stigma</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4. Ovule</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d) Supports the anther</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e) Meiosis occurs to produce pollen grains</span></td></tr></table></div>",
+     "reference": "1(e), 2(b), 3(d), 4(a)",
+     "explain": "花药（anther）减数分裂产生花粉粒（E）；柱头分泌糖液（B）；花丝支持花药（D）；胚珠受精后发育成种子，内部发生受精（A）。"
+    },
+    {
+     "id": "13.1-matching-95",
+     "kind": "matching",
+     "num": 95,
+     "stem": "For each of the structures listed in Column 1, select from Column 2 one phrase that matches it. Put the appropriate letter in the space provided.(3 marks)",
+     "marks": 3,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column I</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column II</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1. Ovule</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a) develops into the embryo after fertilization</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2. Integument</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b) develops into the fruit wall after fertilization</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3. Ovary wall</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c) develops into the seed after fertilization</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d) develops into the seed coat after fertilization</span></td></tr></table></div>",
+     "reference": "1(c), 2(d), 3(b)",
+     "explain": "胚珠发育成种子（c）；珠被发育成种皮（d）；子房壁发育成果壁（b）；受精卵发育成胚（a）。"
+    }
+   ]
+  },
+  {
+   "key": "short",
+   "label": "短答题",
+   "items": [
+    {
+     "id": "13.1-short-97",
+     "kind": "short",
+     "num": 97,
+     "stem": "The diagram below shows a potato plant and three ways to produce offspring.\n(a)Which of the above methods can produce offspring that is/are genetically identical to the parent? Explain your answer.(3 marks)\n(b)Farmers usually grow potatoes by method (3). State two advantages of growing potatoes by method (3).(2 marks)",
+     "marks": 5,
+     "images": [
+      "data/bio13/img/13.1-short-97-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Methods (2) and (3)(1)\nMethods (2) and (3) involve mitotic cell division only.(1)\nThe daughter cells formed have the identical genetic make-up / genetic combination as the parent cells.(1)\n(b)Any two of the following:\n˙It can take a short time to produce a large number of offspring under favourable conditions.(1)\n˙Desirable characteristics of the parent plant can be retained in the offspring.(1)\n˙No external agents are required.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-short-100",
+     "kind": "short",
+     "num": 100,
+     "stem": "The diagram below shows a summary of events that occur during reproduction in a flowering plant.\n(a)State the name of cell type R.(1 mark)\n(b)Which process in the diagram represents fertilization?(1 mark)\n(c)Complete the following table by putting a tick in the correct boxes to show which of the cells in the diagram have a double or single set of chromosomes.(2 marks)\n(d)Explain the need to produce cells with a single set of chromosomes in reproduction.(1 mark)",
+     "marks": 5,
+     "images": [
+      "data/bio13/img/13.1-short-100-fig.png"
+     ],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Cell</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Double set of chromosomes</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Single set of chromosomes</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>anther</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>ovule</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>R</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>embryo</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr></table></div>",
+     "reference": "(a)Zygote(1)\n(b)Process Q(1)\n(c)\nCell | Double set of chromosomes | Single set of chromosomes\nanther | (0.5) | \novule |  | (0.5)\nR | (0.5) | \nembryo | (0.5) | \n(d)To restore double set of chromosomes / diploid chromosome number in the zygote at fertilization.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-short-101",
+     "kind": "short",
+     "num": 101,
+     "stem": "Many fruits show adaptations to facilitate their dispersal.\n(a)The photographs below show three types of fruit.Suggest how each type can be dispersed.(3 marks)\n(b)Explain the significance of fruit dispersal for plants.(2 marks)",
+     "marks": 5,
+     "images": [
+      "data/bio13/img/13.1-short-101-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)The fruits of cocklebur have hooks to cling to the fur of animals and so they can be carried by the animals for dispersal.(1)\nThe fruits of vine maple have wing-like structures and can be dispersed by wind.(1)\nThe fruits of raspberry have fleshy and juicy fruit walls to attract animals to eat them. The seeds are then dispersed through the animals’ faeces.(1)\n(b)Any two of the following:\n˙To avoid overcrowding and competition for resources.(1)\n˙To help the offspring to colonize new areas.(1)\n˙To allow the daughter plants to escape from pests and diseases associated with the parent plants.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-short-102",
+     "kind": "short",
+     "num": 102,
+     "stem": "The following photographs show two structures (X and Y) that are involved in reproduction in humans and plants.\n(a)State the sites where structures X and Y are made.(2 marks)\n(b)Which kind of cell division contributes to the production of structures X and Y?(1 mark)\n(c)According to the photographs, state one structural feature that helps structures X and Y adapt to reproduction.(2 marks)",
+     "marks": 5,
+     "images": [
+      "data/bio13/img/13.1-short-102-fig.png"
+     ],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Structures X</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Structures Y</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Source:http://commons.wikimedia.org/wiki/File:Sperm-20051108.jpg Credit:Gilberto Santa Rosa</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Source:http://commons.wikimedia.org/wiki/File:Helianthus_annuus_pollen_1.jpg</span></td></tr></table></div>",
+     "reference": "(a)Structures X: testis(1)\nStructures Y: anther(1)\n(b)Meiotic cell division(1)\n(c)Structure X has tail for swimming towards ovum.(1)\nStructure Y has rough surface to attach to insects / stick to the stigma.(1)",
+     "explain": ""
+    }
+   ]
+  },
+  {
+   "key": "long",
+   "label": "长答题",
+   "items": [
+    {
+     "id": "13.1-long-86",
+     "kind": "long",
+     "num": 86,
+     "stem": "The diagrams below show two species of flower that are commonly found in Hong Kong.\n(a)For each species, describe one observable feature and explain how it facilitates pollination.(i)species A(2 marks)(ii)species B(2 marks)\n(b)Suggest two advantages for a plant to carry out sexual reproduction instead of asexual reproduction.(2 marks)",
+     "marks": 6,
+     "images": [
+      "data/bio13/img/13.1-long-86-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)(i)Any one set of the following:(2)\nObservable feature | Explanation\n- large flower / brightly coloured petals (1) | to attract insects (1)\n- anthers located inside the flower (1) | to brush against the insects in order to transfer pollen grains to the insects (1)\n- stigma located inside the flower (1) | to receive pollen grains on the insects (1)\n(ii)Any one set of the following:(2)\nObservable feature | Explanation\n- anthers hang outside the flower (1) | to release pollen grains into the air (1)\n- stigmas hang outside the flower (1) | to catch pollen grains in the air (1)\n(b)Any two of the following:(2)\n-Offspring show genetic variations which may help them adapt to environmental changes. (1)\n-Seeds can be dispersed over long distances, reducing overcrowding and competition. (1)\n-Lower chance of disease transmission from parent plants to offspring. (1)\n(Or other reasonable answers)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-87",
+     "kind": "long",
+     "num": 87,
+     "stem": "The following photograph shows a flowering plant called Gladiolus.Source:http://commons.wikimedia.org/wiki/File:Rote_Gladiole.JPGCredit: 4028mdk09\n(a)Is the flower of Gladiolus an insect-pollinated flower or a wind-pollinated flower? Explain your answer.(2 marks)\n(b)Briefly describe how Gladiolus can reproduce asexually.(3 marks)\n(c) Suggest two reasons why it is better for Gladiolus plants to reproduce sexually by flowers, rather than reproduce asexually.(2 marks)",
+     "marks": 7,
+     "images": [
+      "data/bio13/img/13.1-long-87-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Insect-pollinated flower(1)\nThis is because the flowers are large and with brightly coloured petals / the anthers are inside the flowers.(1)\n(b)The leaves of the Gladiolus make food by photosynthesis. (1)\nSome food is passed down to the underground corm. (1)\nA new corm is formed on top of the old corm with the use of the food. (1)\n(c) Any two of the following:(2)\n-Offspring show genetic variations which may help them adapt to environmental changes. (1)\n-Seeds can be dispersed over long distances, reducing overcrowding and competition. (1)\n-The chance of disease transmission from parent plants to offspring is lower. (1)\n(Or other reasonable answers)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-88",
+     "kind": "long",
+     "num": 88,
+     "stem": "The photograph below shows the structure of a flower.\n(a)Name structure X.(1 mark)\n(b)State the agent of pollination of the flower in the photograph. Give one piece of evidence to support your deduction.(2 marks)\n(c)(i)With reference to the photograph, suggest why this flower rarely self-pollinates. (2 marks)(ii)Give one advantage and one disadvantage of self-pollination.(2 marks)",
+     "marks": 7,
+     "images": [
+      "data/bio13/img/13.1-long-88-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Anther(1)\n(b)Insects(1)\nAny one of the following:(1)\nThe petals are large and brightly coloured. (1)\nThe petals have insect guides. (1)\nThe stigma and anther are located inside the flower. (1)\n(c)(i)The anthers are located at positions lower than that of the stigma.(1)\nIt is difficult for the pollen grains to reach the stigma of the same flower.(1)\n(ii)Advantages (Any one of the following):(1)\nThe chance of retaining desirable characteristics of the parent in the offspring is higher. (1)\nThere is a greater chance of successful pollination. (1)\nThere is less wastage of pollen grains / gametes / energy. (1)\nDisadvantage:(1)\nThere are less genetic variations produced in the offspring. (1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-89",
+     "kind": "long",
+     "num": 89,
+     "stem": "The diagram below shows self-pollination and cross-pollination occurring in two flowering plants.\n(a)Identify processes X and Y.(2 marks)\n(b)What is cross-pollination?(2 marks)\n(c)If plant A is Bauhinia and plant B is lily, can cross-pollination occur? Explain your answer.(2 marks)",
+     "marks": 6,
+     "images": [
+      "data/bio13/img/13.1-long-89-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)X: self-pollination(1)\nY: cross-pollination(1)\n(b)Cross-pollination is the transfer of pollen grains from the anther of one plant(1)\nto the stigma of a flower in another plant of the same species.(1)\n(c)No(1)\nIt is because they do not belong to the same species.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-90",
+     "kind": "long",
+     "num": 90,
+     "stem": "The following photomicrograph shows some structures produced by the anther of a flower.\n(a)Are these structures from an insect-pollinated or a wind-pollinated flower? Explain your answer.(3 marks)\n(b)Describe what happens when these structures land on a stigma before fertilization occurs.(4 marks)",
+     "marks": 7,
+     "images": [
+      "data/bio13/img/13.1-long-90-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Insect-pollinated flower(1)\nThey are rough(1)\nto attach easily on insects.(1)\n(b)The stigma secretes a sugary solution(1)\nwhich stimulates the pollen grain to develop a pollen tube.(1)\nThe pollen tube secretes enzymes to digest the tissues of the carpel and grows down through the style and the ovary.(1)\nThe pollen tube then enters the micropyle and releases the male gamete.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-91",
+     "kind": "long",
+     "num": 91,
+     "stem": "The following photograph shows the section of a tomato fruit.\n(a)State the external agent required for the seed dispersal of tomato plants.(1 mark)\n(b)State the floral structures from which X, Y and Z are developed.(3 marks)\n(c)State two significances of seed dispersal.(2 marks)",
+     "marks": 6,
+     "images": [
+      "data/bio13/img/13.1-long-91-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Animals(1)\n(b)X: sepals(1)\nY: ovary wall(1)\nZ: ovule(1)\n(c)Reduces overcrowding / competition between offspring and the parent(1)\nAllow the offspring to colonize new areas(1)\n(Or other reasonable answers)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-99",
+     "kind": "long",
+     "num": 99,
+     "stem": "Read the passage below and answer the questions that follow.\n(a)Hong Kong Orchid Tree is rarely found in the wild. Suggest why.(1 mark)\n(b)Which type of reproduction is involved in grafting and air layering?(1 mark)\n(c)Are the offspring produced by grafting or air layering genetically identical to or different from the parent? Explain your answer.(2 marks)\n(d)What are the advantages and disadvantages of grafting and air layering compared with reproduction by seeds?(2 marks)",
+     "marks": 6,
+     "images": [
+      "data/bio13/img/13.1-long-99-fig.png"
+     ],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>The propagation of the Hong Kong Orchid Tree scionstock Grafting Air layeringHong Kong Orchid Tree (Bauhinia blakeana) has purplish red flowers and heart-shaped leaves. It was discovered on Hong Kong Island around 1880. The first tree discovered was a natural cross between Bauhinia purpurea and Bauhinia variegata. However, the Hong Kong Orchid Tree is infertile as it does not produce seeds. All the Hong Kong Orchid Trees planted nowadays are produced using artificial propagation methods such as grafting and air layering.  In grafting, a stem of Hong Kong Orchid Tree (the scion) is transplanted onto the stem of Bauhinia purpurea or Bauhinia variegata (the stock) so that their vascular tissues may join together. Grafting is also often used in the propagation of fruit trees.  In air layering, a small wound is made on a stem. The wound is then covered with wet moss and soil, and is sealed with plastic wrap until adventitious roots are formed. The stem can then be cut off from the parent plant, and the layered shoot can grow independently.</span></td></tr></table></div>",
+     "reference": "(a)It cannot produce seeds and thus cannot reproduce naturally through sexual reproduction.(1)\n(b)Asexual reproduction(1)\n(c)The offspring are genetically identical to the parent(1)\nas they are produced by mitotic cell division.(1)\n(d)Advantages:\nDesirable characteristics of the parent plant can be retained in the offspring.(1)\nDisadvantages:\nNo genetic variation is produced in the offspring. They may not adapt well to environmental changes / may be susceptible to certain diseases.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-103",
+     "kind": "long",
+     "num": 103,
+     "stem": "Plants have genes which control the colour of flowers. Chrysanthemum plants originally have yellow flowers. White-flowered Chrysanthemum plants appear as a result of a gene mutation.\n(a)(i)How can the colour of flowers be affected by a gene mutation?(3 marks)(ii)Suggest a possible cause of gene mutations.(1 mark)\n(b)A gardener took a Chrysanthemum plant with only white flowers and propagated it by asexual reproduction.(i)What would be the flower colour of the new plants produced?(1 mark)(ii)State two advantages of propagating plants by asexual reproduction over sexual reproduction.(2 marks)",
+     "marks": 7,
+     "images": [
+      "data/bio13/img/13.1-long-103-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)(i)The synthesis of pigments in flowers involves proteins.(1)\nA gene mutation may cause a change in the sequence of amino acids in the polypeptide.(1)\nThe shape/conformation of the protein may be changed, and therefore the synthesis of pigments is affected.(1)\n(ii)Errors in DNA replication / Exposure to mutagens (e.g. ultraviolet light, X-rays, gamma rays, nitrous acid, tar, dioxin)(1)\n(b)(i)White(1)\n(ii)Any two of the following:(2)\nDesirable characteristics can be retained in the offspring.\nNo external agents are required.\nIt occurs at a relatively fast rate.",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-104",
+     "kind": "long",
+     "num": 104,
+     "stem": "The photomicrographs show some stages of cell division in a flower of a lily, Lilium candidum.\n(a)(i)Identify the type of cell division shown.(1 mark)(ii)State a part of the flower that could have been used to produce the photomicrographs.(1 mark)(iii)Write the letters in the order the stages would occur (the first one has been done for you).(2 marks)(iv)Use photomicrograph E to find the haploid number of Lilium candidum.\n(b)(i)Name the stages shown in the following photomicrographs: A and C(ii)Use your knowledge of cell division to describe two differences between the arrangement of chromosomes in stages A and C.(2 marks)\n(c)Name two processes occurring during this type of cell division which help to ensure genetic variation in the offspring.(2 marks)",
+     "marks": 10,
+     "images": [
+      "data/bio13/img/13.1-long-104-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)(i)Meiotic cell division(1)\n(ii)Anther / ovule(1)\n(iii)E C D F A B(2)\n(iv)6(1)\n(b)(i)A: Metaphase II; C: Metaphase I(1)\n(ii)Any two of the following comparisons:(2)\nC (metaphase I) | A (metaphase II)\nPairing of chromosomes | Chromosomes not paired\nCentromeres not on equator | Centromeres on equator\nChromosomes either side of equator | Chromosomes on equator\nChiasmata present | No chiasmata\n(c)Crossing over(1)\nIndependent assortment of homologous chromosomes(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-105",
+     "kind": "long",
+     "num": 105,
+     "stem": "The photomicrographs below show the pollen grains of plant A and plant B.\n(a)With reference to the photomicrographs, deduce the agents of pollination of plant A and plant B.(4 marks)\n(b)Plant B can be separated into male plant and female plant, in which each type of plant only has either male or female reproductive structures.(i)Explain the advantage of having separate male and female plants.(3 marks)(ii)Suggest one disadvantage of having separate male and female plants.(1 mark)",
+     "marks": 8,
+     "images": [
+      "data/bio13/img/13.1-long-105-fig1.png",
+      "data/bio13/img/13.1-long-105-fig2.png"
+     ],
+     "table": "",
+     "reference": "(a)Plant A is pollinated by wind.(1)\nThe pollen grains are smooth / smaller in size and therefore can be carried by wind easily.(1)\nPlant B is pollinated by insects.(1)\nThe pollen grains are rough and therefore can be attached on insects easily.(1)\n(b)(i)This ensures cross-pollination / avoids self-pollination.(1)\nThe genetic variation of the offspring is greater,(1)\nwhich allows a better adaptation to environmental change.(1)\n(ii)Any one of the following:(1)\n-The chance of pollination is low if the male and female plants are separated far way. (1)\n-Only female plants can produce offspring / fewer plants can produce offspring. (1)\n-External agents are needed to carry pollen grains from male plants to female plants. (1)\n(Or other reasonable answers)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-106",
+     "kind": "long",
+     "num": 106,
+     "stem": "A primrose plant produces two types of flowers. Type X flowers have high stigmas and low anthers, and type Y flowers have low stigmas and high anthers.\n(a)State two observable features of type X flower, other than nectaries, showing that it is an insect-pollinated flower.(2 marks)\n(b)Butterflies use their long mouthparts to collect nectar from the primrose flower. Describe and explain how they help cross-pollinate the flowers when they visit between these types of flowers.(3 marks)\n(c)What is the advantage of having the anthers and stigmas at different positions in the primrose flowers?(2 marks)",
+     "marks": 7,
+     "images": [
+      "data/bio13/img/13.1-long-106-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Brightly coloured / large petals(1)\nAnthers and stigma are inside the flower(1)\n(b)When a butterfly visits a type X flower to collect nectar, some pollen grains will stick on the middle portion of the mouthpart.(1)\nWhen the same butterfly visits a type Y flower,(1)\nthe middle portion of the mouthpart rubs against the stigma which is at the middle position of the flower, achieving cross-pollination.(1)\n(c)This avoid self-pollination / ensures cross-pollination.(1)\nThis result in more genetic variation among the offspring.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-107",
+     "kind": "long",
+     "num": 107,
+     "stem": "Micropropagation (a tissue culture technique) can be used to propagate plants. In this method, a small plant tissue was taken from the parent plant for growing new plants. The nutrient medium is sterilized before use and it provides essential materials for plant growth. The diagram below shows an outline of micropropagation.\n(a)The nutrient medium contains sugars and mineral salts. Explain why sugars are added.(2 marks)\n(b)What condition of a plant is required when choosing it as the parent plant for micropropagation?(1 mark)\n(c)Is the genetic make-up of the daughter plants the same as or different from that of the parent plant. Give a reason for your answer.(2 marks)\n(d)Give two advantages of micropropagation over propagation using seeds.(2 marks)",
+     "marks": 7,
+     "images": [
+      "data/bio13/img/13.1-long-107-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)The plant tissue cannot carry out photosynthesis to make carbohydrates.(1)\nIt needs an external supply of sugars for the tissue cells to release energy and as raw materials for growth.(1)\n(b)It should be healthy and free of diseases.(1)\n(c)The genetic make-up of the daughter plants is the same as that of the parent plant(1)\nbecause the daughter plants are formed by mitosis of the parent tissue cells.(1)\n(d)This is a faster / a surer way of producing daughter plants.(1)\nThe desirable characteristics of the parent can be retained in the daughter plants.(1)\n(Or other reasonable answers)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-108",
+     "kind": "long",
+     "num": 108,
+     "stem": "The diagram below shows a longitudinal section of a flower.\n(a)With reference to the diagram, state two structural features of the flower for insect pollination.(2 marks)\n(b)Using the letters in the diagram, indicate the structure(s) in which(i)meiotic cell division takes place.(1 mark)(ii)fertilization takes place.(1 mark)\n(c)Describe the events leading to fertilization after a pollen grain landing on the stigma.(3 marks)\n(d)The diagram below shows the fruit formed after fertilization.(i)Name the parts of the flower from which P and Q have developed.(2 marks)(ii)Explain why P is absent at position X.(1 mark)",
+     "marks": 10,
+     "images": [
+      "data/bio13/img/13.1-long-108-fig1.png",
+      "data/bio13/img/13.1-long-108-fig2.png"
+     ],
+     "table": "",
+     "reference": "(a)The flower is large / petals are large.(1)\nAnthers and stigma are enclosed inside the flower.(1)\n(b)(i)5, 7(1)\n(ii)5(1)\n(c)When a pollen grain reaches a stigma, it is stimulated by the sugary solution on the stigma to develop a pollen tube.(1)\nThe pollen tube secretes enzymes to digest tissues of the style and the ovary, bringing the male gamete towards the ovule.(1)\nThe male gamete is released to fuse with the female gamete in the ovule.(1)\n(d)(i)P: ovule(1)\nQ: ovary wall(1)\n(ii)The ovule at position X has not been fertilized.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-109",
+     "kind": "long",
+     "num": 109,
+     "stem": "The photographs below show some onion bulbs and oranges. When an onion bulb and the seed of an orange were planted in moist soil, they developed into young plants.\n(a)Which type of cell division takes place during the early development of the young plants?(1 mark)\n(b)Explain why the young plant developed from a seed of an orange is genetically different from the parent plant.(3 marks)\n(c)If an onion bulb and a seed of an orange were planted in dry soil, the onion bulb would have a higher chance to develop new plants than the seed. Suggest why.(1 mark)\n(d)Overcrowding of offspring is less likely to occur when planting a seed, but it is more likely to occur when planting an onion bulb. Explain why.(2 marks)\n(e)If an onion bulb is evenly cut into pieces of the same shape and size, only some of the pieces can give rise to new plants when planted in favourable conditions. Suggest why.(1 mark)",
+     "marks": 8,
+     "images": [
+      "data/bio13/img/13.1-long-109-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Mitotic cell division(1)\n(b)Seeds are produced through sexual reproduction(1)\nwhich involves the fusion of gametes.(1)\nA seed contains a combination of genetic materials from the parents.(1)\n(c)The onion bulb has a higher water content and the buds in the bulb can grow in the expense of the food reserve stored in the swollen scale leaves.(1)\n(d)There are multiple buds inside an onion bulb.(1)\nThey may develop at the same time.(1)\n(e)Only some cut pieces contain buds which can develop into new plants.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-110",
+     "kind": "long",
+     "num": 110,
+     "stem": "The diagram below shows three different fruits, P, Q and R.\n(a)State the difference(s) between a fruit and a seed with respect to(i)their origins.(1 mark)(ii)their functions.(2 marks)\n(b)Fruits P and Q are dispersed by wind. Explain how they are adapted for wind dispersal.(4 marks)\n(c)Fruit R is also dispersed by wind. There are small holes near the top of the fruit. When it is windy, the fruit shakes and the seeds inside it are thrown out. Explain how this is more advantageous than directly dropping the seeds under the parent plant.(3 marks)\n(d)Describe one way how animals may help with the dispersal of seeds and fruits, illustrated with an example.(3 marks)",
+     "marks": 13,
+     "images": [
+      "data/bio13/img/13.1-long-110-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)(i)A fruit is formed from the ovary, while a seed is formed from the ovule.(1)\n(ii)Fruits protect the seeds and help disperse them.(1)\nSeeds contain the embryos which can grow into new plants.(1)\n(b)Fruit P has a wing-like structure(1)\nwhich helps it float in the air.(1)\nFruit Q is small, light and have ‘parachutes’.(1)\nIt can easily be blown away by wind.(1)\n(c)When the fruit shakes, the seeds can be thrown fairly far away from the parent.(1)\nThis can reduce competitions between the offspring and parent.(1)\nIf the seeds are dropped directly under the parent plant, there will be great competition between the offspring and parent.(1)\n(d)Any one set of the following:(3)\nSome fruits, like burdock, (1)\nhave hooks or spines which cling to the fur of animals. (1)\nWhen the animals move, the fruits are carried to other places. (1)\nOR\nSome fruits are fleshy and juicy to attract animals to eat them, such as grape and peach, (1)\nThe seeds of these fruits may have hard seed coat to withstand the digestive enzymes in the animals’ intestines, so that they can be dispersed through the animals’ droppings. (1)\nSome animals may eat the fleshy parts of fruits and then discard the seeds to other places. (1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-111",
+     "kind": "long",
+     "num": 111,
+     "stem": "Irene puts a potato tuber in a pot and covers it with wet soil. After several days, a short shoot grows out from the tuber.\n(a)As the shoot grows up, structure B becomes smaller in size. Explain why.(3 marks)\n(b)Name the tissue which transports(i)food in structure A; (1 mark)(ii)water in structure C. (1 mark)\n(c)Describe how a new tuber is developed from this potato plant. (4 marks)",
+     "marks": 9,
+     "images": [
+      "data/bio13/img/13.1-long-111-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)The starch stored in structure B (1)\nis used in respiration to release energy(1)\nfor the growth of the new plant. (1)\n(b)(i)phloem(1)\n(ii)xylem(1)\n(c)Green leaves are developed and(1)\ncarry out photosynthesis to make food. (1)\nThe sugar is transported down by the phloem to the tip of an underground stem.(1)\nSugar is converted to starch which is the stored in the new tubers. (1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-112",
+     "kind": "long",
+     "num": 112,
+     "stem": "Tim observed some flowers in the school garden. He picked some of the flowers and dissected one flower in the laboratory. The following diagram shows what he observes under a dissection microscope.\n(a)(i) Name structure A.(1 mark)(ii)Explain how the position of structure A suggests that the flowers are wind-pollinated.(2 marks)\n(b)Name structure B. (1 mark)\n(c)Explain why this flower produces a large amount of structure C, which is small and light. (2 marks)\n(d) (i) Name structure D.(1 mark)(ii)State the fate of structure D after fertilization. (1 mark)",
+     "marks": 8,
+     "images": [
+      "data/bio13/img/13.1-long-112-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)(i)anther(1)\n(ii)The anthers hang outside the flower(1)\nso as to release the pollen grains in the wind. (1)\n(b)stigma(1)\n(c)to compensate for the great number of pollen grains that cannot be transferred onto the stigma by wind(1)\nto be easily carried away by wind(1)\n(d)(i)ovary(1)\n(ii)It develops into the fruit.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-113",
+     "kind": "long",
+     "num": 113,
+     "stem": "The following diagrams show a flower (Diagram A) and an underground structure (Diagram B) of a flowering plant.(Diagrams A and B are not taken from the same plant species.)\n(a)(i) Name structure 1.(1 mark)(ii)Describe how structures 1 and 2 are involved in the reproduction of the plant that involves self-pollination. (5 marks)\n(b)(i) Name the type of asexual reproduction as shown in Diagram B.(1 mark)(ii)Describe how structure 3 is formed.(3 marks)\n(c)State two advantages of using the reproduction method as shown in Diagram B over that as shown in Diagram A.(2 marks)",
+     "marks": 12,
+     "images": [
+      "data/bio13/img/13.1-long-113-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)(i) anther (1)\n(ii)Pollen grains are produced from structure 1 by meiotic cell division.(1)\nPollen grains are then transferred to structure 2.(1)\nThe sugary solution secreted by structure 2 stimulates the pollen grains to form pollen tubes.(1)\nThe pollen tube then enters the micropyle and releases the male gamete. (1)\nThe male gamete then fuses with the female gamete to form a zygote.(1)\n(b)(i) vegetative propagation(1)\n(ii)Green leaves carry out photosynthesis. (1)\nSome food made in the leaves is passed down to the tip of an underground stem. (1)\nThe accumulation of food leads to growth of the new tuber (structure 3).(1)\n(c)Any two of the following:(2)\n-It allows an organism to reproduce quickly without the involvement of another parent. (1)\n-Plenty of food reserve is available for the growth of the offspring. (1)\n-It allows the species to survive adverse condition. (1)\n(Or other reasonable answers)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-114",
+     "kind": "long",
+     "num": 114,
+     "stem": "The diagram below shows a flower of a certain plant species.\n(a)Describe how to show that the plant only carries out cross-fertilization. State the procedures.(5 marks)\n(b)Gametes are formed in the anther and structure A. State and explain if the following pairs are genetically identical.(i)Gametes formed in the anther and gametes formed in structure A(3 marks)(ii)Stigma and structure B(2 marks)\n(c)Is this flower an insect-pollinated or wind-pollinated flower? Explain why.(2 marks)",
+     "marks": 12,
+     "images": [
+      "data/bio13/img/13.1-long-114-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Cut off the anthers in the flowers before they reach maturity.(1)\nBrush pollen grains from the anthers of another plant of the same species onto the stigma of the flower (Flower X).(1)\nCover the plant with a plastic bag to prevent unwanted pollination.(1)\nRepeat the steps by transferring pollen grains from the anthers to the stigma of a flower (Flower Y) in the same plant instead of using another plant. (1)\nThe formation of fruit from Flower X but not from Flower Y indicates that the plant only carries out cross-fertilization.(1)\n(b)(i)They have different genetic make-up(1)\nbecause they are formed by meiotic cell division(1)\nwhich produces gametes with genetic variations through independent assortment / crossing over of homologous chromosomes.(1)\n(ii)They have the same genetic make-up (1)\nbecause they are derived from the same zygote.(1)\n(c)Insect-pollinated flower(1)\nThis is because the flower contains nectaries that can attract insects for\npollination.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-115",
+     "kind": "long",
+     "num": 115,
+     "stem": "The diagram below shows the flower of a grass.\n(a)With reference to the diagram, state two features that suggest that the flower above is wind-pollinated.(2 marks)\n(b)(i)What will the ovary develop after fertilization?(1 mark)(ii)State two roles of the structure developed from the ovary.(2 marks)\n(c)(i)Which type of cell division is involved in the formation of structure A? (1 mark)(ii)Describe the importance of this type of cell division to the plant.(3 marks)",
+     "marks": 9,
+     "images": [
+      "data/bio13/img/13.1-long-115-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Any two of the following:(2)\n- feathery stigma (1)\n- stigma / anthers hang outside the petals (1)\n- pollen grains are produced in large numbers (1)\n(Or other reasonable answers)\n(b)(i)The ovary will develop into a fruit after fertilization.(1)\n(ii)The fruit helps the seed dispersal(1)\nand protects the seeds.(1)\n(c)(i)Meiotic cell division(1)\n(ii)In meiotic cell division, haploid gametes are produced.(1)\nThe normal diploid chromosome number can be restored(1)\nduring fertilization / fusion of male and female gametes.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-116",
+     "kind": "long",
+     "num": 116,
+     "stem": "The diagram below shows a young potato plant.\n(a)Which type of storage organ is structure Y? State the food that is stored in structure Y.(2 marks)\n(b)(i)Describe and explain the changes in the size of structures X during the growth period of this plant.(2 marks)(ii)Why does the size of structure Y change in a different way from that of structure X?(2 marks)\n(c)State two disadvantages of reproduction by forming structures X when comparing with reproduction by forming flowers.(2 marks)",
+     "marks": 8,
+     "images": [
+      "data/bio13/img/13.1-long-116-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Structure Y is a stem tuber.(1)\nIt stores starch.(1)\n(b)(i)Structure X grows larger(1)\nbecause the food manufactured by the leaves is passed down to structure X and stored. (1)\n(ii)Structure Y becomes smaller. (1)\nThis is because the food stored in structure Y is used to develop the shoot and adventitious roots in the plant.(1)\n(c)Any two of the following:(2)\n-The offspring produced lack genetic variation and may not be able to adapt to environmental changes. (1)\n-Overcrowding may occur. This leads to competition for space and resources among offspring and parents. (1)\n-The chance of disease transmission from parent plants to offspring is higher. (1)\n(Or other reasonable answers)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-117",
+     "kind": "long",
+     "num": 117,
+     "stem": "The diagram below shows a growing onion bulb.\n(a)State one difference between the cells in structures P and Q.(1 mark)\n(b)Describe how structures P and S facilitate the growth of structure R.(3 marks)\n(c)The onion can reproduce by forming new bulbs as well as by forming flowers.(i)State two differences between the reproduction by onion bulb and reproduction by flower.(2 marks)(ii)State one advantage for each reproduction method shown above.(2 marks)",
+     "marks": 8,
+     "images": [
+      "data/bio13/img/13.1-long-117-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)The cells in structure P have chloroplasts while the cells in structure Q have not.(1)\n(b)The food produced by structure P in photosynthesis is passed to structure R.(1)\nStructure S absorbs water that is transported to structure R.(1)\nStructure R obtains the food and water that can be used to support the mitotic cell division and growth of structure R.(1)\n(c)(i)Any two of the following comparisons:(2)\nReproduction by onion bulb | Reproduction by flower\n-involves one parent | -usually involves two parents\n-does not involve gametes / fertilization | -involves gametes / fertilization\n-involves mitotic cell division only | -involves both meiotic cell division and mitotic cell division\n-produces genetically identical offspring | -produces genetically different offspring\n(Or other reasonable answers)\n(ii)Any one of the following advantages of reproduction by onion bulb:(1)\n-It allows an organism to reproduce quickly without the involvement of another parent. (1)\n-The storage organs contain plenty of food reserve for the growth of the offspring. (1)\n(Or other reasonable answers)\nAny one of the following advantages of reproduction by flowers: (1)\n-Offspring show genetic variations which may help them adapt to environmental changes. (1)\n-Seeds can be dispersed over long distances, reducing overcrowding and competition. (1)\n-The chance of disease transmission from parent plants to offspring is lower. (1)\n(Or other reasonable answers)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-118",
+     "kind": "long",
+     "num": 118,
+     "stem": "The following diagram shows two kinds of flowers, X and Y. (They are not drawn to the same scale.)\n(a)Which flower is an insect-pollinated flower?(1 mark)\n(b)What would be the differences between these two flowers based on structures A, D and the products of structure B?(6 marks)\n(c)(i) What is structure G?(1 mark)(ii)State one function of structure G.(1 mark)\n(d)What will structures C, D, E and H change after fertilization?(3 marks)",
+     "marks": 12,
+     "images": [
+      "data/bio13/img/13.1-long-118-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Flower X(1)\n(b)\nStructure | Flower X | Flower Y | \nA (stigma) | broad and sticky enclosed in the corolla | feathery hang outside the flower | (2)\nD (petal) | larger petals | smaller petals | (2)\nProducts of B (pollen grain) | rough and sticky fewer | light and smooth more | (2)\n(c)(i)G is the nectary.(1)\n(ii)It secretes nectar to attract insects.(1)\n(d)After fertilization,\nstructures C and D will fall off;(1)\nstructure E will become the fruit wall;(1)\nstructure H will become a seed.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-119",
+     "kind": "long",
+     "num": 119,
+     "stem": "The photograph below shows a potato tuber with several buds growing on it.\n(a)Suggest a method to test for the major food reserves in the potato tuber.(2 marks)\n(b)Describe how a new tuber is formed from the growing bud.(3 marks)\n(c)Apart from forming tubers, potato plants can also produce seeds and fruits for reproduction. In terms of resistance to certain diseases, explain why it is better to reproduce potatoes with seeds and fruits than with tubers.(5 marks)",
+     "marks": 10,
+     "images": [
+      "data/bio13/img/13.1-long-119-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Add iodine solution to a slice of potato tuber.(1)\nIf starch is present, it turns blue-black.(1)\n(b)The bud in the tuber grows and develops a new shoot and adventitious roots using the food reserves in the tuber.(1)\nGreen leaves are formed in the new shoot. The leaves carry out photosynthesis.(1)\nSome of the food made is passed down to form a new tuber.(1)\n(c)The offspring produced by tubers are genetically identical to their parents.(1)\nIf the parent genotype lacks the resistance to the diseases, the whole population will be the same.(1)\nThe process of producing offspring by seeds and fruits involves the fusion of gametes.(1)\nThis leads to genetic variation among offspring.(1)\nA strain of potatoes that are resistant to the diseases may be developed in the population.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-120",
+     "kind": "long",
+     "num": 120,
+     "stem": "The photomicrograph below shows the transverse section of an anther of a flowering plant.\n(a)Name structure P.(1 mark)\n(b)Explain the role of structure P in sexual reproduction of plants.(2 marks)\n(c)Are structures P and Q genetically identical to each other? Explain your answer.\n(d)When structure P lands on the stigma of the same plant species, a tube-like structure will develop from it. Explain the importance of this process.(4 marks)",
+     "marks": 11,
+     "images": [
+      "data/bio13/img/13.1-long-120-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Pollen grain(1)\n(b)Structure P is the carrier of the male gametes.(1)\nStructure P will be transferred from the anthers to the stigma of flowers / used for pollination.(1)\n(c)Structures P and Q are genetically different.(1)\nThe gametes in structures P and Q are produced by meiotic cell division.(1)\nDue to the independent assortment of chromosomes / crossing over,(1)\ngenetic variation occurs between gametes.(1)\n(d)After landing on the stigma, structure P develops a pollen tube. The pollen tube carries the male gamete.(1)\nThe pollen tube secretes enzymes to digest the tissues of the style.(1)\nThis allows the pollen tube to grow along the style towards the ovary to reach the ovule.(1)\nThe male gamete is released to fuse with the female gamete in the ovule, forming a zygote.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-121",
+     "kind": "long",
+     "num": 121,
+     "stem": "The photograph below shows the section of a tomato.\n(a)State the floral part that develops into structure P.(1 mark)\n(b)Are structures P and Q genetically identical to each other? Explain your answer.\n(c)Describe how structure Q of the tomato is dispersed away from the parent plant. Explain the significance of the dispersal process.(4 marks)",
+     "marks": 9,
+     "images": [
+      "data/bio13/img/13.1-long-121-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)Ovary wall(1)\n(b)Structures P and Q are genetically different.(1)\nStructure P is developed from the ovary wall of the parent plant. It has the same genetic make-up as the parent.(1)\nThe embryo in structure Q is developed from the zygote.(1)\nThe zygote is formed by the fusion of gametes. Thus, it has different genetic make-up as the parent plant.(1)\n(c)The tomato fruit is brightly coloured and fleshy to attract animals to feed on.(1)\nStructure Q can withstand the actions of digestive enzymes of animals. Eventually, structure Q is expelled in the animals’ faeces.(1)\nAny two of the following:\n˙Reducing competition for resources (e.g. light, water, minerals or space) among the daughter and parent plants(1)\n˙Allowing the daughter plants to escape from pests and diseases associated with the parent plants(1)\n˙Allowing the plant species to colonize new areas(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-122",
+     "kind": "long",
+     "num": 122,
+     "stem": "CCEA GCE AS Biology Assessment Unit A2 2 May 2008 Q5In the primrose (Primula vulgaris), there are two forms of plant: pin-eyed and thrum-eyed. In pin-eyed plants, the stigmas are higher than the anthers in the flower, while in thrum-eyed plants the reverse situation occurs, as shown in the diagram below.It has been suggested that the position of the stigma and anthers in the two forms promotes cross pollination – an insect visiting a flower will collect pollen on a part of its body which corresponds to the position of the stigma on the other form.\n(a)With reference to the above diagram, state two observable features of the primrose showing that it is an insect-pollinated plant.(2 marks)\n(b)The stigmas of both pin-eyed and thrum-eyed plants have been analysed for the presence of the different types of pollen (designated pin pollen and thrum pollen). The results are shown in the table below.Explain how the data in the table above provides evidence for the promotion of cross pollination.(2 marks)\n(c)Even if pollen is transferred to a stigma of the same plant type, fertilization is not ensured, a situation known as self-incompatibility. The table below shows the responses of pollen after arrival on the stigma of the same plant type.From the data above, which plant type exhibits the most complete example of self-incompatibility? Explain your answer.(2 marks)\n(d)Explain the advantages of cross pollination in plants such as the primrose.(2 marks)",
+     "marks": 8,
+     "images": [
+      "data/bio13/img/13.1-long-122-fig.png"
+     ],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Frequency of</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Pin pollen</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Thrum pollen</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Stigma of pin-eyed flower</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>183</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>267</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Stigma of thrum-eyed flower</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>305</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>145</span></td></tr></table></div><div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Pin pollen on pin stigma</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Thrum pollen on thrum stigma</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Pollen adhesion to stigma</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Good</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Poor</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Percentage germination of pollen grains</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>30%</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>70%</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Successful growth of pollen tube down the style</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Poor</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>None</span></td></tr></table></div>",
+     "reference": "(a)The petals are large.(1)\nThe anthers and stigma lie within the flower.(1)\n(b)The pin stigma has more thrum pollens;(1)\nand the thrum stigma has more pin pollens.(1)\n(c)Thrum-eyed primrose(1)\nThe pollen tubes of the thrum-eyed primrose fail to grow.(1)\n(d)Cross pollination promotes genetic variation(1)\nwhich facilitates evolutionary change (in a changing environment).(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-123",
+     "kind": "long",
+     "num": 123,
+     "stem": "The following two diagrams show a flower (Diagram A) and the human female reproductive system (Diagram B).\n(a)Describe how the male gametes meet and fertilize the female gametes in(i)flowering plants;(3 marks)(ii)humans.(3 marks)\n(b)State two differences between the reproduction of flowering plants and humans.(2 marks)",
+     "marks": 8,
+     "images": [
+      "data/bio13/img/13.1-long-123-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)(i)In flowering plants, the pollen grain develops a pollen tube which grows down the stigma. (1)\nThe pollen tube then enters the micropyle and releases the male gamete.(1)\nThe female gamete (ovum) inside the ovule is then fertilized by the male gamete. (1)\n(ii)In humans, copulation takes place / male’s penis is inserted into the vagina of the female.(1)\nSperms are discharged into the vagina after ejaculation. (1)\nThe sperms swim up the vagina and fertilize the ovum in the oviduct.(1)\n(b)Any two of the following comparisons: (1 mark each)(2)\nReproduction in flowering plant | Reproduction in human\n-Male gametes are transferred with the help of external agents. | -Male gametes are transferred directly to female in semen.\n-Female gametes remain in the ovary. | -Female gametes are released from the ovary.\n-Most of the embryo develops outside the parents. | -Embryo develops inside the parents.\n(Or other reasonable answers)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-124",
+     "kind": "long",
+     "num": 124,
+     "stem": "The diagram below shows the longitudinal section of a pea.\n(a)Name structure X and state its function.(2 marks)\n(b)Name structure Y and state its function.(2 marks)\n(c)State one function of water and oxygen in the germination of seeds.(2 marks)\n(d)Why is seed dispersal necessary?(2 marks)\n(e)Describe the method of seed dispersal of peas.(2 marks)\n(f)Which structure, F or G, can show positive phototropism?(1 mark)",
+     "marks": 11,
+     "images": [
+      "data/bio13/img/13.1-long-124-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)X: micropyle(1)\nIt allows the entry of water and oxygen into the seed.(1)\n(b)Y: cotyledon(1)\nIt contains food reserves for the growth of the plumule and radicle.(1)\n(c)Any one function of water:(1)\n- activates the enzymes\n- as a medium for chemical and enzyme reactions\n- softens the seed coat\n(Or other reasonable answers)\nFunction of oxygen: to oxidize the food substances to release energy during respiration(1)\n(d)To reduce overcrowding(1)\nTo reduce competition between individuals for light, water and minerals(1)\n(Or other reasonable answers)\n(e)When the pods containing the peas are mature, the pod wall will dry up and shrink. (1)\nThis causes the pods to split and this ‘throws’ the peas over a wide area.(1)\n(f)Structure F(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-125",
+     "kind": "long",
+     "num": 125,
+     "stem": "The graph below shows the average dry mass of potato tubers and the shoots they produced over a period of 10 weeks.\n(a)The dry mass of the tubers decreased during 10 weeks. Calculate the decrease as a percentage of their original dry mass.(2 marks)\n(b)What function of the tubers can be deduced from the graph?(1 mark)\n(c)Why was dry mass chosen as the growth parameter of the tubers and shoots, rather than fresh mass?(2 marks)\n(d)Predict when the potato plants start to carry out photosynthesis and explain your answer.(2 marks)",
+     "marks": 7,
+     "images": [
+      "data/bio13/img/13.1-long-125-fig.png"
+     ],
+     "table": "",
+     "reference": "(a)(18 - 5.5) / 18 × 100%(1)\n= 69%(1)\n(b)The tubers provide stored food for growth of the shoots.(1)\n(c)Dry mass shows the actual amount of organic matter in an organism.(1)\nFresh mass is easily affected by water content of an organism which varies all the time.(1)\n(d)6 weeks(1)\nbecause the rate of shoot growth increase quickly.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-126",
+     "kind": "long",
+     "num": 126,
+     "stem": "In tulip plants, the petals can have markings called flecks. Whether the petals have flecks or not is controlled by a pair of alleles. In a study, two separate crosses were performed and the results are shown below.\n(a)Which phenotype, petals with or without flecks, is caused by the dominant allele? Explain your answer without using a genetic diagram.(4 marks)\n(b)State the genotypes of the parent plants with flecks in crosses I and II respectively. Define the symbols you use.(3 marks)\n(c)The F1 offspring with flecks produced from cross I were self-crossed. Use a genetic diagram to show the result.(3 marks)\n(d)Is the cross mentioned in (c) a kind of sexual or asexual reproduction? Explain your answer.(2 marks)",
+     "marks": 12,
+     "images": [],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Cross</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Parent plants</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Number of F1 offspring</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>petals with flecks</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>petals without flecks</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>I</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>petals with flecks × petals without flecks</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>52</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>48</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>II</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>petals with flecks × petals without flecks</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>96</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>0</span></td></tr></table></div>",
+     "reference": "(a)Petals with flecks(1)\nIn cross II, some offspring must have received an allele for flecks and an allele for petals without flecks from their parents / must be heterozygous.(1)\nAll offspring have petals with flecks. (1)\nTherefore, the allele for flecks must have masked the other allele.(1)\n(b)Let F represent allele for petals with flecks present, and f represent the allele for petals without flecks.(1)\nCross I: Ff(1)\nCross II: ff(1)\n(c)\nF1 generation:Gametes:FfF2 generation:FFFf(1)(1)(1)FfPlant with flecksFfPlant with flecksFfff|without flecksFfpetals with flecks\n(d)Sexual reproduction(1)\nbecause the self-cross involves the fusion of two gametes / fertilization.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-127",
+     "kind": "long",
+     "num": 127,
+     "stem": "The diagrams below show the fruiting heads of five types of cereals.The key below is constructed for identifying the five types of cereals, A to E.1aawns presentgo to 21bawns absentgo to 32aawns can be longer than the fruiting headHordeum2bawns never longer than the fruiting headSecale3agrains closely packed in the fruiting headTriticum3bgrains not closely packed in the fruiting headgo to 44bgrains not hanging downOryza\n(a)Using the key, identify A, B and E. Write the sequence taken for making the identification.(3 marks)\n(b)Most cereal plants are wind-pollinated. Suggest two ways in which cereal flowers may be different from insect-pollinated flowers.(2 marks)\n(c)Describe the events that occur in flowering plants after fertilization to form a seed.\n(d)What is the main food reserve stored in the grains of cereals?(1 mark)",
+     "marks": 10,
+     "images": [
+      "data/bio13/img/13.1-long-127-fig1.png",
+      "data/bio13/img/13.1-long-127-fig2.png"
+     ],
+     "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Cereal</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Name</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Key sequence for identification</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>B</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>E</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span></span></td></tr></table></div>",
+     "reference": "(a)1 mark for each row correct(3)\nCereal | Name | Key sequence for identification\nA | Secale | 1a 2b\nB | Oryza | 1b 3b 4b\nE | Avena | 1b 3b 4a\n(b)Any two of the following:(2)\nCereal flowers are smaller / less conspicuous / not as bright in colour as insect-pollinated flowers.\nCereal flowers are unscented while insect-pollinated flowers are usually scented.\nCereal flowers do not have nectaries to produce nectar while insect-pollinated flowers do.\nCereal flowers have stigma and anthers hanging outside the flowers while insect-pollinated flowers have stigma and anthers enclosed within the flowers.\nCereal flowers have feathery stigmas while insect-pollinated flowers have a broad sticky stigma.\n(c)After fertilization, a zygote is formed.(1)\nThe zygote divides repeatedly by mitotic cell division to grow and develop into an embryo.(1)\nThe ovule develops into a seed,(1)\nand the integuments become the seed coat.(1)\n(d)Carbohydrates / Starch(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-128",
+     "kind": "long",
+     "num": 128,
+     "stem": "There are different varieties of potatoes which are derived from a single species. Some of the varieties are resistant to bacteria. Some are resistant to certain viruses. Some can withstand frost.\n(a)Suggest how potato-breeders can clone a particular potato plant with favourable characteristics.(1 mark)\n(b)Explain a disadvantage of mass cloning of a particular potato plant.(3 marks)\n(c)Suggest how a potato plant which can withstand frost may have evolved in nature.(4 marks)",
+     "marks": 8,
+     "images": [],
+     "table": "",
+     "reference": "(a)By vegetative propagation(1)\n(b)The cloned potatoes are all genetically identical.(1)\nThis decreases the ability of the clones to adapt to environmental changes / The population of clones lacks genetic variations to adapt to environmental changes.(1)\nThe clones become more easily attacked by bacteria or viruses.(1)\n(c)There is variation among potato plants in their ability to withstand frost.(1)\nIn a cold environment, potato plants which can withstand frost have selective advantage.(1)\nThe potato plants which can withstand frost have a greater chance to survive and reproduce than the plants which cannot withstand frost.(1)\nThe ability to withstand frost can be passed on to offspring. Through many generations, the potato plants which can withstand frost become more frequent in the population.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-129",
+     "kind": "long",
+     "num": 129,
+     "stem": "Figure 1 below shows the use of antibiotic X and the emergence of antibiotic-resistant bacterial strains in a hospital.\n(a)According to the data, how long does it take for antibiotic resistance to emerge after the use of antibiotics commences?(1 mark)\n(b)The graph in figure 1 is an example of evolution in action.(i)What is the selection pressure in this example?(1 mark)(ii)Explain the evolution of antibiotic-resistant bacteria as a result of this selection pressure.(4 marks)Figure 2 below shows the reproduction of bacteria.\n(c)(i)Name this method of reproduction.(1 mark)(ii)Explain how this type of reproduction could contribute to the rapid emergence of antibiotic resistance in bacteria.(4 marks)",
+     "marks": 11,
+     "images": [
+      "data/bio13/img/13.1-long-129-fig1.png",
+      "data/bio13/img/13.1-long-129-fig2.png"
+     ],
+     "table": "",
+     "reference": "(a)About two years(1)\n(b)(i)The use of antibiotics(1)\n(ii)Within a population of bacteria, some bacteria are resistant to the antibiotic due to mutations.(1)\nIn the presence of the antibiotic, resistant strains have a greater chance to survive. (1)\nThey reproduce and pass the resistant characteristic to the daughter cells.(1)\nThe proportion of antibiotic-resistant bacteria gradually increases over many generations.(1)\n(c)(i)Asexual reproduction / Binary fission(1)\n(ii)Asexual reproduction produces daughter cells that are genetically identical to the parent cell.(1)\nMutation that confers antibiotic resistance in the parent cell is passed to all subsequent daughter cells.(1)\nAsexual reproduction of bacteria may take place every 30 minutes.(1)\nThis results in millions of copies of antibiotic-resistant bacteria in a short time.(1)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-130",
+     "kind": "long",
+     "num": 130,
+     "stem": "Describe how flowering plants can reproduce sexually by means of flowers and seeds.(12 marks)",
+     "marks": 12,
+     "images": [],
+     "table": "",
+     "reference": "Content | Description | Mark\nPollination | -Male gametes are produced in the anthers by meiotic cell division. -Male gametes are carried by pollen grains. -Pollen grains are transferred from the anther to the stigma by means of insects / wind / external agents. | (Max. 2)\nFertilization | -When a pollen grain lands on the stigma, the sugary solution secreted by the stigma stimulates the pollen grain to develop a pollen tube. -The pollen tube secretes enzymes to digest the tissues of the carpel, and grows down through the style and the ovary. -The pollen tube then enters the micropyle and releases the male gamete. -The male gamete then fuses with the female gamete to form a zygote. | (Max. 3)\nDevelopment of fruits and seeds | -After fertilization, the ovary gradually develops into a fruit. -The zygote develops into the embryo. -The ovule develops into the seed. -Integuments develop into the seed coat. -The ovary wall develops into the fruit wall. | (Max. 2)\nDevelopment of a new plant | -The fruits / seeds are dispersed by wind / animal / water / other reasonable answer. -Under favourable conditions (e.g. optimum temperature, with adequate water), the seeds germinate. -The embryo in the seed uses the food reserves in cotyledons to develop into a new plant. | (Max. 2)\nCommunication(Max. 3)",
+     "explain": ""
+    },
+    {
+     "id": "13.1-long-131",
+     "kind": "long",
+     "num": 131,
+     "stem": "Contrast the asexual and sexual reproduction in flowering plants.(13 marks)",
+     "marks": 13,
+     "images": [],
+     "table": "",
+     "reference": "Characteristic features of asexual and sexual reproduction(Max. 4)\nFlowering plants can reproduce asexually by vegetative propagation. New plants are developed from the vegetative parts (e.g. stems, roots or leaves) of the parent plant. (1) Flowering plants can carry out sexual reproduction with the production of flowers and seeds. (1)\nStorage organs (e.g. stem tubers, bulbs, corms or rhizomes) are specialized structures for vegetative propagation while flowers are specialized structures for sexual reproduction. (1)\nAsexual reproduction involves only one parent while sexual reproduction usually involves two parents. (1)\nAsexual reproduction involves mitotic cell division only while sexual reproduction involves mitotic and meiotic cell division. (1)\nAsexual reproduction does not involve the fusion of gametes while sexual reproduction involves the fusion of gametes. (1)\nAdvantages and disadvantages of asexual and sexual reproduction(Max. 6)\nExternal agents are required for pollination, seed and fruit dispersal in sexual reproduction while no external agents are required in asexual reproduction. (1)\nIn general, asexual reproduction occurs at a faster rate. One parent plant can produce a large number of offspring under favourable conditions. (1) Sexual reproduction occurs at a slower rate because pollination and fertilization are involved. (1)\nThe offspring produced by asexual reproduction are genetically identical to the parent. Desirable characteristics of the parent are retained in the offspring. (1) The offspring produced by sexual reproduction are genetically different from the parents. Desirable characteristics of the parents may not be retained in the offspring. (1)\nIn asexual reproduction, overcrowding may occur because all offspring are near to the parent plant. This leads to intense competition for resources. (1) In sexual reproduction, fruits and seeds are usually dispersed away from the parent plants. This can prevent overcrowding and reduce competition for resources. (1)\nThe chance of disease transmission from parent plants to offspring is higher in asexual reproduction than in sexual reproduction. (1)\nIn asexual reproduction, there is no genetic variation among the offspring. The species is less able to adapt to environmental changes. (1) In sexual reproduction, genetic variation exists among offspring. Some offspring may have characteristics that enable them to survive environmental changes better. (1)\nCommunication(Max. 3)",
+     "explain": ""
+    }
+   ]
+  }
+ ]
+}

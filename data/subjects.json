@@ -17,6 +17,10 @@
         {
           "unit": "Unit 12",
           "root": "data/bio12/"
+        },
+        {
+          "unit": "Unit 13",
+          "root": "data/bio13/"
         }
       ]
     },

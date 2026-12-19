@@ -157,7 +157,10 @@
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
-  var DATA_ROOT = 'data/bio12/';
+  var DATA_ROOT = (function () {
+    var m = /[?&]u=([^&]+)/.exec(location.search);
+    return 'data/' + (m ? decodeURIComponent(m[1]) : 'bio12') + '/';
+  })();
   var index = null, section = null, sectionId = '', typeKey = null, items = [], idx = 0;
   var results = {};   // idx -> {ok:true|false|null, ...}
   var current = 'viewTypes';

@@ -142,20 +142,24 @@
       $('chapterList').innerHTML = '<div class="empty">该科目暂无题目，后续会陆续添加。</div>';
       return;
     }
-    $('unitTitle').textContent = sub.name + ' · ' + (units[0].unit || '章节');
+    $('unitTitle').textContent = sub.name + ' · 章节';
     $('chapterList').innerHTML = '<div class="loading">正在加载章节…</div>';
     try {
-      var r = await fetch(units[0].root + 'index.json?v=' + Date.now(), { cache: 'no-store' });
-      var idx = await r.json();
-      $('unitTitle').textContent = sub.name + ' · ' + (idx.unit || units[0].unit || '');
+      var html = '';
+      for (var i = 0; i < units.length; i++) {
+        var u = units[i];
+        var key = (u.root || '').replace(/\/+$/, '').split('/').pop();
+        var r = await fetch(u.root + 'index.json?v=' + Date.now(), { cache: 'no-store' });
+        var idx = await r.json();
+        html += '<p class="sec-title" style="margin-top:14px">' + (idx.unit || u.unit || '') + '</p>';
+        (idx.sections || []).forEach(function (sec) {
+          html += '<button class="row-btn" data-id="' + sec.id + '" data-key="' + key + '" style="margin-bottom:10px"><span>' + sec.title + '</span><span class="tag">' + (sec.desc || '') + '</span></button>';
+        });
+      }
       var box = $('chapterList');
-      box.innerHTML = '';
-      (idx.sections || []).forEach(function (sec) {
-        var b = document.createElement('button');
-        b.className = 'row-btn';
-        b.innerHTML = '<span>' + sec.title + '</span><span class="tag">' + (sec.desc || '') + '</span>';
-        b.onclick = function () { location.href = 'quiz.html?s=' + encodeURIComponent(sec.id) + '&v=2'; };
-        box.appendChild(b);
+      box.innerHTML = html;
+      Array.prototype.forEach.call(box.querySelectorAll('.row-btn'), function (b) {
+        b.onclick = function () { location.href = 'quiz.html?s=' + encodeURIComponent(b.getAttribute('data-id')) + '&u=' + encodeURIComponent(b.getAttribute('data-key')) + '&v=2'; };
       });
     } catch (e) {
       $('chapterList').innerHTML = '<div class="empty">章节加载失败，请刷新重试。</div>';
