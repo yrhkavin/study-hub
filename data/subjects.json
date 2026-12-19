@@ -1,17 +1,69 @@
 {
   "subjects": [
-    { "id": "geo", "name": "地理", "units": [] },
-    { "id": "chem", "name": "化学", "units": [] },
-    { "id": "bio", "name": "生物", "units": [ { "unit": "Unit 12", "root": "data/bio12/" } ] },
-    { "id": "whist", "name": "世界历史", "units": [] },
-    { "id": "mathox", "name": "数学（牛津）", "units": [] },
-    { "id": "phys", "name": "物理", "units": [] },
-    { "id": "engo", "name": "英文 (Oxford)", "units": [] },
-    { "id": "chist", "name": "中国历史", "units": [] },
-    { "id": "chijt", "name": "中文（教图）", "units": [] },
-    { "id": "chiks", "name": "中文（启思）", "units": [] },
-    { "id": "ces", "name": "CES（雅集）", "units": [] },
-    { "id": "ictu", "name": "ICT (UPEP)", "units": [] },
-    { "id": "icte", "name": "ICT（教育）", "units": [] }
+    {
+      "id": "geo",
+      "name": "地理",
+      "units": []
+    },
+    {
+      "id": "chem",
+      "name": "化学",
+      "units": []
+    },
+    {
+      "id": "bio",
+      "name": "生物",
+      "units": [
+        {
+          "unit": "Unit 12",
+          "root": "data/bio12/"
+        }
+      ]
+    },
+    {
+      "id": "whist",
+      "name": "世界历史",
+      "units": []
+    },
+    {
+      "id": "mathox",
+      "name": "数学",
+      "units": []
+    },
+    {
+      "id": "phys",
+      "name": "物理",
+      "units": []
+    },
+    {
+      "id": "engo",
+      "name": "英文",
+      "units": []
+    },
+    {
+      "id": "chist",
+      "name": "中国历史",
+      "units": []
+    },
+    {
+      "id": "chijt",
+      "name": "中文（教图）",
+      "units": []
+    },
+    {
+      "id": "chiks",
+      "name": "中文（启思）",
+      "units": []
+    },
+    {
+      "id": "ces",
+      "name": "CES",
+      "units": []
+    },
+    {
+      "id": "icte",
+      "name": "ICT",
+      "units": []
+    }
   ]
 }
