@@ -27,6 +27,11 @@
   .progress { font-size:12.5px; color:var(--sub); margin-bottom:10px; display:flex; justify-content:space-between; }
   .bar { height:6px; background:#eef2f7; border-radius:99px; overflow:hidden; margin-bottom:16px; }
   .bar > i { display:block; height:100%; background:linear-gradient(90deg,var(--brand),var(--brand2)); width:0; transition: width .25s; }
+  .slider-wrap { display:flex; align-items:center; gap:10px; margin-bottom:16px; }
+  .slider-wrap input[type=range] { flex:1; height:6px; accent-color:#3b82f6; cursor:pointer; }
+  .qjump { width:58px; border:1px solid var(--line); border-radius:10px; padding:5px 6px; font-size:13px; text-align:center; color:var(--ink); background:#fbfdff; outline:none; }
+  .qjump:focus { border-color:#93c5fd; box-shadow:0 0 0 3px rgba(59,130,246,.12); }
+  .qtotal { font-size:12.5px; color:var(--sub); white-space:nowrap; }
   .stem { font-size:16px; line-height:1.65; margin:0 0 6px; white-space:pre-wrap; }
   .marks { font-size:12.5px; color:var(--sub); margin-bottom:10px; }
   .imgs { display:grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin:12px 0; }
@@ -91,7 +96,11 @@
   <div id="viewQuiz" class="hidden">
     <div class="card">
       <div class="progress"><span id="qProgress">1 / 10</span><span id="qScore">正确 0</span></div>
-      <div class="bar"><i id="qBar"></i></div>
+      <div class="slider-wrap">
+        <input type="range" id="qSlider" min="1" max="1" value="1" step="1">
+        <input type="number" id="qJump" class="qjump" min="1" max="1" value="1" title="输入题号跳转">
+        <span class="qtotal" id="qTotal">/ 1</span>
+      </div>
       <div id="qBody"></div>
       <div class="actions" id="qActions"></div>
     </div>
@@ -185,7 +194,14 @@
     var q = items[idx];
     $('qProgress').textContent = (idx + 1) + ' / ' + items.length;
     $('qScore').textContent = '正确 ' + right;
-    $('qBar').style.width = (idx / items.length * 100) + '%';
+    var sl = $('qSlider');
+    if (sl) {
+      sl.max = items.length; sl.value = idx + 1;
+      var jp = $('qJump');
+      if (jp) { jp.max = items.length; jp.value = idx + 1; }
+      var qt = $('qTotal');
+      if (qt) qt.textContent = '/ ' + items.length;
+    }
 
     var html = '';
     if (q.passage) html += '<div class="muted" style="margin-bottom:10px;white-space:pre-wrap">' + esc(q.passage) + '</div>';
@@ -353,6 +369,29 @@
     $('resultTitle').textContent = (section.title || '') + ' · ' + (typeKey === 'mc' ? '选择题' : typeKey === 'tf' ? '判断题' : '练习') + ' 完成';
     $('resultNote').textContent = '答对 ' + right + ' 题，答错 ' + (items.length - right) + ' 题。';
   }
+
+  (function initSlider() {
+    var sl = $('qSlider'), jp = $('qJump');
+    if (sl) {
+      sl.addEventListener('input', function () {
+        if (jp) jp.value = sl.value;
+        $('qProgress').textContent = sl.value + ' / ' + items.length;
+      });
+      sl.addEventListener('change', function () {
+        idx = parseInt(sl.value, 10) - 1;
+        renderQ();
+      });
+    }
+    if (jp) {
+      jp.addEventListener('change', function () {
+        var v = parseInt(jp.value, 10);
+        if (isNaN(v)) { jp.value = idx + 1; return; }
+        v = Math.max(1, Math.min(items.length || 1, v));
+        idx = v - 1;
+        renderQ();
+      });
+    }
+  })();
 
   $('againBtn').onclick = function () {
     var t = (section.types || []).filter(function (x) { return x.key === typeKey; })[0];
