@@ -90,6 +90,9 @@
   .wrong-list { display:flex; flex-direction:column; gap:8px; margin-top:6px; }
   .wrong-item { display:flex; gap:10px; align-items:flex-start; border:1px solid var(--line); border-radius:12px; padding:10px 12px; background:#fff; cursor:pointer; text-align:left; font-size:13.5px; line-height:1.5; color:var(--ink); }
   .wrong-item .wnum { flex:0 0 auto; font-weight:700; color:#e11d48; }
+  #lightbox { position:fixed; inset:0; background:rgba(15,23,42,.9); display:grid; place-items:center; padding:18px; z-index:999; cursor:zoom-out; }
+  #lightbox img { max-width:100%; max-height:100%; border-radius:12px; background:#fff; }
+  .imgs img, .tbl-wrap img, .opt img, .tbl img { cursor:zoom-in; }
   .hidden { display:none !important; }
   .wrap { display:none; }
   body.authed .wrap { display:block; }
@@ -121,7 +124,7 @@
     <div class="card">
       <div class="progress">
         <span id="qProgress">1 / 10</span>
-        <span><span id="qScore">已答 0 · 正确 0</span> <button class="linkbtn" id="resetBtn">重置本轮</button></span>
+        <span><span id="qScore">已答 0 · 正确 0</span> <button class="linkbtn" id="finishBtn">结束本轮</button> <button class="linkbtn" id="resetBtn">重置本轮</button></span>
       </div>
       <div class="slider-wrap">
         <input type="range" id="qSlider" min="1" max="1" value="1" step="1">
@@ -148,20 +151,23 @@
   </div>
 </div>
 
+<div id="lightbox" class="hidden"><img id="lightboxImg" src="" alt=""></div>
+
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var DATA_ROOT = 'data/bio12/';
-  var index = null, section = null, typeKey = null, items = [], idx = 0;
+  var index = null, section = null, sectionId = '', typeKey = null, items = [], idx = 0;
   var results = {};   // idx -> {ok:true|false|null, ...}
   var current = 'viewTypes';
 
   function fmtStem(t) {
-    return String(t == null ? '' : t)
-      .replace(/\t/g, ' ')
-      .replace(/[ \u3000]*\((a|b|c|d|e|f|g|h)\)[ \t]*/g, '\n\n($1) ')
-      .replace(/\n{3,}/g, '\n\n')
-      .replace(/^\s+/, '');
+    var s = String(t == null ? '' : t).replace(/\t/g, ' ');
+    // 仅在小问起点（行首/句末标点后）断行；句中引用的 (a) and (b) 不断行
+    s = s.replace(/(^|[\n]|[.:?;。！!])\s*[ \u3000]*\((a|b|c|d|e|f|g|h)\)[ \t]*/g, function (m, pre, L) {
+      return pre + '\n\n(' + L + ') ';
+    });
+    return s.replace(/\n{3,}/g, '\n\n').replace(/^\s+/, '');
   }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function show(v) {
@@ -193,6 +199,7 @@
   async function openSection(s) {
     var r = await fetch(DATA_ROOT + s.file + '?v=' + Date.now(), { cache: 'no-store' });
     section = await r.json();
+    sectionId = s.id || '';
     $('typeTitle').textContent = index.subject + ' · ' + s.title + ' — 选择题型';
     $('pageSub').textContent = s.title + ' · 选择要练习的题型';
     var box = $('typeChips');
@@ -207,11 +214,28 @@
     show('viewTypes');
   }
 
+  /* ---------- 断点续做 ---------- */
+  function storeKey() { return 'sh_quiz_' + sectionId + '_' + typeKey; }
+  function saveState() {
+    try { localStorage.setItem(storeKey(), JSON.stringify({ n: items.length, idx: idx, r: results, t: Date.now() })); } catch (e) {}
+  }
+  function clearState() { try { localStorage.removeItem(storeKey()); } catch (e) {} }
+
   function startQuiz(t) {
     typeKey = t.key;
     items = (t.items || []).slice();
     idx = 0;
     results = {};
+    try {
+      var raw = localStorage.getItem(storeKey());
+      if (raw) {
+        var st = JSON.parse(raw);
+        if (st && st.n === items.length && st.r && typeof st.r === 'object') {
+          results = st.r;
+          idx = Math.max(0, Math.min(items.length - 1, parseInt(st.idx, 10) || 0));
+        }
+      }
+    } catch (e) {}
     $('pageSub').textContent = (section.title || '') + ' · ' + t.label;
     show('viewQuiz');
     renderQ();
@@ -267,6 +291,7 @@
     else if (q.kind === 'fill') renderFill(q);
     else if (q.kind === 'matching') renderMatching(q);
     else renderOpen(q);
+    saveState();
   }
 
   /* ---------- 选择题 / 判断题 ---------- */
@@ -566,6 +591,7 @@
   }
 
   function finish() {
+    clearState();
     show('viewResult');
     var total = items.length, done = doneCount(), right = rightCount(), open = openCount();
     $('resultScore').textContent = right + ' / ' + total;
@@ -622,8 +648,10 @@
       if (doneCount() && !confirm('确定要重置本轮吗？已作答的记录会清空。')) return;
       results = {};
       idx = 0;
+      clearState();
       renderQ();
     };
+    $('finishBtn').onclick = function () { finish(); };
   })();
 
   $('againBtn').onclick = function () {
@@ -631,6 +659,41 @@
     if (t) startQuiz(t);
   };
   $('backTypesBtn').onclick = function () { show('viewTypes'); };
+
+  /* ---------- 图片放大 ---------- */
+  function hideLightbox() { $('lightbox').classList.add('hidden'); }
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t && t.tagName === 'IMG' && (t.closest('.imgs') || t.closest('.tbl-wrap') || t.closest('.tbl') || t.closest('.opt'))) {
+      e.preventDefault(); e.stopPropagation();
+      $('lightboxImg').src = t.src;
+      $('lightbox').classList.remove('hidden');
+      return;
+    }
+    if (t && (t.id === 'lightbox' || t.id === 'lightboxImg')) { hideLightbox(); }
+  }, true);
+
+  /* ---------- 键盘快捷键 ---------- */
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { hideLightbox(); return; }
+    if (current !== 'viewQuiz') return;
+    var tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    var q = items[idx];
+    var k = (e.key || '').toLowerCase();
+    var keys = ['a', 'b', 'c', 'd', 'e', 'f'];
+    if (keys.indexOf(k) >= 0 && q && (q.kind === 'tf' || q.kind === 'mc') && !results[idx]) {
+      var n = keys.indexOf(k);
+      if (n < (q.options || []).length) { pick(n, q); e.preventDefault(); }
+      return;
+    }
+    if (e.key === 'ArrowLeft') { if (idx > 0) { idx--; renderQ(); } e.preventDefault(); return; }
+    if (e.key === 'ArrowRight') { if (idx < items.length - 1) { idx++; renderQ(); } e.preventDefault(); return; }
+    if (e.key === 'Enter' && results[idx]) {
+      var nb = $('qActions').querySelector('button.btn.primary');
+      if (nb) { nb.click(); e.preventDefault(); }
+    }
+  });
 
   $('backBtn').onclick = function (e) {
     e.preventDefault();
