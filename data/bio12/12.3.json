@@ -350,7 +350,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "alimentary canal"
+          "reference": "alimentary canal",
+          "explain": "消化在一根长肌肉管中进行，这根管称为消化道（alimentary canal）。"
         },
         {
           "id": "12.3-fill-24",
@@ -360,7 +361,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a)alimentary canal, (b)gut"
+          "reference": "(a)alimentary canal, (b)gut",
+          "explain": "(a) 消化道 alimentary canal；(b) 肠道 gut（与 alimentary canal 同义）。"
         },
         {
           "id": "12.3-fill-25",
@@ -370,7 +372,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "digestion"
+          "reference": "digestion",
+          "explain": "食物被分解成较小分子以便吸收的过程称为消化（digestion）。"
         },
         {
           "id": "12.3-fill-26",
@@ -380,7 +383,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "mechanical digestion"
+          "reference": "mechanical digestion",
+          "explain": "只把食物弄碎、不产生新物质的过程是机械消化（mechanical digestion）。"
         },
         {
           "id": "12.3-fill-27",
@@ -390,7 +394,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "chemical digestion"
+          "reference": "chemical digestion",
+          "explain": "酶把复杂食物物质分解成简单物质的过程是化学消化（chemical digestion）。"
         },
         {
           "id": "12.3-fill-28",
@@ -400,7 +405,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "enzyme"
+          "reference": "enzyme",
+          "explain": "唾液含酶（enzyme，唾液淀粉酶），可把淀粉分解成糖。"
         },
         {
           "id": "12.3-fill-29",
@@ -410,7 +416,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "gastric juice"
+          "reference": "gastric juice",
+          "explain": "胃壁的腺体分泌胃液（gastric juice）。"
         },
         {
           "id": "12.3-fill-30",
@@ -420,7 +427,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a)digestive, (b)transport"
+          "reference": "(a)digestive, (b)transport",
+          "explain": "(a) 消化系统（digestive system）负责分解食物；(b) 运输系统（transport system）把养分送到全身。"
         },
         {
           "id": "12.3-fill-31",
@@ -430,7 +438,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a)small intestine, (b)absorption"
+          "reference": "(a)small intestine, (b)absorption",
+          "explain": "已消化的食物穿过 (a) 小肠（small intestine）的壁进入微血管，这过程称为 (b) 吸收（absorption）。"
         },
         {
           "id": "12.3-fill-32",
@@ -440,7 +449,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "enzymes"
+          "reference": "enzymes",
+          "explain": "消化液含有酶（enzymes），负责化学消化。"
         },
         {
           "id": "12.3-fill-33",
@@ -450,7 +460,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a)incisors, (b)canines, (c)premolars, (d)molars"
+          "reference": "(a)incisors, (b)canines, (c)premolars, (d)molars",
+          "explain": "四种牙齿分别是 (a) 门齿（incisors）、(b) 犬齿（canines）、(c) 前臼齿（premolars）、(d) 臼齿（molars）。"
         },
         {
           "id": "12.3-fill-34",
@@ -460,7 +471,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a)crown, (b)root"
+          "reference": "(a)crown, (b)root",
+          "explain": "露出牙肉的部分是 (a) 牙冠（crown）；埋在牙槽骨内的部分是 (b) 牙根（root）。"
         },
         {
           "id": "12.3-fill-35",
@@ -470,7 +482,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "pulp cavity"
+          "reference": "pulp cavity",
+          "explain": "牙齿中央含血管和神经的部分是牙髓腔（pulp cavity）。"
         },
         {
           "id": "12.3-fill-36",
@@ -480,7 +493,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "Dental floss"
+          "reference": "Dental floss",
+          "explain": "牙线（dental floss）是由人造纤维制成的细线，用来清洁牙刷无法到达的牙缝。"
         },
         {
           "id": "12.3-fill-37",
@@ -490,7 +504,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "(a)Tooth decay, (b)plaque"
+          "reference": "(a)Tooth decay, (b)plaque",
+          "explain": "(a) 蛀牙（tooth decay）是由口腔细菌引致的口腔疾病；细菌在牙面形成黏性的一层 (b) 牙菌斑（plaque）。"
         },
         {
           "id": "12.3-fill-38",
@@ -500,7 +515,8 @@
           "marks": 1,
           "images": [],
           "table": "",
-          "reference": "enamel"
+          "reference": "enamel",
+          "explain": "牙齿最外层白色而坚硬的是牙釉质（enamel）。"
         }
       ]
     },
@@ -516,7 +532,8 @@
           "marks": 1,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.\tmouth cavity</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\tsecretes bile</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.\toesophagus</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\tfaeces are expelled from the body through here</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.\tstomach</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\tfood is taken into the alimentary canal through here</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.\tsmall intestine</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\tfood passes down through here to the stomach</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5.\tliver</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\tchurns food</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6.\tpancreas</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(f)\there some water and minerals are absorbed, the remaining waste become semi-solid faeces</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7.\tlarge intestine</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(g)\there food is mixed with bile and pancreatic juice</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>8.\tanus</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(h)\tsecretes pancreatic juice</span></td></tr></table></div>",
-          "reference": "1(c), 2(d), 3(e), 4(g), 5(a), 6(h), 7(f), 8(b)"
+          "reference": "1(c), 2(d), 3(e), 4(g), 5(a), 6(h), 7(f), 8(b)",
+          "explain": "配对结果：1. mouth cavity → (c) food is taken into the alimentary canal through here；2. oesophagus → (d) food passes down through here to the stomach；3. stomach → (e) churns food；4. small intestine → (g) here food is mixed with bile and pancreatic juice；5. liver → (a) secretes bile；6. pancreas → (h) secretes pancreatic juice；7. large intestine → (f) here some water and minerals are absorbed, the remaining waste become semi-solid faeces；8. anus → (b) faeces are expelled from the body through here。"
         },
         {
           "id": "12.3-matching-40",
@@ -526,7 +543,8 @@
           "marks": 1,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.\tgastric juice</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\tsubstance that helps break down food by chemical digestion</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.\tintestinal juice</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\tproduced by the glands in the stomach wall</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.\tsaliva</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\temulsifies lipids</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.\tpancreatic juice</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\tfood is broken into smaller pieces without changing into a new substance</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5.\tbile</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\tproduced by the glands in the walls of the small intestine</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6.\tmechanical digestion</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(f)\tcomplex food substances are broken down into simple food substances by chemical reactions</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7.\tchemical digestion</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(g)\tproduced by salivary glands, contains an enzyme which breaks down starch into sugar</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>8.\tdigestive enzyme</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(h)\tproduced by the pancreas</span></td></tr></table></div>",
-          "reference": "1(b), 2(e), 3(g), 4(h), 5(c), 6(d), 7(f), 8(a)"
+          "reference": "1(b), 2(e), 3(g), 4(h), 5(c), 6(d), 7(f), 8(a)",
+          "explain": "配对结果：1. gastric juice → (b) produced by the glands in the stomach wall；2. intestinal juice → (e) produced by the glands in the walls of the small intestine；3. saliva → (g) produced by salivary glands, contains an enzyme which breaks down starch into sugar；4. pancreatic juice → (h) produced by the pancreas；5. bile → (c) emulsifies lipids；6. mechanical digestion → (d) food is broken into smaller pieces without changing into a new substance；7. chemical digestion → (f) complex food substances are broken down into simple food substances by chemical reactions；8. digestive enzyme → (a) substance that helps break down food by chemical digestion。"
         },
         {
           "id": "12.3-matching-41",
@@ -536,7 +554,8 @@
           "marks": 1,
           "images": [],
           "table": "<div class=\"tbl-wrap\"><table style=\"border-collapse:collapse;width:100%%;font-size:13.5px\"><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column A</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>Column B</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>1.\tdentine</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(a)\ta sticky invisible layer formed by bacteria and food debris on teeth</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>2.\ttooth decay</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(b)\tthe inner layer of tooth that contains blood vessels and nerves</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>3.\tplaque</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(c)\tused for crushing and grinding food</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>4.\tpremolars and molars</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(d)\tan oral disease of the gums</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>5.\troot</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(e)\tacid damages the enamel and make a hole in the tooth</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>6.\tincisors</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(f)\tpointed and used for tearing food</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>7.\tcanines</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(g)\tliving tissue in teeth underneath the enamel</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>8.\tperiodontal disease</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(h)\tthey are sharp and look like chisels and are used for biting and cutting food</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>9.\tpulp cavity</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(i)\thard material on the outer surface of a tooth</span></td></tr><tr><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>10.\tenamel</span></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"></td><td style=\"border:1px solid #e2e8f0;padding:6px 8px;text-align:center;vertical-align:middle\"><span>(j)\tthe part of a tooth embedded inside the jawbone</span></td></tr></table></div>",
-          "reference": "1(g), 2(e), 3(a), 4(c), 5(j), 6(h), 7(f), 8(d), 9(b), 10(i)"
+          "reference": "1(g), 2(e), 3(a), 4(c), 5(j), 6(h), 7(f), 8(d), 9(b), 10(i)",
+          "explain": "配对结果：1. dentine → (g) living tissue in teeth underneath the enamel；2. tooth decay → (e) acid damages the enamel and make a hole in the tooth；3. plaque → (a) a sticky invisible layer formed by bacteria and food debris on teeth；4. premolars and molars → (c) used for crushing and grinding food；5. root → (j) the part of a tooth embedded inside the jawbone；6. incisors → (h) they are sharp and look like chisels and are used for biting and cutting food；7. canines → (f) pointed and used for tearing food；8. periodontal disease → (d) an oral disease of the gums；9. pulp cavity → (b) the inner layer of tooth that contains blood vessels and nerves；10. enamel → (i) hard material on the outer surface of a tooth。"
         }
       ]
     },
@@ -903,7 +922,8 @@
                 "3 and 4 only",
                 "3, 4 and 5 only"
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "胃、胰和小肠都能分泌消化蛋白质的酶（胃蛋白酶、胰蛋白酶等），即 3、4、5。"
             },
             {
               "label": "b",
@@ -914,7 +934,8 @@
                 "1 and 2 only",
                 "4 and 5 only"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "只有胰能分泌消化脂质的酶（脂肪酶），即 5。"
             }
           ],
           "images": [
@@ -1040,7 +1061,8 @@
                 "T",
                 "S"
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "消化在小肠（T）完成。"
             },
             {
               "label": "b",
@@ -1051,7 +1073,8 @@
                 "R",
                 "T"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "蛋白质的化学消化始于胃（Q）。"
             },
             {
               "label": "c",
@@ -1062,7 +1085,8 @@
                 "R",
                 "S"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "机械消化和化学消化都在胃（Q）进行。"
             }
           ],
           "images": [
@@ -1154,7 +1178,8 @@
                 "7",
                 "8"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "胰分泌脂肪酶（lipase）消化脂质，对应图中的 3。"
             },
             {
               "label": "b",
@@ -1165,7 +1190,8 @@
                 "8",
                 "9"
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "胃液含盐酸，胃（2）的内容物最酸。"
             },
             {
               "label": "c",
@@ -1176,7 +1202,8 @@
                 "5",
                 "6"
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "腹泻通常是大肠（5）吸收水分功能不良所致。"
             },
             {
               "label": "d",
@@ -1187,7 +1214,8 @@
                 "(1) and (2) only",
                 "(1), (2) and (3)"
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "腹泻是因为大肠吸收水分太慢（(1) 正确）。"
             },
             {
               "label": "e",
@@ -1198,7 +1226,8 @@
                 "4.",
                 "5."
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "已消化的食物主要在小肠（4）被吸收。"
             },
             {
               "label": "f",
@@ -1209,7 +1238,8 @@
                 "4, 5 and 9 only",
                 "1, 4, 5 and 9 only"
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "蠕动在食道、小肠、大肠等整条消化道都会发生（1、4、5、9）。"
             }
           ],
           "images": [
@@ -1245,13 +1275,15 @@
               "label": "a",
               "stem": "Which of the following correctly matches the three food substances?",
               "options": [],
-              "answer": 1
+              "answer": 1,
+              "explain": "按曲线起始位置判断：碳水化合物在口腔开始消化、蛋白质在胃开始、脂质在小肠开始，X、Y、Z 分别对应碳水化合物、蛋白质、脂质。"
             },
             {
               "label": "b",
               "stem": "Which of the following correctly matches the parts of the human digestive system?",
               "options": [],
-              "answer": 2
+              "answer": 2,
+              "explain": "按图中 (1)–(5) 的部位依次为口腔、食道、胃、小肠、大肠，对照即可选出。"
             }
           ],
           "images": [
@@ -1275,7 +1307,8 @@
                 "P and S only.",
                 "R and S only"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "碳水化合物在口腔（P）和小肠（R）被消化。"
             },
             {
               "label": "b",
@@ -1286,7 +1319,8 @@
                 "structure T.",
                 "structure U."
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "水和已消化的食物主要在小肠（R）被吸收。"
             },
             {
               "label": "c",
@@ -1297,7 +1331,8 @@
                 "(1) and (4) only",
                 "(1), (3) and (4) only"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "减少胃（S）的容量可减少进食量；缩短小肠（R）长度可减少吸收，两者有助控制体重。"
             },
             {
               "label": "d",
@@ -1308,7 +1343,8 @@
                 "structure T.",
                 "structure U."
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "粪便在大肠（T）形成。"
             }
           ],
           "images": [
@@ -1370,7 +1406,8 @@
                 "M",
                 "N"
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "食道（N）没有消化和吸收作用，也没有消化液。"
             },
             {
               "label": "b",
@@ -1381,7 +1418,8 @@
                 "M",
                 "N"
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "小肠（K）消化食物的量最多，并有消化液。"
             }
           ],
           "images": [],
@@ -1492,7 +1530,8 @@
                 "Molar",
                 "Incisor"
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "（1）形状像凿子、用于咬切食物，是门齿（incisor）。"
             },
             {
               "label": "b",
@@ -1503,7 +1542,8 @@
                 "Molar",
                 "Incisor"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "（2）尖锐、用于撕裂食物，是犬齿（canine）。"
             },
             {
               "label": "c",
@@ -1514,7 +1554,8 @@
                 "They are used for grinding and crushing food.",
                 "They are used for biting and cutting food."
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "（3）（4）表面宽阔，用于磨碎和压碎食物（前臼齿和臼齿）。"
             }
           ],
           "images": [
@@ -1538,7 +1579,8 @@
                 "3",
                 "4"
               ],
-              "answer": 2
+              "answer": 2,
+              "explain": "牙髓腔（3）内含血管和神经。"
             },
             {
               "label": "b",
@@ -1549,7 +1591,8 @@
                 "4",
                 "5"
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "氟化物可保护牙釉质（1），使其更耐酸。"
             },
             {
               "label": "c",
@@ -1560,7 +1603,8 @@
                 "2 and 3 only",
                 "1, 2 and 5 only"
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "牙釉质、牙本质和牙骨质（1、2、5）都含丰富的钙。"
             }
           ],
           "images": [
@@ -1794,7 +1838,8 @@
                 "(1) and (3) only",
                 "(2) and (3) only"
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "脂肪被分解为脂肪酸和甘油，即 (2) 和 (3)。"
             },
             {
               "label": "b",
@@ -1805,7 +1850,8 @@
                 "Enzyme Y",
                 "Enzyme Z"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "洗衣粉的酶需在碱性及温和温度下有最高活性，故 Enzyme X 最合适。"
             }
           ],
           "images": [
@@ -1860,7 +1906,8 @@
               "label": "a",
               "stem": "Which of the following correctly shows the results of the iodine test?",
               "options": [],
-              "answer": 2
+              "answer": 2,
+              "explain": "含淀粉的试管加碘液变蓝黑色；另一支的淀粉已被酶分解，加碘液不变蓝。"
             },
             {
               "label": "b",
@@ -1871,7 +1918,8 @@
                 "To study the reaction between starch and distilled water",
                 "To study the properties of starch solution"
               ],
-              "answer": 1
+              "answer": 1,
+              "explain": "实验目的是研究酶对淀粉的化学消化作用。"
             }
           ],
           "images": [
@@ -1895,7 +1943,8 @@
                 "Vitamins",
                 "Lipids"
               ],
-              "answer": 0
+              "answer": 0,
+              "explain": "照片中的食物（肉、鱼、蛋、豆类）富含蛋白质。"
             },
             {
               "label": "b",
@@ -1906,7 +1955,8 @@
                 "Small intestine",
                 "Stomach"
               ],
-              "answer": 3
+              "answer": 3,
+              "explain": "蛋白质的消化始于胃（胃蛋白酶）。"
             }
           ],
           "images": [],
