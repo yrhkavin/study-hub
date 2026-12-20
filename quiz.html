@@ -161,6 +161,15 @@
     var m = /[?&]u=([^&]+)/.exec(location.search);
     return 'data/' + (m ? decodeURIComponent(m[1]) : 'bio12') + '/';
   })();
+  // 清理地址栏里遗留的无用参数（如旧链接里的 v=2）
+  try {
+    var usp = new URLSearchParams(location.search);
+    if (usp.has('v')) {
+      usp.delete('v');
+      var qs = usp.toString();
+      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
+    }
+  } catch (e) {}
   var index = null, section = null, sectionId = '', typeKey = null, curLabel = '', items = [], idx = 0;
   var results = {};   // idx -> {ok:true|false|null, ...}
   var current = 'viewTypes';

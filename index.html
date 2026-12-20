@@ -194,6 +194,15 @@
     selectSubject(first);
   }
 
+  // 清理地址栏里遗留的无用参数（如旧链接里的 v=2）
+  try {
+    var usp = new URLSearchParams(location.search);
+    if (usp.has('v')) {
+      usp.delete('v');
+      var qs = usp.toString();
+      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
+    }
+  } catch (e) {}
   async function boot() {
     // 像 Teams 一样自动检测登录状态：本地有登录令牌就直接进入，没登录才去登录页
     if (!hasToken()) { redirectLogin(); return; }
