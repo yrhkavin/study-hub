@@ -159,7 +159,7 @@
       var box = $('chapterList');
       box.innerHTML = html;
       Array.prototype.forEach.call(box.querySelectorAll('.row-btn'), function (b) {
-        b.onclick = function () { location.href = 'quiz.html?s=' + encodeURIComponent(b.getAttribute('data-id')) + '&u=' + encodeURIComponent(b.getAttribute('data-key')) + '&v=2'; };
+        b.onclick = function () { location.href = 'quiz.html?s=' + encodeURIComponent(b.getAttribute('data-id')) + '&u=' + encodeURIComponent(b.getAttribute('data-key')); };
       });
     } catch (e) {
       $('chapterList').innerHTML = '<div class="empty">章节加载失败，请刷新重试。</div>';
