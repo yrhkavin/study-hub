@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>跳转中…</title></head>
+<body>
+<script>
+(function () {
+  // 修复形如 index.html&u=phys14 的错误链接（缺 ? 号）
+  var p = location.pathname, s = location.search || '';
+  var i = p.indexOf('.html&');
+  if (i >= 0) {
+    var file = p.slice(p.lastIndexOf('/') + 1, i + 5);
+    var rest = p.slice(i + 6);
+    location.replace(file + '?' + rest + (s ? '&' + s.slice(1) : ''));
+    return;
+  }
+  document.body.textContent = '页面不存在';
+})();
+</script>
+</body>
+</html>
