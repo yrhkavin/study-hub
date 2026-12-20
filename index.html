@@ -89,6 +89,14 @@
   var subjects = [], currentSubject = null;
   var client = null, user = null;
 
+  function fetchJ(url, ms) {
+    ms = ms || 10000;
+    var ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var tid = setTimeout(function () { if (ctl) ctl.abort(); }, ms);
+    return fetch(url, { cache: 'no-store', signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(function (j) { clearTimeout(tid); return j; }, function (e) { clearTimeout(tid); throw e; });
+  }
   function showApp() {
     $('appWrap').classList.remove('hidden');
   }
@@ -149,8 +157,7 @@
       for (var i = 0; i < units.length; i++) {
         var u = units[i];
         var key = (u.root || '').replace(/\/+$/, '').split('/').pop();
-        var r = await fetch(u.root + 'index.json?v=' + Date.now(), { cache: 'no-store' });
-        var idx = await r.json();
+        var idx = await fetchJ(u.root + 'index.json?v=' + Date.now(), 12000);
         html += '<p class="sec-title" style="margin-top:14px">' + (idx.unit || u.unit || '') + '</p>';
         (idx.sections || []).forEach(function (sec) {
           html += '<button class="row-btn" data-id="' + sec.id + '" data-key="' + key + '" style="margin-bottom:10px"><span>' + sec.title + '</span><span class="tag">' + (sec.desc || '') + '</span></button>';
@@ -162,17 +169,21 @@
         b.onclick = function () { location.href = 'quiz.html?s=' + encodeURIComponent(b.getAttribute('data-id')) + '&u=' + encodeURIComponent(b.getAttribute('data-key')); };
       });
     } catch (e) {
-      $('chapterList').innerHTML = '<div class="empty">章节加载失败，请刷新重试。</div>';
+      $('chapterList').innerHTML = '<div class="empty">章节加载失败（网络超时）<br><br><button class="row-btn" style="display:inline-flex;width:auto" id="retryBtn">点击重试</button></div>';
+      var rb = $('retryBtn'); if (rb) rb.onclick = function () { selectSubject(currentSubject); };
     }
   }
 
   async function loadSubjects() {
     try {
-      var r = await fetch(SUBJECTS + '?v=' + Date.now(), { cache: 'no-store' });
-      var j = await r.json();
+      var j = await fetchJ(SUBJECTS + '?v=' + Date.now(), 12000);
       subjects = j.subjects || [];
     } catch (e) { subjects = []; }
-    if (!subjects.length) { $('chapterList').innerHTML = '<div class="empty">科目加载失败，请刷新重试。</div>'; return; }
+    if (!subjects.length) {
+      $('chapterList').innerHTML = '<div class="empty">科目加载失败（网络超时）<br><br><button class="row-btn" style="display:inline-flex;width:auto" id="retrySub">点击重试</button></div>';
+      var rs = $('retrySub'); if (rs) rs.onclick = function () { loadSubjects(); };
+      return;
+    }
     renderSubjects();
     var first = subjects.filter(function (x) { return (x.units || []).length; })[0] || subjects[0];
     // 优先按 URL 参数定位科目：?sub=科目id 或 ?u=unit 目录名（如 phys14）
