@@ -175,6 +175,22 @@
     if (!subjects.length) { $('chapterList').innerHTML = '<div class="empty">科目加载失败，请刷新重试。</div>'; return; }
     renderSubjects();
     var first = subjects.filter(function (x) { return (x.units || []).length; })[0] || subjects[0];
+    // 优先按 URL 参数定位科目：?sub=科目id 或 ?u=unit 目录名（如 phys14）
+    var sm = /[?&]sub=([^&]+)/.exec(location.search);
+    var um = /[?&]u=([^&]+)/.exec(location.search);
+    if (sm) {
+      var sid = decodeURIComponent(sm[1]);
+      var hit = subjects.filter(function (x) { return x.id === sid; })[0];
+      if (hit) first = hit;
+    } else if (um) {
+      var key = decodeURIComponent(um[1]).replace(/\/+$/, '');
+      var hit2 = subjects.filter(function (x) {
+        return (x.units || []).some(function (u) {
+          return (u.root || '').replace(/\/+$/, '').split('/').pop() === key;
+        });
+      })[0];
+      if (hit2) first = hit2;
+    }
     selectSubject(first);
   }
 
